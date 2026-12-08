@@ -1,0 +1,2598 @@
+; Green Aginah: his robe in the intro and week-ending pictures (aginah_cut1-4.ips).
+; Assembled onto the extracted pictures (see picture_code.asm), so offsets are within
+; each picture: two banks, $0000-$FFFF.
+
+; Intro13
+org (Picture_Intro13*$10000)+$EA56
+    db $36,$37
+org (Picture_Intro13*$10000)+$EA60
+    db $A7,$32
+org (Picture_Intro13*$10000)+$EA68
+    db $2F,$33
+
+; Intro14
+org (Picture_Intro14*$10000)+$EA4E
+    db $36,$37
+org (Picture_Intro14*$10000)+$EA62
+    db $A7,$32
+org (Picture_Intro14*$10000)+$EA6C
+    db $2F,$33
+
+; Intro15
+org (Picture_Intro15*$10000)+$EA4C
+    db $36,$37
+org (Picture_Intro15*$10000)+$EA60
+    db $A7,$32
+org (Picture_Intro15*$10000)+$EA6A
+    db $2F,$33
+
+; Intro16
+org (Picture_Intro16*$10000)+$EA4E
+    db $36,$37
+org (Picture_Intro16*$10000)+$EA62
+    db $A7
+org (Picture_Intro16*$10000)+$EA6C
+    db $2F,$33
+
+; Intro17
+org (Picture_Intro17*$10000)+$EA4E
+    db $36,$37
+org (Picture_Intro17*$10000)+$EA62
+    db $A7,$32
+org (Picture_Intro17*$10000)+$EA6C
+    db $2F,$33
+
+; Ending1
+org (Picture_Ending1*$10000)+$EA22
+    db $7E,$23
+org (Picture_Ending1*$10000)+$EA28
+    db $60,$1E
+org (Picture_Ending1*$10000)+$EA30
+    db $71,$1B
+
+; Ending2
+org (Picture_Ending2*$10000)+$EA22
+    db $7E,$23
+org (Picture_Ending2*$10000)+$EA28
+    db $60,$1E
+org (Picture_Ending2*$10000)+$EA30
+    db $71,$1B
+
+; Ending3
+org (Picture_Ending3*$10000)+$EA1A
+    db $1F,$09
+org (Picture_Ending3*$10000)+$EA20
+    db $60,$1E
+org (Picture_Ending3*$10000)+$EA26
+    db $71,$1B
+
+; Ending4
+org (Picture_Ending4*$10000)+$EA1A
+    db $7E,$23
+org (Picture_Ending4*$10000)+$EA20
+    db $60,$1E
+org (Picture_Ending4*$10000)+$EA26
+    db $71,$1B
+
+; Ending5
+org (Picture_Ending5*$10000)+$EA1A
+    db $7E,$23
+org (Picture_Ending5*$10000)+$EA20
+    db $60,$1E
+org (Picture_Ending5*$10000)+$EA26
+    db $71,$1B
+
+; Ending6
+org (Picture_Ending6*$10000)+$EA1A
+    db $7E,$23
+org (Picture_Ending6*$10000)+$EA20
+    db $60,$1E
+org (Picture_Ending6*$10000)+$EA28
+    db $71,$1B
+
+; Week1End1
+org (Picture_Week1End1*$10000)+$EA2C
+    db $7E,$23
+org (Picture_Week1End1*$10000)+$EA32
+    db $60,$1E
+org (Picture_Week1End1*$10000)+$EA3E
+    db $71,$1B
+
+; Week1End2
+org (Picture_Week1End2*$10000)+$EA2C
+    db $7E,$23
+org (Picture_Week1End2*$10000)+$EA32
+    db $60,$1E
+org (Picture_Week1End2*$10000)+$EA3E
+    db $71,$1B
+
+; Week1End3
+org (Picture_Week1End3*$10000)+$EA2C
+    db $7E,$23
+org (Picture_Week1End3*$10000)+$EA32
+    db $60,$1E
+org (Picture_Week1End3*$10000)+$EA3E
+    db $71,$1B
+
+; Week1End4
+org (Picture_Week1End4*$10000)+$EA2A
+    db $60,$1E
+org (Picture_Week1End4*$10000)+$EA34
+    db $71,$1B
+
+; Week2End1
+org (Picture_Week2End1*$10000)+$EA20
+    db $7E,$23
+org (Picture_Week2End1*$10000)+$EA26
+    db $60,$1E
+org (Picture_Week2End1*$10000)+$EA2E
+    db $71,$1B
+
+; Week2End2
+org (Picture_Week2End2*$10000)+$EA20
+    db $7E,$23
+org (Picture_Week2End2*$10000)+$EA26
+    db $60,$1E
+org (Picture_Week2End2*$10000)+$EA2E
+    db $71,$1B
+
+; Week2End3
+org (Picture_Week2End3*$10000)+$EA20
+    db $7E,$23
+org (Picture_Week2End3*$10000)+$EA26
+    db $60,$1E
+org (Picture_Week2End3*$10000)+$EA2E
+    db $71,$1B
+
+; Week2End4
+org (Picture_Week2End4*$10000)+$EA2E
+    db $60,$1E
+org (Picture_Week2End4*$10000)+$EA3A
+    db $71,$1B
+
+; Week3End1
+org (Picture_Week3End1*$10000)+$0680
+    db $1E
+org (Picture_Week3End1*$10000)+$0683
+    db $7F,$10,$7E,$00,$79
+org (Picture_Week3End1*$10000)+$068F
+    db $E3,$00,$61,$00,$67,$00,$6E,$00,$79
+org (Picture_Week3End1*$10000)+$069F
+    db $03,$1E
+org (Picture_Week3End1*$10000)+$06C1
+    db $DF,$1F,$1F,$1F,$DF,$0F,$EF,$66,$F6
+org (Picture_Week3End1*$10000)+$06CC
+    db $80,$F9,$E0
+org (Picture_Week3End1*$10000)+$06D1
+    db $C0,$00,$00,$00,$C0,$00,$E0,$00,$90
+org (Picture_Week3End1*$10000)+$06DD
+    db $79,$00,$19
+org (Picture_Week3End1*$10000)+$06E6
+    db $00,$00,$60,$00,$F0
+org (Picture_Week3End1*$10000)+$06EE
+    db $F9
+org (Picture_Week3End1*$10000)+$0700
+    db $87,$BF,$83,$8F,$81,$B7,$00,$7B,$60
+org (Picture_Week3End1*$10000)+$070B
+    db $FD,$10,$FC,$70,$FC,$00,$38,$00,$0C,$00,$36,$00,$7B,$00,$9D,$00
+    db $ED,$00,$EC,$00,$8C,$07,$00,$03,$00,$01,$00,$00,$00,$60
+org (Picture_Week3End1*$10000)+$072E
+    db $F0
+org (Picture_Week3End1*$10000)+$0740
+    db $01,$DF,$81
+org (Picture_Week3End1*$10000)+$0746
+    db $80,$EF,$00,$E6,$00,$E0,$00,$C0,$1C,$1C,$00,$DE,$00,$6E
+org (Picture_Week3End1*$10000)+$0757
+    db $6F,$00,$E6,$00,$E0,$00,$C0
+org (Picture_Week3End1*$10000)+$0760
+    db $01,$00,$81
+org (Picture_Week3End1*$10000)+$0766
+    db $80
+org (Picture_Week3End1*$10000)+$0780
+    db $10
+org (Picture_Week3End1*$10000)+$0783
+    db $BF,$00,$80,$00,$3F,$00,$7F,$1F,$FF,$3F
+org (Picture_Week3End1*$10000)+$078F
+    db $FF,$00,$AF,$00,$BF,$00,$80,$00,$3F,$00,$7F,$00,$E0,$00,$C0,$00
+    db $FF,$10
+org (Picture_Week3End1*$10000)+$07A8
+    db $00,$00,$1F,$00,$3F
+org (Picture_Week3End1*$10000)+$07C0
+    db $88,$DF,$08,$DF,$00,$1F,$00,$CF,$00,$E6,$80,$F0,$C0,$F0,$03,$F3
+    db $00,$57,$00,$D7,$00,$1F,$00,$CF,$00,$E6,$00,$70,$00,$30,$00,$F0
+    db $88,$00,$08
+org (Picture_Week3End1*$10000)+$07E8
+    db $00,$00,$80,$00,$C0
+org (Picture_Week3End1*$10000)+$0800
+    db $0E,$BF,$1C,$7F,$18,$7E,$10,$7D,$00,$7B,$00,$7B,$00,$33,$80,$83
+    db $00,$B1,$00,$63,$00,$66,$00,$6D,$00,$7B,$00,$7B,$00,$33,$00,$03
+    db $0E,$00,$1C,$00,$18,$00,$10,$00,$00,$00,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$0840
+    db $1E,$DF,$1C,$1F,$1C,$DF,$0C,$EF,$64,$F7,$80,$FB,$80,$FB,$E0,$FB
+    db $01,$C0,$03,$01,$03,$C1,$03,$E3,$03,$93,$03,$7B,$03,$7B,$03,$1B
+org (Picture_Week3End1*$10000)+$0868
+    db $60,$00,$F0,$00,$F8,$00,$F8
+org (Picture_Week3End1*$10000)+$0880
+    db $60,$9F,$00,$FF
+org (Picture_Week3End1*$10000)+$0890
+    db $FF,$9F,$FF,$FF
+org (Picture_Week3End1*$10000)+$08C0
+    db $60,$9C,$00,$FE
+org (Picture_Week3End1*$10000)+$08CB
+    db $FF,$00,$FF
+org (Picture_Week3End1*$10000)+$08D0
+    db $FF,$9C,$FF,$FE
+org (Picture_Week3End1*$10000)+$08DA
+    db $FF,$FF,$FF,$FF,$FF,$FF
+org (Picture_Week3End1*$10000)+$08EB
+    db $00,$00,$00
+org (Picture_Week3End1*$10000)+$0901
+    db $46,$00,$00,$00,$00,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$66
+    db $46,$00,$00,$F9,$00,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF
+org (Picture_Week3End1*$10000)+$0927
+    db $00,$00,$00,$00,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$0941
+    db $23,$00,$07,$00,$0F,$00,$FF,$00,$FF,$00,$FE,$00,$FE,$00,$FF,$6F
+    db $23,$0F,$07,$FF,$0F,$FF,$FF,$FF,$FF,$FE,$FE,$FE,$FE,$FE,$FE
+org (Picture_Week3End1*$10000)+$0980
+    db $60,$9F
+org (Picture_Week3End1*$10000)+$0986
+    db $00,$FF,$00,$8F,$01,$8A,$71,$72,$71,$76,$FF,$9F,$FF,$FF
+org (Picture_Week3End1*$10000)+$0997
+    db $FF,$8F,$8F,$8B,$8A,$73,$72,$73,$72,$00,$00
+org (Picture_Week3End1*$10000)+$09A9
+    db $70,$00,$74,$00,$8C,$00,$88
+org (Picture_Week3End1*$10000)+$09C0
+    db $60,$9F,$00,$FF,$00,$FF,$00,$FF,$C0,$3F,$80,$7E,$B8,$46,$70,$8F
+    db $FF,$9F,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$3F,$FE,$7E,$FE,$46,$FE,$8E
+org (Picture_Week3End1*$10000)+$09E8
+    db $00,$00,$00,$01,$00,$01,$00
+org (Picture_Week3End1*$10000)+$0A00
+    db $60,$9F
+org (Picture_Week3End1*$10000)+$0A09
+    db $8F,$01,$8A,$71,$72,$71,$76,$FE,$9E
+org (Picture_Week3End1*$10000)+$0A18
+    db $8F,$8F,$8B,$8A,$73,$72,$73,$72
+org (Picture_Week3End1*$10000)+$0A29
+    db $70,$00,$74,$00,$8C,$00,$88
+org (Picture_Week3End1*$10000)+$0A41
+    db $8F
+org (Picture_Week3End1*$10000)+$0A48
+    db $C0,$3F,$80,$7F,$B8,$47,$70,$8F,$03,$03,$8F,$8F,$8F,$8F
+org (Picture_Week3End1*$10000)+$0A59
+    db $3F,$FF,$7F,$FF,$47,$FF,$8F,$00,$70
+org (Picture_Week3End1*$10000)+$0A80
+    db $03,$FC,$03,$FC,$01,$FE
+org (Picture_Week3End1*$10000)+$0A8A
+    db $00,$FF,$00,$FF,$00,$FF,$FF,$FC,$FF,$FC,$FF,$FE
+org (Picture_Week3End1*$10000)+$0A9B
+    db $FF,$FF,$FF,$FF,$FF
+org (Picture_Week3End1*$10000)+$0AC0
+    db $FF,$00,$FF,$00,$FF,$00,$1F,$E0,$0F,$F0,$07,$F8,$03,$FC,$03,$FC
+    db $FF,$00,$FF,$00,$FF,$00,$FF,$E0,$FF,$F0,$FF,$F8,$FF,$FC,$FF,$FC
+    db $7F,$00,$07,$00,$03,$00,$01
+org (Picture_Week3End1*$10000)+$0B00
+    db $FF,$80,$FF,$00,$FF,$00,$FF,$00,$FF,$01,$FF,$00,$FF,$00,$FF,$00
+    db $7F,$80,$FF,$00,$FF,$00,$FF,$00,$FE,$01,$FF,$00,$FF,$00,$FF,$00
+    db $7F,$00,$FF,$00,$FF,$00,$FF,$00,$FE,$00,$FF,$00,$7F,$00,$7F
+org (Picture_Week3End1*$10000)+$0B40
+    db $FF,$80,$FF,$00,$FF,$00,$FF,$00,$FF,$01,$FF,$00,$FF,$0C,$FF,$38
+    db $7F,$80,$FF
+org (Picture_Week3End1*$10000)+$0B55
+    db $00,$FF,$00,$FE,$01,$FF,$00,$F3,$0C,$C7,$38,$7F,$00,$FF,$00,$FF
+    db $00,$FF,$00,$FE,$00,$FF,$00,$F3,$00,$C7
+org (Picture_Week3End1*$10000)+$0B80
+    db $FE,$01,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$0C,$FF,$38
+    db $FF,$01,$FF
+org (Picture_Week3End1*$10000)+$0B95
+    db $00,$FF,$00,$FF,$00,$FF,$00,$F3,$0C,$C7,$38,$F0,$00,$F0,$00,$F8
+    db $00,$FC,$00,$FE,$00,$FF,$00,$F3,$00,$C7
+org (Picture_Week3End1*$10000)+$0BC0
+    db $00,$FF,$00,$FF,$80,$7F,$F8,$07,$FC,$03,$FC,$03,$FC,$03,$FC,$03
+    db $FF,$FF,$FF,$FF,$FF,$7F,$FF,$07,$FF,$03,$FF,$03,$FF,$03,$FF,$03
+org (Picture_Week3End1*$10000)+$0BEA
+    db $E0,$00,$E0,$00,$E0
+org (Picture_Week3End1*$10000)+$0C01
+    db $FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$70,$8F,$F8,$07,$FF
+    db $FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$8F,$FF,$07
+org (Picture_Week3End1*$10000)+$0C22
+    db $00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$0C40
+    db $00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$07,$F8
+    db $FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$F8
+org (Picture_Week3End1*$10000)+$0C66
+    db $00,$00,$00
+org (Picture_Week3End1*$10000)+$0C81
+    db $FE,$00,$FF
+org (Picture_Week3End1*$10000)+$0C8A
+    db $70,$8F,$F8,$07,$FE,$01,$FF,$FE,$FF,$FF
+org (Picture_Week3End1*$10000)+$0C9B
+    db $8F,$FF,$07,$FF,$01
+org (Picture_Week3End1*$10000)+$0CC1
+    db $00,$00,$00
+org (Picture_Week3End1*$10000)+$0CC7
+    db $FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$00,$F9,$00
+org (Picture_Week3End1*$10000)+$0CD6
+    db $FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF
+org (Picture_Week3End1*$10000)+$0CE7
+    db $00,$00,$00,$00,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$0D00
+    db $F3,$F3,$F3,$F3,$F3,$F3,$F3,$F3,$F0,$F3,$F0,$F3,$F0,$F3,$F0,$F3
+    db $00,$00,$00,$00,$00,$00,$00,$00,$03,$00,$03,$03,$03,$03,$03,$03
+    db $00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$0D40
+    db $F8,$F9,$C0,$C0,$98,$80,$24,$81,$24,$81,$20,$80,$20,$82,$18,$80
+    db $00,$01,$3C,$3C,$66,$66,$DB,$5B,$DB,$DB,$DF,$DF,$DF,$DF,$E7,$E7
+    db $00,$00,$3C,$00,$66,$18,$5A,$24,$5A,$24,$5F,$20,$5D,$20,$67,$18
+org (Picture_Week3End1*$10000)+$0D80
+    db $79,$F9,$00,$F0,$00,$06,$00,$FF,$00,$0F,$60,$07,$90,$07,$90,$07
+    db $00,$80,$00,$F0,$06,$00,$FF,$FF,$FF,$FF,$9F,$9F,$6F,$6F,$6F,$6F
+    db $79
+org (Picture_Week3End1*$10000)+$0DA8
+    db $F0,$00,$98,$60,$68,$90,$68,$90
+org (Picture_Week3End1*$10000)+$0DC0
+    db $E0,$F8,$01,$F1,$03,$03,$00,$FF,$00,$11,$44,$10,$44,$10,$44,$00
+    db $00,$18,$00,$F0,$00,$00,$FF,$FE,$FF,$FF,$BB,$BB,$BB,$BB,$BB,$BB
+    db $E0
+org (Picture_Week3End1*$10000)+$0DE4
+    db $00,$00,$00,$00,$EE,$00,$AB,$44,$AB,$44,$BB,$44
+org (Picture_Week3End1*$10000)+$0E00
+    db $7C,$7C,$FE,$FE,$FF,$FF,$7F,$FF,$08,$08,$62,$00,$92,$00,$92,$00
+    db $00,$00,$00,$00,$00,$00,$80,$00,$F7,$F7,$9D,$9D,$6D,$6D,$6D,$6D
+    db $00,$00,$00,$00,$00,$00,$00,$00,$F7,$00,$9D,$62,$6D,$92,$6D,$92
+org (Picture_Week3End1*$10000)+$0E40
+    db $00,$E0,$0C,$41,$0D,$21,$05,$21,$08,$00,$42,$02,$4E,$1E,$46,$1E
+    db $1E,$FE,$12,$53,$12,$32,$1A,$3A,$F7,$F7,$BD,$BD,$A1,$B1,$A1,$B9
+    db $1E,$00,$12,$0C,$13,$0C,$1B,$04,$F7,$08,$BF,$40,$AF,$40,$A7,$40
+org (Picture_Week3End1*$10000)+$0E80
+    db $03,$73,$07,$A7,$0F,$CF,$0F,$CF,$02,$02,$88,$00,$89,$00,$89,$00
+    db $00,$70,$00,$A0,$00,$C0,$00,$C0,$DD,$DD,$57,$57,$56,$56,$76,$76
+org (Picture_Week3End1*$10000)+$0EA8
+    db $DD,$00,$57,$88,$56,$89,$76,$89
+org (Picture_Week3End1*$10000)+$0EC0
+    db $E0,$E1,$F8,$F8,$FC,$FC,$E0
+org (Picture_Week3End1*$10000)+$0EC9
+    db $1F,$C0,$0F,$20,$0E,$20,$0E,$00,$01,$00,$00,$00,$00,$1F,$07
+org (Picture_Week3End1*$10000)+$0EDA
+    db $3F,$3F,$DF,$DF,$DF,$DF
+org (Picture_Week3End1*$10000)+$0EE8
+    db $E0,$00,$30,$C0,$D1,$20,$D1,$20
+org (Picture_Week3End1*$10000)+$0F00
+    db $78,$FB,$00,$83,$30,$07,$40,$07,$40,$0C,$41,$08,$42,$00,$F2,$00
+    db $03,$83,$7B,$FB,$CF,$CB,$BF,$BF,$BF,$BF,$BE,$BE,$BD,$BD,$0D,$0D
+    db $78,$00,$78,$00,$C8,$30,$B8,$40,$B3,$40,$B6,$41,$BD,$42,$0D,$F2
+org (Picture_Week3End1*$10000)+$0F40
+    db $00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$20,$89,$00,$49,$00,$49,$00
+    db $FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$76,$76,$B6,$B6,$B6,$B6
+    db $00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$0F68
+    db $DF,$00,$76,$89,$B6,$49,$B6,$49
+org (Picture_Week3End1*$10000)+$0F80
+    db $00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$03,$28,$00,$34,$00,$24,$00
+    db $FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$D7,$D7,$CB,$CB,$DB,$DB
+    db $00,$00,$00,$00,$00,$00,$00,$00,$FC,$00,$D7,$28,$CB,$34,$DB,$24
+org (Picture_Week3End1*$10000)+$0FC0
+    db $00,$FF,$00,$C7,$10,$C7,$10,$C7,$10,$07,$50,$07,$B0,$07,$90,$07
+    db $FF,$FF,$FF,$FF,$EF,$EF,$EF,$EF,$EF,$EF,$AF,$AF,$4F,$4F,$6F,$6F
+    db $00,$00,$38,$00,$28,$10,$28,$10,$E8,$10,$A8,$50,$48,$B0,$68,$90
+org (Picture_Week3End1*$10000)+$1000
+    db $00,$FF,$00,$8C,$21,$8C,$21,$8C,$21,$00,$79,$00,$21,$00,$21,$8C
+    db $FF,$FF,$FF,$FF,$DE,$DE,$DE,$DE,$DE,$DE,$86,$86,$DE,$DE,$DE,$DE
+    db $00,$00,$73,$00,$52,$21,$52,$21,$DE,$21,$86,$79,$DE,$21,$52,$21
+org (Picture_Week3End1*$10000)+$1040
+    db $00,$FF,$00,$7F,$00,$7F,$00,$7F,$10,$08,$43,$00,$A4,$00,$24,$00
+    db $FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$EF,$BC,$BC,$5B,$5B,$DB,$DB
+    db $00,$00,$80,$00,$80,$00,$80,$00,$E7,$00,$BC,$43,$5B,$A4,$DB,$24
+org (Picture_Week3End1*$10000)+$1080
+    db $00,$FF,$00,$F8,$03,$F8,$02,$F8,$42,$38,$02,$38,$BA,$00,$B3,$08
+    db $FE,$FE,$FF,$FF,$FC,$FC,$FD,$FD,$FD,$BD,$FD,$FD,$7D,$45,$7C,$4C
+    db $00,$00,$07,$00,$04,$03,$05,$02,$85,$02,$C5,$02,$45,$82,$44,$83
+org (Picture_Week3End1*$10000)+$10C0
+    db $00,$8F,$00,$3F,$80,$1F,$40,$1F,$50,$00,$46,$00,$49,$00,$89,$00
+    db $03,$03,$CF,$CF,$6F,$6F,$BF,$BF,$BF,$AF,$B9,$B9,$B6,$B6,$76,$76
+    db $00,$70,$C0,$00,$60,$80,$A0,$40,$AF,$40,$B9,$46,$B6,$49,$76,$89
+org (Picture_Week3End1*$10000)+$1100
+    db $60,$9F,$00,$FE,$00,$FE,$00,$FE,$00,$82,$18,$00,$24,$00,$24,$00
+    db $FE,$9E
+org (Picture_Week3End1*$10000)+$1118
+    db $BF,$BF,$E7,$E7,$DB,$DB,$DB,$DB
+org (Picture_Week3End1*$10000)+$1122
+    db $01,$00,$01,$00,$01,$00,$3D,$40,$E7,$18,$DB,$24,$DB,$24
+org (Picture_Week3End1*$10000)+$1141
+    db $8F,$00,$3F,$80,$3F,$80,$3F,$80,$07,$90,$06,$A0,$06,$C8,$07,$03
+    db $03,$CF,$CF,$4F,$4F,$7F,$7F,$7F,$7F,$6E,$6E,$5E,$5E,$3E,$36,$00
+    db $70,$C0,$00,$40,$80,$40,$80,$78,$80,$68,$91,$58,$A1,$30,$C0
+org (Picture_Week3End1*$10000)+$1180
+    db $60,$9F
+org (Picture_Week3End1*$10000)+$1185
+    db $FE,$00,$FE,$00,$86,$30,$02,$48,$00,$49,$00,$FF,$9F
+org (Picture_Week3End1*$10000)+$119A
+    db $CF,$CF,$B7,$B7,$B6,$B6
+org (Picture_Week3End1*$10000)+$11A4
+    db $01,$00,$01,$00,$79,$00,$CD,$30,$B7,$48,$B6,$49
+org (Picture_Week3End1*$10000)+$11C3
+    db $0E,$60,$0E,$80,$0E,$80,$1E,$80,$1E,$80,$0E,$E0,$0E
+org (Picture_Week3End1*$10000)+$11D4
+    db $9F,$9F,$7F,$7F,$7F,$7F
+org (Picture_Week3End1*$10000)+$11DC
+    db $7F,$7F,$1F,$1F
+org (Picture_Week3End1*$10000)+$11E2
+    db $F1,$00,$91,$60,$71,$80,$61,$80,$61,$80,$71,$80,$11,$E0
+org (Picture_Week3End1*$10000)+$1203
+    db $23,$88,$03,$D8,$03,$A8,$00,$A9,$00,$A9,$00,$A9
+org (Picture_Week3End1*$10000)+$1214
+    db $77,$77,$27,$27,$57,$57,$56,$56,$56,$56,$56,$56
+org (Picture_Week3End1*$10000)+$1222
+    db $DC,$00,$74,$88,$24,$D8,$57,$A8,$56,$A9,$56,$A9,$56,$A9
+org (Picture_Week3End1*$10000)+$1240
+    db $03,$FC,$02,$FC,$00,$FE,$00,$FE,$00,$08,$22,$00,$25,$00,$24,$00
+    db $FF,$FC,$FF,$FD
+org (Picture_Week3End1*$10000)+$125A
+    db $DD,$DD,$DA,$DA,$DB,$DB
+org (Picture_Week3End1*$10000)+$1262
+    db $01,$00,$01,$00,$01,$00,$F7,$00,$DD,$22,$DA,$25,$DB,$24
+org (Picture_Week3End1*$10000)+$1280
+    db $FF,$00,$3F,$00,$BF,$00,$9F,$20,$81,$20,$8C,$00,$92,$00,$92,$00
+    db $FF,$00,$FF,$C0,$7F,$40,$7F,$60,$7F,$7E,$73,$73,$6D,$6D,$6D,$6D
+    db $7F,$00,$C7,$00,$43,$80,$41,$80,$5E,$80,$73,$8C,$6D,$92,$6D,$92
+org (Picture_Week3End1*$10000)+$12C0
+    db $FF,$80,$FF,$00,$FF,$00,$FF,$00,$04,$00,$51,$00,$62,$00,$48,$00
+    db $7F,$80,$FF,$00,$FF,$00,$FF,$00,$FF,$FB,$AE,$AE,$9D,$9D,$BF,$B7
+    db $7F,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$AE,$51,$9D,$62,$BF,$40
+org (Picture_Week3End1*$10000)+$1300
+    db $FF,$80,$FF,$00,$FF,$00,$FF,$00,$3F,$01,$9F,$00,$5F,$0C,$5F,$18
+    db $7F,$80,$FF,$00,$FF,$00,$FF,$00,$FE,$C1,$7F,$60,$B3,$AC,$A7,$B8
+    db $7F,$00,$FF,$00,$FF,$00,$FF,$00,$FE,$00,$7F,$80,$B3,$40,$A7,$40
+org (Picture_Week3End1*$10000)+$1340
+    db $FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$01,$FF,$00,$FF,$0C,$FF,$38
+    db $FF,$00,$FF,$00,$FF,$00,$FF,$00,$FE,$01,$FF,$00,$F3,$0C,$C7,$38
+    db $F0,$00,$F0,$00,$F8,$00,$FF,$00,$FE,$00,$FF,$00,$F3,$00,$C7,$00
+org (Picture_Week3End1*$10000)+$1380
+    db $FE,$01,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$0C,$FF,$38
+    db $FF,$01,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$F3,$0C,$C7,$38
+org (Picture_Week3End1*$10000)+$13A2
+    db $60,$00,$F0,$00,$FC,$00,$FC,$00,$FE,$00,$F3,$00,$C7
+org (Picture_Week3End1*$10000)+$13C4
+    db $80,$7F,$80,$7F,$C0,$3F,$E0,$1F,$FF,$00,$FF,$00
+org (Picture_Week3End1*$10000)+$13D5
+    db $7F,$FF,$7F,$FF,$3F,$FF,$1F,$FF,$00,$FF,$00
+org (Picture_Week3End1*$10000)+$13E8
+    db $00,$00,$00,$00,$00,$00,$80,$00
+org (Picture_Week3End1*$10000)+$1400
+    db $0F,$F0,$1F,$E0,$1F,$E0,$3F,$C1,$7F,$80,$FF,$00,$FF,$00,$FF,$00
+    db $FF,$F0,$FF,$E0,$FF,$E0,$FE,$C1,$FF,$80,$FF,$00,$FF,$00,$FF,$00
+org (Picture_Week3End1*$10000)+$1424
+    db $03,$00,$02,$00,$07,$00,$0F,$00,$1F,$00,$3F
+org (Picture_Week3End1*$10000)+$1440
+    db $FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$0C,$FF,$38,$FF,$80
+    db $FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$F3,$0C,$C7,$38,$7F,$80
+    db $60,$00,$F0,$00,$FC,$00,$FE,$00,$FF,$00,$F3,$00,$C7,$00,$7F,$00
+org (Picture_Week3End1*$10000)+$1480
+    db $F0,$F3,$F0,$F3,$F0,$F3,$F0,$F3,$F0,$F3,$E0,$E3,$E0,$E7,$E0,$E7
+    db $03,$03,$03,$03,$03,$03,$03,$03,$03,$03,$03,$03,$07,$07,$07,$07
+org (Picture_Week3End1*$10000)+$14A8
+    db $00,$00,$00,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$14C0
+    db $04,$C0,$04,$80,$24,$80,$24,$80,$18,$80,$00,$C3,$00,$FF,$00,$FF
+    db $FB,$FB,$FB,$FB,$DB,$DB,$DB,$DB,$E7,$E7,$FF,$FF,$FF,$FF,$FF,$FF
+    db $3B,$04,$7B,$04,$5B,$24,$5B,$24,$67,$18,$3C,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$1500
+    db $90,$07,$90,$07,$90,$07,$90,$07,$60,$07,$00,$0F,$00,$FF,$00,$FF
+    db $6F,$6F,$6F,$6F,$6F,$6F,$6F,$6F,$9F,$9F,$FF,$FF,$FF,$FF,$FF,$FF
+    db $68,$90,$68,$90,$68,$90,$68,$90,$98,$60,$F0,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$1540
+    db $28,$00,$28,$82,$28,$82,$10,$82,$10,$C6,$10,$07,$60,$07,$00,$0F
+    db $D7,$D7,$D7,$D7,$D7,$D7,$EF,$EF,$EF,$EF,$EF,$EF,$9F,$9F
+org (Picture_Week3End1*$10000)+$1560
+    db $D7,$28,$55,$28,$55,$28,$6D,$10,$29,$10,$E8,$10,$98,$60,$F0
+org (Picture_Week3End1*$10000)+$1580
+    db $92,$00,$92,$00,$92,$00,$92,$00,$61,$00,$00,$0C
+org (Picture_Week3End1*$10000)+$1590
+    db $6D,$6D,$6D,$6D,$6D,$6D,$6D,$6D,$9E,$9E
+org (Picture_Week3End1*$10000)+$15A0
+    db $6D,$92,$6D,$92,$6D,$92,$6D,$92,$9E,$61,$F3
+org (Picture_Week3End1*$10000)+$15C0
+    db $40,$0E,$40,$00,$40,$10,$C0,$1F,$40,$1F,$00,$1F,$00,$FF,$00,$FF
+    db $A1,$AF,$A0,$A0,$B0,$A0,$3F,$3F,$BF,$BF,$FF,$FF,$FF,$FF,$FF,$FF
+    db $A1,$40,$A0,$40,$A0,$40,$20,$C0,$A0,$40,$E0
+org (Picture_Week3End1*$10000)+$1600
+    db $51,$00,$51,$04,$51,$04,$21,$04,$20,$8C,$00,$8E,$00,$FF,$00,$FF
+    db $AE,$AE,$AE,$AE,$AE,$AE,$DE,$DE,$DF,$DF,$FF,$FF,$FF,$FF,$FF,$FF
+    db $AE,$51,$AA,$51,$AA,$51,$DA,$21,$53,$20,$71
+org (Picture_Week3End1*$10000)+$1640
+    db $E0,$0E,$00,$0F,$20,$0F,$20,$0F,$C0,$0F,$00,$1F,$00,$FF,$00,$FF
+    db $1F,$1F,$FF,$FF,$DF,$DF,$DF,$DF,$3F,$3F,$FF,$FF,$FF,$FF,$FF,$FF
+    db $11,$E0,$F0,$00,$D0,$20,$D0,$20,$30,$C0,$E0,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$1680
+    db $42,$00,$42,$18,$42,$18,$42,$18,$41,$18,$00,$1C,$00,$FF,$00,$FF
+    db $BD,$BD,$BD,$BD,$BD,$BD,$BD,$BD,$BE,$BE,$FF,$FF,$FF,$FF,$FF,$FF
+    db $BD,$42,$A5,$42,$A5,$42,$A5,$42,$A6,$41,$E3,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$16C0
+    db $49,$00,$49,$00,$49,$00,$4B,$00,$85,$00,$00,$30,$00,$FF,$00,$FF
+    db $B6,$B6,$B6,$B6,$B6,$B6,$B4,$B4,$7A,$7A,$FF,$FF,$FF,$FF,$FF,$FF
+    db $B6,$49,$B6,$49,$B6,$49,$B4,$4B,$7A,$85,$CF,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$1700
+    db $24,$00,$24,$00,$24,$00,$24,$00,$24,$00,$00,$01,$00,$FF,$00,$FF
+    db $DB,$DB,$DB,$DB,$DB,$DB,$DB,$DB,$DB,$DB,$FF,$FF,$FF,$FF,$FF,$FF
+    db $DB,$24,$DB,$24,$DB,$24,$DB,$24,$DB,$24,$FE,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$1740
+    db $90,$07,$90,$07,$90,$07,$B0,$07,$50,$07,$00,$0F,$00,$FF,$00,$FF
+    db $6F,$6F,$6F,$6F,$6F,$6F,$4F,$4F,$AF,$AF,$FF,$FF,$FF,$FF,$FF,$FF
+    db $68,$90,$68,$90,$68,$90,$48,$B0,$A8,$50,$F0,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$1780
+    db $21,$8C,$21,$8C,$21,$8C,$21,$80,$19,$80,$00,$C0,$00,$FF,$00,$FF
+    db $DE,$DE,$DE,$DE,$DE,$DE,$DE,$DE,$E6,$E6,$FF,$FF,$FF,$FF,$FF,$FF
+    db $52,$21,$52,$21,$52,$21,$5E,$21,$66,$19,$3F,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$17C0
+    db $27,$00,$24,$00,$24,$00,$24,$00,$23,$00,$00,$08,$00,$FF,$00,$FF
+    db $D8,$D8,$DB,$DB,$DB,$DB,$DB,$DB,$DC,$DC,$FF,$FF,$FF,$FF,$FF,$FF
+    db $D8,$27,$DB,$24,$DB,$24,$DB,$24,$DC,$23,$F7,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$1800
+    db $A2,$18,$02,$38,$82,$38,$82,$38,$03,$38,$00,$78,$00,$FF,$00,$FF
+    db $7D,$5D,$FD,$FD,$7D,$7D,$7D,$7D,$FC,$FC,$FF,$FF,$FF,$FF,$FF,$FF
+    db $45,$82,$C5,$02,$45,$82,$45,$82,$C4,$03,$87,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$1840
+    db $24,$00,$24,$00,$24,$00,$24,$00,$18,$00,$00,$C2,$00,$FF,$00,$FF
+    db $DB,$DB,$DB,$DB,$DB,$DB,$DB,$DB,$E7,$E7,$FF,$FF,$FF,$FF,$FF,$FF
+    db $DB,$24,$DB,$24,$DB,$24,$DB,$24,$E7,$18,$3D,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$1880
+    db $A0,$0F,$A0,$0F,$A0,$07,$90,$07,$90,$07,$00,$07,$00,$FF,$00,$FF
+    db $5E,$5E,$5F,$5F,$5F,$5F,$6F,$6F,$6F,$6F,$FF,$FF,$FF,$FF,$FF,$FF
+    db $50,$A0,$50,$A0,$58,$A0,$68,$90,$68,$90,$F8,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$18C0
+    db $48,$00,$48,$02,$48,$02,$48,$02,$30,$02,$00,$86,$00,$FF,$00,$FF
+    db $B7,$B7,$B7,$B7,$B7,$B7,$B7,$B7,$CF,$CF,$FF,$FF,$FF,$FF,$FF,$FF
+    db $B7,$48,$B5,$48,$B5,$48,$B5,$48,$CD,$30,$79,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$1900
+    db $80,$0E,$80,$3E,$80,$3E,$80,$3E,$80,$3E,$00,$3E,$00,$FF,$00,$FF
+    db $7F,$7F,$7F,$7F,$7F,$7F,$7F,$7F,$7F,$7F,$FF,$FF,$FF,$FF,$FF,$FF
+    db $71,$80,$41,$80,$41,$80,$41,$80,$41,$80,$C1,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$1940
+    db $A9,$00,$A9,$00,$A9,$00,$A9,$00,$A8,$00,$00,$02,$00,$FF,$00,$FF
+    db $56,$56,$56,$56,$56,$56,$56,$56,$57,$57,$FF,$FF,$FF,$FF,$FF,$FF
+    db $56,$A9,$56,$A9,$56,$A9,$56,$A9,$57,$A8,$FD,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$1980
+    db $24,$00,$24,$00,$24,$00,$65,$00,$A2,$00,$00,$08,$00,$FF,$00,$FF
+    db $DB,$DB,$DB,$DB,$DB,$DB,$9A,$9A,$5D,$5D,$FF,$FF,$FF,$FF,$FF,$FF
+    db $DB,$24,$DB,$24,$DB,$24,$9A,$65,$5D,$A2,$F7,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$19C0
+    db $92,$00,$92,$00,$92,$00,$92,$00,$8C,$00,$00,$61,$00,$FF,$00,$FF
+    db $6D,$6D,$6D,$6D,$6D,$6D,$6D,$6D,$73,$73,$FF,$FF,$FF,$FF,$FF,$FF
+    db $6D,$92,$6D,$92,$6D,$92,$6D,$92,$73,$8C,$9E,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$1A00
+    db $5D,$00,$5A,$00,$5A,$00,$5A,$00,$49,$10,$04,$18,$03,$FC,$03,$FC
+    db $BE,$A2,$BD,$A5,$BD,$A5,$BD,$A5,$BE,$B6,$FF,$FB,$FF,$FC,$FF,$FC
+    db $BE,$41,$A5,$42,$A5,$42,$A5,$42,$A6,$41,$E3,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$1A40
+    db $DF,$00,$5F,$00,$41,$00,$CD,$00,$4D,$00,$01,$00,$FF,$00,$FF,$00
+    db $3F,$20,$BF,$A0,$BF,$BE,$33,$32,$B3,$B2,$FF,$FE,$FF,$00,$FF,$00
+    db $3F,$C0,$BF,$40,$BF,$40,$33,$CC,$B3,$4C,$FE,$00,$70,$00,$00,$00
+org (Picture_Week3End1*$10000)+$1A80
+    db $FF,$80,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$01,$FF,$02,$FF,$03
+    db $7F,$80,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FE,$01,$FD,$02,$FC,$03
+    db $7F,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$3E,$00,$1D,$00,$0C,$00
+org (Picture_Week3End1*$10000)+$1AC0
+    db $FF,$80,$FF,$00,$FF,$00,$FF,$00,$FF,$01,$FF,$C0,$FF,$60,$FF,$C0
+    db $7F,$80,$FF,$00,$FF,$00,$FF,$00,$FE,$01,$3F,$C0,$9F,$60,$1F,$E0
+    db $7F,$00,$FF,$00,$FF,$00,$FF,$00,$FE,$00,$3F,$00,$9F,$00,$1F,$00
+org (Picture_Week3End1*$10000)+$1B00
+    db $FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$0D,$FF,$3B
+    db $FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$F2,$0D,$C4,$3B
+    db $C0,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$F2,$00,$C4,$00
+org (Picture_Week3End1*$10000)+$1B40
+    db $FF,$00,$FF,$00,$FF,$00,$FF,$01,$FF,$10,$FF,$C0,$FF,$00,$FF,$00
+    db $FF,$00,$FF,$00,$FF,$00,$FE,$01,$EF,$10,$3F,$C0,$FF,$00,$FF,$00
+    db $FF,$00,$FF,$00,$FF,$00,$FE,$00,$EF,$00,$3F,$00,$FF,$00,$FF,$00
+org (Picture_Week3End1*$10000)+$1B80
+    db $C0,$C7,$C0,$CF,$C0,$CF,$80,$8F,$80,$9F,$00,$1F,$00,$3F,$00,$3F
+    db $07,$07,$0F,$0F,$0F,$0F,$0F,$0F,$1F,$1F,$1F,$1F,$3F,$3F,$3F,$3F
+    db $00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$1BC0
+    db $00,$FF,$00,$83,$38,$81,$24,$81,$24,$80,$24,$80,$24,$80,$38,$80
+    db $FF,$FF,$FF,$FF,$C7,$C7,$DB,$DB,$DB,$DB,$DB,$DB,$DB,$DB,$C7,$C7
+    db $00,$00,$7C,$00,$46,$38,$5A,$24,$5B,$24,$5B,$24,$5B,$24,$47,$38
+org (Picture_Week3End1*$10000)+$1C03
+    db $FC,$01,$FC,$01,$FC,$01,$00,$93,$00,$91,$00,$91,$04
+org (Picture_Week3End1*$10000)+$1C14
+    db $FE,$FE,$FE,$FE,$FE,$FE,$6C,$6C,$6E,$6E,$6E,$6E
+org (Picture_Week3End1*$10000)+$1C22
+    db $03,$00,$02,$01,$02,$01,$FE,$01,$6C,$93,$6E,$91,$6A,$91
+org (Picture_Week3End1*$10000)+$1C43
+    db $7C,$01,$7C,$01,$7C,$01,$1C,$C1,$1C,$01,$1C,$01,$7C
+org (Picture_Week3End1*$10000)+$1C54
+    db $FE,$FE,$FE,$FE,$FE,$FE,$3E,$3E,$FE,$FE,$FE,$FE
+org (Picture_Week3End1*$10000)+$1C62
+    db $83,$00,$82,$01,$82,$01,$E2,$01,$22,$C1,$E2,$01,$82,$01
+org (Picture_Week3End1*$10000)+$1C83
+    db $7F,$00,$7F,$00,$7F,$00,$78,$03,$70,$04,$70,$04,$70
+org (Picture_Week3End1*$10000)+$1C97
+    db $FF,$FF,$FF,$FC,$FC,$FB,$FB,$FB,$FB
+org (Picture_Week3End1*$10000)+$1CA2
+    db $80,$00,$80,$00,$80,$00,$87,$00,$8C,$03,$8B,$04,$8B,$04
+org (Picture_Week3End1*$10000)+$1CC6
+    db $00,$FF,$00,$61,$0C,$00,$92,$00,$82
+org (Picture_Week3End1*$10000)+$1CD7
+    db $FF,$FF,$FF,$F3,$F3,$6D,$6D,$7D,$7D
+org (Picture_Week3End1*$10000)+$1CE8
+    db $9E,$00,$F3,$0C,$6D,$92,$7D,$82
+org (Picture_Week3End1*$10000)+$1D01
+    db $FC,$01,$FC,$01,$FC,$00,$FC,$01,$04,$50,$00,$68,$03,$48,$03
+org (Picture_Week3End1*$10000)+$1D12
+    db $FE,$FE,$FE,$FE
+org (Picture_Week3End1*$10000)+$1D18
+    db $FE,$FE,$AF,$AF,$97,$97,$B7,$B7,$03,$00,$02,$01,$02,$01,$03,$00
+    db $FA,$01,$AF,$50,$94,$68,$B4,$48
+org (Picture_Week3End1*$10000)+$1D40
+    db $00,$3F,$80,$23,$88,$23,$88,$23,$08,$00,$1E,$40,$08,$C0,$08,$E3
+    db $FF,$FF,$7F,$7F,$77,$77,$77,$77,$F7,$F7,$E1,$E1,$F7,$F7,$F7,$F7
+    db $C0,$00,$5C,$80,$54,$88,$54,$88,$F7,$08,$A1,$1E,$37,$08,$14,$08
+org (Picture_Week3End1*$10000)+$1D80
+    db $00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$E0,$0A,$E0,$0C,$E0,$08,$E1
+    db $FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$F5,$F5,$F3,$F3,$F7,$F7
+    db $00,$00,$00,$00,$00,$00,$00,$00,$1F,$00,$15,$0A,$13,$0C,$16,$08
+org (Picture_Week3End1*$10000)+$1DC0
+    db $00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$86,$30,$00,$49,$00,$48,$00
+    db $FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$CF,$CF,$B6,$B6,$B7,$B7
+    db $00,$00,$00,$00,$00,$00,$00,$00,$79,$00,$CF,$30,$B6,$49,$B7,$48
+org (Picture_Week3End1*$10000)+$1E00
+    db $00,$FF,$00,$FE,$00,$FE,$00,$FE,$00,$18,$C2,$00,$25,$00,$24,$00
+    db $FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$3D,$3D,$DA,$DA,$DB,$DB
+    db $00,$00,$01,$00,$01,$00,$01,$00,$E7,$00,$3D,$C2,$DA,$25,$DB,$24
+org (Picture_Week3End1*$10000)+$1E41
+    db $FF,$00,$3F,$80,$3F,$80,$3F,$80,$38,$82,$38,$82,$38,$82,$38
+org (Picture_Week3End1*$10000)+$1E54
+    db $7F,$7F,$7F,$7F,$7F,$7F,$7D,$7D,$7D,$7D,$7D,$7D,$00,$00,$C0,$00
+    db $40,$80,$40,$80,$47,$80,$45,$82,$45,$82,$45,$82
+org (Picture_Week3End1*$10000)+$1E81
+    db $FF,$00,$F1,$04,$F1,$04,$F1,$04,$00,$A5,$00,$A6,$00,$A4,$00
+org (Picture_Week3End1*$10000)+$1E94
+    db $FB,$FB,$FB,$FB,$FB,$FB,$5A,$5A,$59,$59,$5B,$5B,$00,$00,$0E,$00
+    db $0A,$04,$0A,$04,$FB,$04,$5A,$A5,$59,$A6,$5B,$A4
+org (Picture_Week3End1*$10000)+$1EC1
+    db $FF,$00,$8F,$20,$8F,$20,$8F,$20,$03,$78,$03,$20,$03,$20,$8F
+org (Picture_Week3End1*$10000)+$1ED4
+    db $DF,$DF,$DF,$DF,$DF,$DF,$87,$87,$DF,$DF,$DF,$DF,$00,$00,$70,$00
+    db $50,$20,$50,$20,$DC,$20,$84,$78,$DC,$20,$50,$20
+org (Picture_Week3End1*$10000)+$1F01
+    db $FF,$00,$88,$22,$88,$22,$88,$02,$80,$27,$80,$22,$80,$22,$88
+org (Picture_Week3End1*$10000)+$1F14
+    db $DD,$DD,$DD,$DD,$FD,$FD,$D8,$D8,$DD,$DD,$DD,$DD,$00,$00,$77,$00
+    db $55,$22,$55,$22,$7D,$02,$58,$27,$5D,$22,$55,$22
+org (Picture_Week3End1*$10000)+$1F41
+    db $FF
+org (Picture_Week3End1*$10000)+$1F49
+    db $3C,$81,$38,$02,$38,$02,$F8
+org (Picture_Week3End1*$10000)+$1F5A
+    db $7E,$7E,$FD,$FD,$FD,$FD,$00
+org (Picture_Week3End1*$10000)+$1F68
+    db $C3,$00,$46,$81,$C5,$02,$05,$02
+org (Picture_Week3End1*$10000)+$1F81
+    db $FF,$00,$FF,$00,$FF,$00,$FF,$00,$30,$86,$00,$49,$00,$01
+org (Picture_Week3End1*$10000)+$1F93
+    db $FF,$FF,$FF,$FF,$FF,$FF,$FF,$79,$79,$B6,$B6,$FE,$FE,$00
+org (Picture_Week3End1*$10000)+$1FA8
+    db $CF,$00,$79,$86,$B6,$49,$FE,$01
+org (Picture_Week3End1*$10000)+$1FC0
+    db $00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$88,$22,$08,$22,$08,$22
+org (Picture_Week3End1*$10000)+$1FD1
+    db $FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$DD,$DD,$DD,$DD,$DD,$DD,$00
+org (Picture_Week3End1*$10000)+$1FE8
+    db $77,$00,$D5,$22,$D5,$22,$DD,$22
+org (Picture_Week3End1*$10000)+$2001
+    db $FF,$00,$FF,$00,$FF,$00,$FF,$00,$87,$30,$03,$48,$03,$40,$03
+org (Picture_Week3End1*$10000)+$2013
+    db $FF,$FF,$FF,$FF,$FF,$FF,$FF,$CF,$CF,$B7,$B7,$BF,$BF,$00
+org (Picture_Week3End1*$10000)+$2028
+    db $78,$00,$CC,$30,$B4,$48,$BC,$40
+org (Picture_Week3End1*$10000)+$2040
+    db $01,$FE,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF
+    db $FF,$FE,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF
+    db $00
+org (Picture_Week3End1*$10000)+$206E
+    db $00
+org (Picture_Week3End1*$10000)+$2080
+    db $FC,$03,$F8,$07,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF
+    db $FF,$03,$FF,$07,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF
+    db $00
+org (Picture_Week3End1*$10000)+$20AE
+    db $00
+org (Picture_Week3End1*$10000)+$20C0
+    db $7F,$82,$3F,$C0,$1F,$E0,$1F,$E0,$0F,$F0,$07,$F8,$03,$FC,$03,$FC
+    db $FC,$83,$FF,$C0,$FF,$E0,$FF,$E0,$FF,$F0,$FF,$F8,$FF,$FC,$FF,$FC
+    db $04,$00,$03,$00,$03,$00,$01,$00,$00,$00,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$2100
+    db $FF,$24,$FF,$0C,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00
+    db $1B,$E4,$F3,$0C,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00
+    db $1B,$00,$F3,$00,$FF,$00,$FF,$00,$FF,$00,$F8,$00,$70,$00,$00
+org (Picture_Week3End1*$10000)+$2140
+    db $FF,$80
+org (Picture_Week3End1*$10000)+$2144
+    db $FF,$00,$FF,$00,$FF,$01,$FF,$00,$FF,$00,$FF,$00,$7F,$80
+org (Picture_Week3End1*$10000)+$2154
+    db $FF,$00,$FF,$00,$FE,$01,$FF,$00,$FF,$00,$FF,$00,$7F,$00,$FF,$00
+    db $FF,$00,$FF,$00,$FE,$00,$3F,$00,$1F,$00,$0F,$00
+org (Picture_Week3End1*$10000)+$2180
+    db $FF,$80
+org (Picture_Week3End1*$10000)+$2184
+    db $FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$0C,$FF,$38,$7F,$80
+org (Picture_Week3End1*$10000)+$2194
+    db $FF,$00,$FF,$00,$FF,$00,$FF,$00,$F3,$0C,$C7,$38,$7F,$00,$FF,$00
+    db $FF,$00,$FF,$00,$FF,$00,$FF,$00,$F3,$00,$C7
+org (Picture_Week3End1*$10000)+$21C0
+    db $FF,$08
+org (Picture_Week3End1*$10000)+$21C4
+    db $FF,$00,$FF,$00,$FF,$80,$FF,$39,$FF,$0F,$FF,$00,$F7,$08
+org (Picture_Week3End1*$10000)+$21D4
+    db $FF,$00,$FF,$00,$7F,$80,$C6,$39,$F0,$0F,$FF,$00,$F7,$00,$FF,$00
+    db $FF,$00,$FF,$00,$7F,$00,$C6,$00,$F0,$00,$FF,$00
+org (Picture_Week3End1*$10000)+$2200
+    db $00,$7F,$00,$FF,$00,$FF,$00,$FF,$00,$7F,$80,$BF,$80,$DF,$80,$DF
+    db $7F,$7F,$FF,$FF,$FF,$7F,$FF,$7F,$7F,$7F,$3F,$3F,$1F,$5F,$1F,$5F
+    db $00
+org (Picture_Week3End1*$10000)+$222A
+    db $80,$00,$80,$00,$80
+org (Picture_Week3End1*$10000)+$2240
+    db $24,$80,$24,$80,$24,$80,$24,$80,$38,$80,$00,$83,$00,$FF,$00,$FF
+    db $DB,$DB,$DB,$DB,$DB,$DB,$DB,$DB,$C7,$C7,$FF,$FF,$FF,$FF,$FF,$FF
+    db $5B,$24,$5B,$24,$5B,$24,$5B,$24,$47,$38,$7C
+org (Picture_Week3End1*$10000)+$226E
+    db $00
+org (Picture_Week3End1*$10000)+$2280
+    db $91,$04,$91,$04,$91,$04,$B1,$04,$50,$04,$00,$06,$00,$FF,$00,$FF
+    db $6E,$6E,$6E,$6E,$6E,$6E,$4E,$4E,$AF,$AF,$FF,$FF,$FF,$FF,$FF,$FF
+    db $6A,$91,$6A,$91,$6A,$91,$4A,$B1,$AB,$50,$F9
+org (Picture_Week3End1*$10000)+$22AE
+    db $00
+org (Picture_Week3End1*$10000)+$22C0
+    db $01,$7C,$01,$7C,$01,$7C,$01,$1C,$C1,$1C,$00,$1C,$00,$FF,$00,$FF
+    db $FE,$FE,$FE,$FE,$FE,$FE,$FE,$FE,$3E,$3E,$FF,$FF,$FF,$FF,$FF,$FF
+    db $82,$01,$82,$01,$82,$01,$E2,$01,$22,$C1,$E3
+org (Picture_Week3End1*$10000)+$22EE
+    db $00
+org (Picture_Week3End1*$10000)+$2300
+    db $04,$70,$04,$70,$04,$70,$04,$70,$03,$70,$00,$78,$00,$FF,$00,$FF
+    db $FB,$FB,$FB,$FB,$FB,$FB,$FB,$FB,$FC,$FC,$FF,$FF,$FF,$FF,$FF,$FF
+    db $8B,$04,$8B,$04,$8B,$04,$8B,$04,$8C,$03,$87,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$2340
+    db $0E,$20,$12,$00,$92,$00,$96,$00,$0A,$00,$00,$60,$00,$FF,$00,$FF
+    db $F1,$F1,$ED,$ED,$6D,$6D,$69,$69,$F5,$F5,$FF,$FF,$FF,$FF,$FF,$FF
+    db $D1,$0E,$ED,$12,$6D,$92,$69,$96,$F5,$0A,$9F,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$2380
+    db $48,$03,$48,$03,$48,$03,$48,$03,$48,$03,$00,$03,$00,$FF,$00,$FF
+    db $B7,$B7,$B7,$B7,$B7,$B7,$B7,$B7,$B7,$B7,$FF,$FF,$FF,$FF,$FF,$FF
+    db $B4,$48,$B4,$48,$B4,$48,$B4,$48,$B4,$48,$FC
+org (Picture_Week3End1*$10000)+$23C0
+    db $08,$E3,$08,$E3,$08,$E3,$08,$E0,$06,$E0,$00,$F0,$3F,$C0,$7F,$80
+    db $F7,$F7,$F7,$F7,$F7,$F7,$F7,$F7,$F9,$F9,$FF,$FF,$FF,$C0,$FF,$80
+    db $14,$08,$14,$08,$14,$08,$17,$08,$19,$06,$0F
+org (Picture_Week3End1*$10000)+$2400
+    db $08,$E3,$08,$E3,$08,$E3,$08,$E3,$2B,$C0,$E3,$00,$FF,$00,$FF,$00
+    db $F7,$F7,$F7,$F7,$F7,$F7,$F7,$F7,$F7,$D4,$FF,$1C,$FF,$00,$FF,$00
+    db $14,$08,$14,$08,$14,$08,$14,$08,$14,$08,$1C
+org (Picture_Week3End1*$10000)+$2440
+    db $78,$02,$41,$00,$49,$00,$49,$00,$30,$00,$80,$06,$FF,$00,$FF,$00
+    db $87,$87,$BE,$BE,$B6,$B6,$B6,$B6,$CF,$CF,$FF,$7F,$FF,$00,$FF,$00
+    db $85,$78,$BE,$41,$B6,$49,$B6,$49,$CF,$30,$79,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$2480
+    db $E4,$00,$24,$00,$24,$00,$65,$00,$A2,$00,$08,$00,$FF,$00,$FF,$00
+    db $1B,$1B,$DB,$DB,$DB,$DB,$9A,$9A,$5D,$5D,$FF,$F7,$FF,$00,$FF,$00
+    db $1B,$E4,$DB,$24,$DB,$24,$9A,$65,$5D,$A2,$F7,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$24C0
+    db $82,$38,$82,$38,$82,$38,$82,$38,$83,$38,$70,$08,$FF,$00,$FF,$00
+    db $7D,$7D,$7D,$7D,$7D,$7D,$7D,$7D,$7C,$7C,$FF,$8F,$FF,$00,$FF,$00
+    db $45,$82,$45,$82,$45,$82,$45,$82,$44,$83,$87,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$2500
+    db $A4,$00,$A4,$00,$A4,$00,$A4,$00,$44,$00,$10,$00,$FF,$00,$FF,$00
+    db $5B,$5B,$5B,$5B,$5B,$5B,$5B,$5B,$BB,$BB,$FF,$EF,$FF,$00,$FF,$00
+    db $5B,$A4,$5B,$A4,$5B,$A4,$5B,$A4,$BB,$44,$EF,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$2540
+    db $8E,$20,$92,$00,$92,$00,$96,$00,$8A,$00,$20,$00,$FF,$00,$FF,$00
+    db $71,$71,$6D,$6D,$6D,$6D,$69,$69,$75,$75,$FF,$DF,$FF,$00,$FF,$00
+    db $51,$8E,$6D,$92,$6D,$92,$69,$96,$75,$8A,$DF,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$2580
+    db $20,$8F,$20,$8F,$20,$8F,$20,$83,$1B,$80,$C3,$00,$FF,$00,$FF,$00
+    db $DF,$DF,$DF,$DF,$DF,$DF,$DF,$DF,$E7,$E4,$FF,$3C,$FF,$00,$FF,$00
+    db $50,$20,$50,$20,$50,$20,$5C,$20,$64,$18,$3C,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$25C0
+    db $22,$88,$22,$88,$22,$88,$22,$88,$A1,$08,$80,$0C,$FF,$00,$FF,$00
+    db $DD,$DD,$DD,$DD,$DD,$DD,$DD,$DD,$DE,$5E,$FF,$7F,$FF,$00,$FF,$00
+    db $55,$22,$55,$22,$55,$22,$55,$22,$56,$21,$73,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$2600
+    db $01,$F8,$00,$F8,$02,$F8,$02,$38,$B9,$00,$3C,$00,$FF,$00,$FF,$00
+    db $FE,$FE,$FF,$FF,$FD,$FD,$FD,$FD,$7E,$46,$FF,$C3,$FF,$00,$FF,$00
+    db $06,$01,$07,$00,$05,$02,$C5,$02,$46,$81,$C3,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$2640
+    db $87,$10,$49,$00,$49,$00,$4B,$00,$85,$00,$30,$00,$FF,$00,$FF,$00
+    db $78,$78,$B6,$B6,$B6,$B6,$B4,$B4,$7A,$7A,$FF,$CF,$FF,$00,$FF,$00
+    db $68,$87,$B6,$49,$B6,$49,$B4,$4B,$7A,$85,$CF,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$2680
+    db $14,$00,$14,$41,$14,$41,$08,$41,$2B,$40,$0B,$00,$B3,$00,$FF,$00
+    db $EB,$EB,$EB,$EB,$EB,$EB,$F7,$F7,$F7,$D4,$F7,$F4,$CF,$4C,$FF,$00
+    db $EB,$14,$AA,$14,$AA,$14,$B6,$08,$94,$08,$F4,$08,$4C,$30,$00,$00
+org (Picture_Week3End1*$10000)+$26C0
+    db $30,$03,$08,$03,$48,$00,$49,$00,$31,$00,$80,$04,$FF,$00,$FF,$00
+    db $CF,$CF,$F7,$F7,$B7,$B7,$B6,$B6,$CE,$CE,$FF,$7F,$FF,$00,$FF,$00
+    db $CC,$30,$F4,$08,$B7,$48,$B6,$49,$CE,$31,$7B,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$2700
+    db $00,$FF,$00,$FF,$00,$3F,$80,$3F,$BF,$00,$3F,$00,$FF,$00,$FF,$00
+    db $FF,$FF,$FF,$FF,$FF,$FF,$7F,$7F,$7F,$40,$FF,$C0,$FF,$00,$FF,$00
+    db $00,$00,$00,$00,$C0,$00,$40,$80,$40,$80,$C0,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$2740
+    db $00,$FF,$00,$FF,$00,$FF,$00,$FF,$C0,$3F,$F0,$0F,$FF,$00,$FF,$00
+    db $FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$3F,$FF,$0F,$FF,$00,$FF,$00
+    db $00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$2780
+    db $00,$FF,$00,$FF,$00,$FF,$00,$FF,$3F,$C0,$FF,$00,$FF,$00,$FF,$00
+    db $FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$C0,$FF,$00,$FF,$00,$FF,$00
+    db $00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$27C0
+    db $00,$FF,$00,$FF,$00,$FF,$00,$FF,$C0,$3F,$F3,$0C,$FF,$00,$FF,$00
+    db $FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$3F,$FF,$0C,$FF,$00,$FF,$00
+    db $00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$2800
+    db $00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$C0,$3F,$E0,$1F
+    db $FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$3F,$FF,$1F
+    db $00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$2840
+    db $7F,$80,$3F,$C0,$1F,$E0,$1F,$E0,$0F,$F0,$07,$F8,$03,$FC,$03,$FC
+    db $FF,$80,$FF,$C0,$FF,$E0,$FF,$E0,$FF,$F0,$FF,$F8,$FF,$FC,$FF,$FC
+    db $07,$00,$03,$00,$03,$00,$01,$00,$00,$00,$00,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$2880
+    db $FF,$80,$FF,$01,$FF,$00,$FF,$00,$FF,$01,$FF,$00,$FF,$00,$FF,$00
+    db $7F,$80,$FE,$01,$FF,$00,$FF,$00,$FE,$01,$FF,$00,$FF,$00,$FF,$00
+    db $7F,$00,$FE,$00,$FF,$00,$FF,$00,$FE,$00,$FF,$00,$7F,$00,$7F,$00
+org (Picture_Week3End1*$10000)+$28C0
+    db $FF,$08,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$0D,$FF,$3B,$FF,$80
+    db $F7,$08,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$F2,$0D,$C4,$3B,$7F,$80
+    db $F7,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$F2,$00,$C4,$00,$7F,$00
+org (Picture_Week3End1*$10000)+$2900
+    db $00,$FF,$00,$FF,$00,$80,$2A,$80,$2A,$80,$2A,$80,$2A,$80,$2A,$80
+    db $FF,$FF,$FF,$FF,$FF,$FF,$D5,$D5,$D5,$D5,$D5,$D5,$D5,$D5,$D5,$D5
+    db $00,$00,$00,$00,$7F,$00,$55,$2A,$55,$2A,$55,$2A,$55,$2A,$55,$2A
+org (Picture_Week3End1*$10000)+$2941
+    db $FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$87,$30,$03,$48,$03,$FF
+    db $FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$CF,$CF,$B7,$B7
+org (Picture_Week3End1*$10000)+$296A
+    db $78,$00,$CC,$30,$B4,$48
+org (Picture_Week3End1*$10000)+$2980
+    db $00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$83,$28,$80,$34,$80
+    db $FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$D7,$D7,$CB,$CB
+org (Picture_Week3End1*$10000)+$29AA
+    db $7C,$00,$57,$28,$4B,$34
+org (Picture_Week3End1*$10000)+$29C0
+    db $00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$0C,$61,$00,$92,$00
+    db $FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$9E,$9E,$6D,$6D
+org (Picture_Week3End1*$10000)+$29EA
+    db $F3,$00,$9E,$61,$6D,$92
+org (Picture_Week3End1*$10000)+$2A00
+    db $00,$FF,$00,$FF,$00,$FC,$01,$FC,$01,$FC,$01,$30,$85,$00,$4B
+org (Picture_Week3End1*$10000)+$2A11
+    db $FF,$FF,$FF,$FF,$FF,$FE,$FE,$FE,$FE,$FE,$FE,$7A,$7A,$B4,$B4
+org (Picture_Week3End1*$10000)+$2A24
+    db $03,$00,$02,$01,$02,$01,$CE,$01,$7A,$85,$B4,$4B
+org (Picture_Week3End1*$10000)+$2A41
+    db $FF
+org (Picture_Week3End1*$10000)+$2A45
+    db $78,$02,$78,$02,$78,$02,$70,$37,$40,$72,$00
+org (Picture_Week3End1*$10000)+$2A56
+    db $FD,$FD,$FD,$FD,$FD,$FD,$F8,$C8,$FD,$8D,$00
+org (Picture_Week3End1*$10000)+$2A64
+    db $87,$00,$85,$02,$85,$02,$8D,$02,$88,$07,$8D
+org (Picture_Week3End1*$10000)+$2A80
+    db $FF,$00,$FF,$00,$FF,$00,$FF,$00,$F3,$00,$00,$00,$8C,$00,$12
+org (Picture_Week3End1*$10000)+$2A91
+    db $00,$FF,$00,$FF,$00,$FF,$00,$F3,$00,$DE,$DE,$73,$73,$ED,$ED,$00
+org (Picture_Week3End1*$10000)+$2AA8
+    db $00,$00,$DE,$00,$73,$8C,$ED,$12
+org (Picture_Week3End1*$10000)+$2AC0
+    db $FF,$00,$FF,$00,$E3,$00,$E8,$00,$88,$00,$08,$00,$0A,$00,$CD,$C0
+    db $FF,$00,$FF,$00,$FF,$1C,$F4,$14,$94,$14,$17,$17,$15,$15,$D2,$12
+    db $00
+org (Picture_Week3End1*$10000)+$2AE4
+    db $1C,$00,$14,$08,$14,$08,$17,$08,$15,$0A,$12,$0D
+org (Picture_Week3End1*$10000)+$2B00
+    db $FF,$00,$FF,$00,$FF,$00,$7F,$00,$1F,$00,$00,$00,$24,$00,$24,$00
+    db $FF,$00,$FF,$00,$FF,$00,$7F,$00,$1F,$00,$7F,$7F,$DB,$DB,$DB,$DB
+    db $00
+org (Picture_Week3End1*$10000)+$2B28
+    db $00,$00,$7F,$00,$DB,$24,$DB,$24
+org (Picture_Week3End1*$10000)+$2B40
+    db $FF,$00,$FF,$00,$FF,$00,$E0,$00,$80,$00,$00,$00,$A5,$00,$C6
+org (Picture_Week3End1*$10000)+$2B51
+    db $00,$FF,$00,$FF,$00,$E0,$00,$80,$00,$FF,$FF,$5A,$5A,$39,$39,$00
+org (Picture_Week3End1*$10000)+$2B6A
+    db $FF,$00,$5A,$A5,$39,$C6
+org (Picture_Week3End1*$10000)+$2B80
+    db $FF,$00,$FF,$00,$FF,$00,$7F,$00,$1F,$00,$00,$00,$22,$00,$22
+org (Picture_Week3End1*$10000)+$2B91
+    db $00,$FF,$00,$FF,$00,$7F,$00,$1F,$00,$F7,$F7,$D5,$D5,$D5,$D5,$00
+org (Picture_Week3End1*$10000)+$2BAA
+    db $F7,$00,$D5,$22,$D5,$22
+org (Picture_Week3End1*$10000)+$2BC0
+    db $FF,$00,$FF,$00,$F1,$00,$E4,$00,$84,$00,$04,$00,$0F,$00,$C4,$C0
+    db $FF,$00,$FF,$00,$FF,$0E,$EA,$0A,$8A,$0A,$1B,$1B,$10,$10,$DB,$1B
+    db $00
+org (Picture_Week3End1*$10000)+$2BE4
+    db $0E,$00,$0A,$04,$0A,$04,$1B,$04,$10,$0F,$1B,$04
+org (Picture_Week3End1*$10000)+$2C00
+    db $FF,$00,$FF,$00,$FF,$00,$7F,$00,$1F,$00,$00,$00,$18,$00,$24,$00
+    db $FF,$00,$FF,$00,$FF,$00,$7F,$00,$1F,$00,$BC,$BC,$E6,$E6,$DA,$DA
+    db $00
+org (Picture_Week3End1*$10000)+$2C28
+    db $00,$00,$BC,$00,$E6,$18,$DA,$24
+org (Picture_Week3End1*$10000)+$2C40
+    db $FF,$00,$FF,$00,$C0,$00,$D2,$00,$92,$00,$12,$00,$12,$00,$D2,$C0
+    db $FF,$00,$FF,$00,$FF,$3F,$ED,$2D,$AD,$2D,$2D,$2D,$2D,$2D,$ED,$2D
+    db $00,$00,$00,$00,$3F,$00,$2D,$12,$2D,$12,$2D,$12,$2D,$12,$2D,$12
+org (Picture_Week3End1*$10000)+$2C80
+    db $FF
+org (Picture_Week3End1*$10000)+$2C86
+    db $7F,$00,$1F,$00,$00,$00,$44,$00,$54,$10,$FF,$00
+org (Picture_Week3End1*$10000)+$2C96
+    db $7F,$00,$1F,$00,$EF,$EF,$AB,$AB,$BB,$AB,$00,$00,$00,$00,$00,$00
+    db $00
+org (Picture_Week3End1*$10000)+$2CAA
+    db $EF,$00,$AB,$44,$AB,$44
+org (Picture_Week3End1*$10000)+$2CC0
+    db $FF,$00,$FF,$00,$FF,$00,$E0,$00,$80,$00,$00,$00,$A4,$00,$C4,$00
+    db $FF,$00,$FF,$00,$FF,$00,$E0,$00,$80,$00,$FF,$FF,$5B,$5B,$3B,$3B
+    db $00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$FF,$00,$5B,$A4,$3B,$C4
+org (Picture_Week3End1*$10000)+$2D00
+    db $FF
+org (Picture_Week3End1*$10000)+$2D04
+    db $C7,$00,$57,$00,$17,$00,$10,$00,$91,$00,$92,$00,$FF,$00
+org (Picture_Week3End1*$10000)+$2D15
+    db $38,$6F,$28,$2F,$28,$EB,$EB,$6E,$6E,$6D,$6D,$00,$00,$00,$00,$38
+    db $00,$28,$10,$28,$10,$EB,$10,$6E,$91,$6D,$92
+org (Picture_Week3End1*$10000)+$2D40
+    db $FF
+org (Picture_Week3End1*$10000)+$2D44
+    db $FE,$00,$E0,$00,$81,$00,$01,$00,$81,$00,$41,$00,$FF,$00
+org (Picture_Week3End1*$10000)+$2D55
+    db $01,$E3,$03,$82,$02,$C2,$C2,$62,$62,$A2,$A2,$00,$00,$00,$00,$01
+    db $00,$03,$00,$02,$01,$C2,$01,$62,$81,$A2,$41
+org (Picture_Week3End1*$10000)+$2D80
+    db $FF
+org (Picture_Week3End1*$10000)+$2D84
+    db $1F,$00,$CF,$00,$2F,$00,$20,$00,$23,$00,$04,$00,$FF,$00
+org (Picture_Week3End1*$10000)+$2D95
+    db $E0,$3F,$30,$DF,$D0,$D7,$D7,$DC,$DC,$FB,$FB,$00,$00,$00,$00,$E0
+    db $00,$30,$C0,$D0,$20,$D7,$20,$DC,$23,$FB,$04
+org (Picture_Week3End1*$10000)+$2DC0
+    db $FF
+org (Picture_Week3End1*$10000)+$2DC6
+    db $E0,$00,$80,$00,$00,$00,$0C,$00,$92,$00,$FF,$00
+org (Picture_Week3End1*$10000)+$2DD6
+    db $E0,$00,$80,$00,$9E,$9E,$F3,$F3,$6D,$6D,$00,$00,$00,$00,$00,$00
+    db $00,$00,$00,$00,$9E,$00,$F3,$0C,$6D,$92
+org (Picture_Week3End1*$10000)+$2E00
+    db $FF
+org (Picture_Week3End1*$10000)+$2E04
+    db $8C,$00,$2D,$00,$2D,$00,$21,$00,$79,$00,$21,$00,$FF,$00
+org (Picture_Week3End1*$10000)+$2E15
+    db $73,$5E,$52,$5E,$52,$DE,$DE,$86,$86,$DE,$DE,$00,$00,$00,$00,$73
+    db $00,$52,$21,$52,$21,$DE,$21,$86,$79,$DE,$21
+org (Picture_Week3End1*$10000)+$2E40
+    db $FF
+org (Picture_Week3End1*$10000)+$2E44
+    db $7F,$00,$60,$00,$00,$00,$00,$00,$18,$00,$24,$00,$FF,$00
+org (Picture_Week3End1*$10000)+$2E55
+    db $80,$E0,$80,$80,$80,$BC,$BC,$E6,$E6,$DA,$DA,$00,$00,$00,$00,$80
+    db $00,$80,$00,$80,$00,$BC,$00,$E6,$18,$DA,$24
+org (Picture_Week3End1*$10000)+$2E80
+    db $FF
+org (Picture_Week3End1*$10000)+$2E86
+    db $7F,$00,$1C,$00,$00,$00,$00,$00,$32,$32,$FF,$00
+org (Picture_Week3End1*$10000)+$2E96
+    db $7F,$00,$1C,$00,$00,$00,$00,$00,$32,$00,$00,$00,$00,$00,$00,$00
+    db $00
+org (Picture_Week3End1*$10000)+$2EAE
+    db $00
+org (Picture_Week3End1*$10000)+$2EC0
+    db $F0,$0F,$F0,$0F,$F8,$07,$FC,$03,$FC,$03,$3F,$00,$1F,$00,$1F,$00
+    db $FF,$0F,$FF,$0F,$FF,$07,$FF,$03,$FF,$03,$3F,$00,$1F,$00,$1F,$00
+    db $00,$00,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$2EEE
+    db $00
+org (Picture_Week3End1*$10000)+$2F00
+    db $FF,$80
+org (Picture_Week3End1*$10000)+$2F0A
+    db $FF,$0C,$FF,$38,$FF,$00,$7F,$80
+org (Picture_Week3End1*$10000)+$2F1A
+    db $F3,$0C,$C7,$38,$FF,$00,$7F
+org (Picture_Week3End1*$10000)+$2F24
+    db $FF,$00,$FF,$00,$FF,$00,$F3,$00,$C7,$00,$FF
+org (Picture_Week3End1*$10000)+$2F40
+    db $2A,$80,$2A,$80,$2A,$80,$2A,$80,$14,$80,$14,$C1,$00,$C1
+org (Picture_Week3End1*$10000)+$2F50
+    db $D5,$D5,$D5,$D5,$D5,$D5,$D5,$D5,$EB,$EB,$EB,$EB,$FF,$FF
+org (Picture_Week3End1*$10000)+$2F60
+    db $55,$2A,$55,$2A,$55,$2A,$55,$2A,$6B,$14,$2A,$14,$3E
+org (Picture_Week3End1*$10000)+$2F80
+    db $48,$03,$78,$03,$40,$03,$48,$03,$48,$03,$30,$03,$00,$87
+org (Picture_Week3End1*$10000)+$2F90
+    db $B7,$B7,$87,$87,$BF,$BF,$B7,$B7,$B7,$B7,$CF,$CF,$FF,$FF
+org (Picture_Week3End1*$10000)+$2FA0
+    db $B4,$48,$84,$78,$BC,$40,$B4,$48,$B4,$48,$CC,$30,$78
+org (Picture_Week3End1*$10000)+$2FC0
+    db $24,$80,$24,$80,$24,$80,$24,$80,$24,$80,$24,$80,$00,$81
+org (Picture_Week3End1*$10000)+$2FD0
+    db $DB,$DB,$DB,$DB,$DB,$DB,$DB,$DB,$DB,$DB,$DB,$DB,$FF,$FF
+org (Picture_Week3End1*$10000)+$2FE0
+    db $5B,$24,$5B,$24,$5B,$24,$5B,$24,$5B,$24,$5B,$24,$7E
+org (Picture_Week3End1*$10000)+$3000
+    db $92,$00,$F3,$00,$82,$00,$92,$00,$92,$00,$61,$00,$00,$0C,$00,$FF
+    db $6D,$6D,$0C,$0C,$7D,$7D,$6D,$6D,$6D,$6D,$9E,$9E,$FF,$FF,$FF,$FF
+    db $6D,$92,$0C,$F3,$7D,$82,$6D,$92,$6D,$92,$9E,$61,$F3,$00,$00
+org (Picture_Week3End1*$10000)+$3040
+    db $49,$00,$C9,$00,$09,$00,$49,$00,$4B,$00,$85,$00,$30,$00,$7F,$80
+    db $B6,$B6,$36,$36,$F6,$F6,$B6,$B6,$B4,$B4,$7A,$7A,$FF,$CF,$FF,$80
+    db $B6,$49,$36,$C9,$F6,$09,$B6,$49,$B4,$4B,$7A,$85,$CF
+org (Picture_Week3End1*$10000)+$3080
+    db $7A,$00,$7A,$00,$7A,$00,$7A,$00,$72,$00,$41,$00,$80,$00,$07,$07
+    db $FD,$85,$FD,$85,$FD,$85,$FD,$85,$F5,$85,$C6,$86,$83,$03,$07,$00
+    db $85,$02,$85,$02,$85,$02,$85,$02,$85,$02,$86,$01,$03
+org (Picture_Week3End1*$10000)+$30C0
+    db $12,$00,$12,$00,$12,$00,$12,$00,$12,$00,$8C,$00,$21,$01,$E7,$A6
+    db $2D,$2D,$2D,$2D,$2D,$2D,$2D,$2D,$ED,$ED,$73,$73,$DF,$FE,$A6,$41
+    db $2D,$12,$2D,$12,$2D,$12,$2D,$12,$ED,$12,$73,$8C,$DE,$00,$00,$00
+org (Picture_Week3End1*$10000)+$3100
+    db $09,$00,$09,$00,$09,$00,$09,$00,$E9,$E0,$E9,$E0,$E0,$80,$EF,$2F
+    db $16,$16,$16,$16,$16,$16,$16,$16,$F6,$16,$F6,$16,$9F,$7F,$2C,$C3
+    db $16,$09,$16,$09,$16,$09,$16,$09,$16,$09,$16,$09,$1F,$00,$00,$00
+org (Picture_Week3End1*$10000)+$3140
+    db $24,$00,$24,$00,$24,$00,$24,$00,$2C,$00,$14,$00,$40,$40,$F0,$90
+    db $DB,$DB,$DB,$DB,$DB,$DB,$DB,$DB,$D3,$D3,$EB,$EB,$FF,$BF,$10,$E0
+    db $DB,$24,$DB,$24,$DB,$24,$DB,$24,$D3,$2C,$EB,$14,$BF,$00,$00,$00
+org (Picture_Week3End1*$10000)+$3180
+    db $84,$00,$84,$00,$84,$00,$B5,$30,$A4,$20,$85,$01,$31,$31,$FF,$9F
+    db $6B,$6B,$4A,$4A,$4A,$4A,$7A,$4B,$6A,$4A,$4B,$4A,$FF,$CE,$80,$7F
+    db $6B,$84,$4A,$84,$4A,$84,$4A,$84,$4A,$84,$4A,$84,$CE,$00,$00,$00
+org (Picture_Week3End1*$10000)+$31C0
+    db $22,$00,$14,$00,$14,$00,$D4,$C0,$48,$40,$09,$01,$8A,$82,$B0,$80
+    db $5D,$5D,$6B,$6B,$2A,$2A,$EA,$2A,$76,$36,$15,$14,$F6,$74,$4C,$CC
+    db $5D,$22,$6B,$14,$2A,$14,$2A,$14,$36,$08,$14,$08,$74,$08,$4C
+org (Picture_Week3End1*$10000)+$3200
+    db $04,$00,$04,$00,$04,$00,$35,$30,$E4,$E0,$03,$00,$38,$38,$FF,$9F
+    db $0A,$0A,$0A,$0A,$0A,$0A,$3A,$0B,$EB,$0B,$0C,$0C,$3F,$07,$80,$7F
+    db $0A,$04,$0A,$04,$0A,$04,$0A,$04,$0B,$04,$0C,$03,$07,$00,$00,$00
+org (Picture_Week3End1*$10000)+$3240
+    db $25,$01,$24,$00,$24,$00,$A4,$80,$24,$00,$19,$01,$42,$42,$F0,$90
+    db $5B,$5A,$5A,$5A,$5A,$5A,$DA,$5A,$DA,$DA,$E7,$E6,$FE,$BC,$10,$E0
+    db $5A,$24,$5A,$24,$5A,$24,$5A,$24,$DA,$24,$E6,$18,$BC,$00,$00,$00
+org (Picture_Week3End1*$10000)+$3280
+    db $1E,$00,$12,$00,$12,$00,$12,$00,$D2,$C0,$12,$00,$00,$00,$FF,$9F
+    db $21,$21,$2D,$2D,$2D,$2D,$2D,$2D,$ED,$2D,$2D,$2D,$3F,$3F,$80,$7F
+    db $21,$1E,$2D,$12,$2D,$12,$2D,$12,$2D,$12,$2D,$12,$3F,$00,$00,$00
+org (Picture_Week3End1*$10000)+$32C0
+    db $44,$00,$28,$00,$28,$00,$A8,$80,$10,$00,$10,$00,$16,$06,$60,$00
+    db $BB,$BB,$D7,$D7,$55,$55,$D5,$55,$6D,$6D,$29,$29,$EF,$E9,$98,$98
+    db $BB,$44,$D7,$28,$55,$28,$55,$28,$6D,$10,$29,$10,$E9,$10,$98,$60
+org (Picture_Week3End1*$10000)+$3300
+    db $84,$00,$84,$00,$84,$00,$B4,$30,$A5,$20,$82,$00,$38,$38,$FF,$9F
+    db $6B,$6B,$4B,$4B,$4B,$4B,$7B,$4B,$6A,$4A,$4D,$4D,$FF,$C7,$80,$7F
+    db $6B,$84,$4B,$84,$4B,$84,$4B,$84,$4A,$85,$4D,$82,$C7,$00,$00,$00
+org (Picture_Week3End1*$10000)+$3340
+    db $92,$00,$93,$00,$92,$00,$92,$00,$92,$00,$91,$00,$04,$04,$F0,$90
+    db $6D,$6D,$6C,$6C,$6D,$6D,$6D,$6D,$6D,$6D,$6E,$6E,$FF,$FB,$10,$E0
+    db $6D,$92,$6C,$93,$6D,$92,$6D,$92,$6D,$92,$6E,$91,$FB,$00,$00,$00
+org (Picture_Week3End1*$10000)+$3380
+    db $41,$00,$C1,$00,$01,$00,$5D,$10,$41,$00,$8C,$0C,$3E,$3E,$FF,$9F
+    db $A2,$A2,$22,$22,$E2,$E2,$B2,$AE,$A2,$A2,$6F,$63,$FF,$C1,$80,$7F
+    db $A2,$41,$22,$C1,$E2,$01,$A2,$41,$A2,$41,$63,$80,$C1,$00,$00,$00
+org (Picture_Week3End1*$10000)+$33C0
+    db $00,$00,$03,$00,$24,$00,$24,$00,$25,$00,$C2,$00,$00,$00,$F0,$90
+    db $8F,$8F,$F4,$F4,$DB,$DB,$DB,$DB,$DA,$DA,$3D,$3D,$E7,$E7,$10,$E0
+    db $8F,$00,$F4,$03,$DB,$24,$DB,$24,$DA,$25,$3D,$C2,$E7,$00,$00,$00
+org (Picture_Week3End1*$10000)+$3400
+    db $90,$00,$8C,$00,$82,$00,$92,$00,$92,$00,$8C,$00,$21,$21,$FF,$9F
+    db $6F,$6F,$73,$73,$7D,$7D,$6D,$6D,$6D,$6D,$73,$73,$FF,$DE,$80,$7F
+    db $6F,$90,$73,$8C,$7D,$82,$6D,$92,$6D,$92,$73,$8C,$DE,$00,$00,$00
+org (Picture_Week3End1*$10000)+$3440
+    db $2D,$0C,$21,$00,$21,$00,$A1,$80,$21,$00,$19,$00,$C0,$C0,$F0,$90
+    db $5E,$52,$52,$52,$52,$52,$D2,$52,$5E,$5E,$66,$66,$FF,$3F,$10,$E0
+    db $52,$21,$52,$21,$52,$21,$52,$21,$5E,$21,$66,$19,$3F,$00,$00,$00
+org (Picture_Week3End1*$10000)+$3480
+    db $24,$00,$3C,$00,$20,$00,$25,$01,$25,$00,$19,$00,$02,$02,$FF,$9F
+    db $DA,$DA,$C2,$C2,$DE,$DE,$DB,$DA,$DA,$DB,$E6,$E7,$BE,$BC,$83,$7C
+    db $DA,$24,$C2,$3C,$DE,$20,$DA,$24,$DA,$24,$E6,$18,$BC,$00,$00,$00
+org (Picture_Week3End1*$10000)+$34C0
+    db $0F,$0F,$03,$03,$03,$03,$83,$81,$F3,$F2,$F9,$79,$FC,$1C,$7E,$46
+    db $0F,$00,$03,$00,$03,$00,$81,$02,$F2,$01,$79,$80,$1C,$E0,$46,$38
+    db $00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$3500
+    db $0F,$00,$8F,$80,$8F,$80,$83,$80,$C0,$C0,$F8,$78,$FC,$BC,$7E,$5E
+    db $0F,$00,$8F,$00,$8F,$00,$83,$00,$C0,$00,$78,$80,$BC,$40,$5E,$20
+    db $00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$3540
+    db $F0,$0F,$F0,$0F,$F8,$07,$FC,$03,$FC,$03,$3F,$00,$1F,$00,$0F,$00
+    db $FF,$0F,$FF,$0F,$FF,$07,$FF,$03,$FF,$03,$3F,$00,$1F,$00,$0F,$00
+    db $00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$3580
+    db $FF,$81,$FF,$00,$FF,$00,$FF,$01,$FF,$00,$FF,$00,$FF,$00,$FF,$00
+    db $7E,$81,$FF,$00,$FF,$00,$FE,$01,$FF,$00,$FF,$00,$FF,$00,$FF,$00
+    db $7E,$00,$FF,$00,$FF,$00,$FE,$00,$FF,$00,$FF,$00,$7F,$00,$7F,$00
+org (Picture_Week3End1*$10000)+$35C0
+    db $00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$84,$31,$00
+    db $FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF
+org (Picture_Week3End1*$10000)+$35DE
+    db $CE,$CE,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$35EC
+    db $7B,$00,$CE,$31
+org (Picture_Week3End1*$10000)+$3601
+    db $FF
+org (Picture_Week3End1*$10000)+$3607
+    db $FE,$00,$FE,$00,$FE,$00,$18,$42,$00
+org (Picture_Week3End1*$10000)+$3618
+    db $FF,$FF,$FF,$FF,$FF,$FF,$BD,$BD,$00
+org (Picture_Week3End1*$10000)+$3626
+    db $01,$00,$01,$00,$01,$00,$E7,$00,$BD,$42
+org (Picture_Week3End1*$10000)+$3641
+    db $FF
+org (Picture_Week3End1*$10000)+$3647
+    db $3F,$80,$3F,$80,$3F,$80,$3C,$81,$38
+org (Picture_Week3End1*$10000)+$3658
+    db $7F,$7F,$7F,$7F,$7F,$7F,$7E,$7E,$00
+org (Picture_Week3End1*$10000)+$3666
+    db $C0,$00,$40,$80,$40,$80,$43,$80,$46,$81
+org (Picture_Week3End1*$10000)+$3681
+    db $FF,$00,$FF,$01,$FE
+org (Picture_Week3End1*$10000)+$368A
+    db $0F,$F0,$30,$00,$86,$00
+org (Picture_Week3End1*$10000)+$3693
+    db $FF,$FF,$FE
+org (Picture_Week3End1*$10000)+$369B
+    db $F0,$FF,$CF,$79,$79,$00
+org (Picture_Week3End1*$10000)+$36AC
+    db $CF,$00,$79,$86
+org (Picture_Week3End1*$10000)+$36C0
+    db $FF
+org (Picture_Week3End1*$10000)+$36C4
+    db $FE,$00,$FC,$00,$F0,$00,$C1,$01,$83,$03,$19,$01,$FF,$00
+org (Picture_Week3End1*$10000)+$36D4
+    db $FE,$00,$FC,$00,$F0,$00,$C1,$00,$BF,$3C,$E7,$E6,$00
+org (Picture_Week3End1*$10000)+$36EC
+    db $3C,$00,$E6,$18
+org (Picture_Week3End1*$10000)+$3700
+    db $0F,$0E,$0F,$0D,$0E,$0C,$00,$00,$1C,$00,$D2,$C0,$D2,$C0,$D2,$80
+    db $0E,$01,$0D,$02,$0C,$02,$3E,$3E,$23,$23,$ED,$2D,$ED,$2D,$AD,$6D
+    db $00
+org (Picture_Week3End1*$10000)+$3726
+    db $3E,$00,$23,$1C,$2D,$12,$2D,$12,$2D,$12
+org (Picture_Week3End1*$10000)+$3740
+    db $CF,$4C,$0F,$0D,$0E,$08,$18,$18,$FA,$F0,$FA,$E0,$00,$00,$52,$00
+    db $4C,$83,$0D,$02,$08,$06,$1F,$07,$F5,$0D,$E5,$1D,$FF,$FF,$AD,$AD
+    db $00
+org (Picture_Week3End1*$10000)+$3766
+    db $07,$00,$05,$02,$05,$02,$FF,$00,$AD,$52
+org (Picture_Week3End1*$10000)+$3780
+    db $BF,$B4,$7F,$20,$FF,$40,$FF,$80,$FF,$00,$FF,$00,$04,$02,$50,$00
+    db $B3,$0C,$1F,$60,$3F,$C0,$7F,$80,$FF,$00,$FF,$00,$FF,$FB,$AF,$AF
+    db $03,$00,$1F,$00,$3F,$00,$7C,$00,$E0,$00,$C0,$00,$F9,$00,$AF,$50
+org (Picture_Week3End1*$10000)+$37C0
+    db $FF,$30,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$18,$00,$C3,$00
+    db $C0,$3F,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$E7,$3C,$3C
+    db $C0,$00,$FF,$00,$FF,$00,$F0,$00,$60
+org (Picture_Week3End1*$10000)+$37EC
+    db $E7,$00,$3C,$C3
+org (Picture_Week3End1*$10000)+$3800
+    db $FF,$C0,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$61,$00,$0C,$00
+    db $3F,$C0,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$9E,$F3,$F3
+    db $3F,$00,$FF,$00,$FF,$00,$F0,$00,$60
+org (Picture_Week3End1*$10000)+$382C
+    db $9E,$00,$F3,$0C
+org (Picture_Week3End1*$10000)+$3840
+    db $87,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$81,$06,$30,$03
+    db $F8,$7F,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$7E,$CF,$CF
+    db $F8,$00,$FF,$00,$FF,$00,$F0,$00,$60
+org (Picture_Week3End1*$10000)+$386C
+    db $78,$00,$CC,$30
+org (Picture_Week3End1*$10000)+$3880
+    db $FF,$C0,$FF,$00,$FF,$00,$81,$00,$BD,$00,$85,$00,$E9,$00,$E8,$00
+    db $3F,$C0,$FF,$00,$FF,$00,$FF,$7E,$C3,$42,$FB,$7A,$F7,$16,$F7,$17
+    db $3F,$00,$FF,$00,$FF,$00,$FE,$00,$42,$3C,$7A,$04,$16,$08,$17,$08
+org (Picture_Week3End1*$10000)+$38C0
+    db $FF,$30,$FF,$00,$FF,$00,$F8,$00,$FA,$00,$FA,$00,$0A,$00,$62,$00
+    db $C0,$3F,$FF,$00,$FF,$00,$FF,$07,$FD,$05,$FD,$05,$FD,$F5,$9D,$9D
+    db $C0,$00,$FF,$00,$FF,$00,$F7,$00,$65,$02,$05,$02,$F5,$02,$9D,$62
+org (Picture_Week3End1*$10000)+$3900
+    db $FF,$C0,$FF,$00,$FF,$00,$E3,$00,$EB,$00,$EB,$00,$88,$02,$28,$00
+    db $3F,$C0,$FF,$00,$FF,$00,$FF,$1C,$F7,$14,$F7,$14,$F7,$77,$D7,$D7
+    db $3F,$00,$FF,$00,$FF,$00,$FC,$00,$74,$08,$14,$08,$75,$08,$D7,$28
+org (Picture_Week3End1*$10000)+$3940
+    db $0F,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$19,$06,$C0,$0F
+    db $F0
+org (Picture_Week3End1*$10000)+$3953
+    db $00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$E6,$3F,$3F,$F0,$00,$FF
+    db $00,$FF,$00,$F0,$00,$60
+org (Picture_Week3End1*$10000)+$396C
+    db $E0,$00,$30,$C0
+org (Picture_Week3End1*$10000)+$3980
+    db $FF,$C0,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$F9,$06,$F0,$0F
+    db $3F,$C0,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$06,$FF,$0F
+    db $3F,$00,$FF,$00,$FF,$00,$F0,$00,$60,$00,$00,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$39C0
+    db $FF,$30,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$F9,$06,$F0,$0F
+    db $C0,$3F,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$06,$FF,$0F
+    db $C0,$00,$FF,$00,$FF,$00,$F0,$00,$60
+org (Picture_Week3End1*$10000)+$39EC
+    db $00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$3A00
+    db $FF,$C2,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FB,$04,$F0,$0F
+    db $3C,$C3,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$04,$FF,$0F
+org (Picture_Week3End1*$10000)+$3A22
+    db $FF,$00,$FF,$00,$F3,$00,$60
+org (Picture_Week3End1*$10000)+$3A2C
+    db $00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$3A40
+    db $DF,$D3,$EF,$4B,$F7,$21,$FF,$1D,$FF,$0C,$FD,$04,$FE,$02,$FF,$03
+    db $D3,$0C,$8B,$64,$C1,$36,$ED,$12,$F4,$0B,$F8,$05,$FE,$00,$FF,$00
+    db $00,$00,$80,$00,$C0,$00,$E0,$00,$70,$00,$38,$00,$3C,$00,$3C,$00
+org (Picture_Week3End1*$10000)+$3A80
+    db $3F,$27,$0F,$0B,$07,$03,$83,$81,$F3,$F2,$F9,$79,$FC,$1C,$7E,$46
+    db $27,$18,$0B,$04,$03,$04,$81,$02,$F2,$01,$79,$80,$1C,$E0,$46,$38
+    db $00,$00,$00
+org (Picture_Week3End1*$10000)+$3AA6
+    db $00,$00,$00,$00,$00,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$3AC0
+    db $0F,$00,$07,$00,$07,$00,$83,$80,$C0,$C0,$F8,$78,$FC,$BC,$7E,$5E
+    db $0F,$00,$07,$00,$07,$00,$83,$00,$C0,$00,$78,$80,$BC,$40,$5E,$20
+    db $00
+org (Picture_Week3End1*$10000)+$3B00
+    db $FF,$00,$FF,$00,$DF,$20,$0F,$F0,$07,$F8,$03,$FC,$03,$FC,$03,$FC
+    db $FF,$00,$FF,$00,$FF,$20,$FF,$F0,$FF,$F8,$FF,$FC,$FF,$FC,$FF,$FC
+    db $47,$00,$03,$00,$01,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$3B40
+    db $49,$00,$09,$00,$39,$80
+org (Picture_Week3End1*$10000)+$3B4A
+    db $59,$00,$29
+org (Picture_Week3End1*$10000)+$3B4F
+    db $80,$B6,$B6,$F6,$F6,$C6,$C6
+org (Picture_Week3End1*$10000)+$3B5A
+    db $A6,$A6,$D6,$D6
+org (Picture_Week3End1*$10000)+$3B60
+    db $B6,$49,$F6,$09,$46,$39
+org (Picture_Week3End1*$10000)+$3B6A
+    db $A6,$59,$D6,$29,$7F
+org (Picture_Week3End1*$10000)+$3B80
+    db $A5,$00,$24,$00,$24,$00,$24,$00,$24,$00,$25,$00,$22,$00,$00,$08
+    db $5A,$5A,$DB,$DB,$DB,$DB,$DB,$DB,$DB,$DB,$DA,$DA,$DD,$DD,$FF,$FF
+    db $5A,$A5,$DB,$24,$DB,$24,$DB,$24,$DB,$24,$DA,$25,$DD,$22,$F7,$00
+org (Picture_Week3End1*$10000)+$3BC0
+    db $82,$38,$82,$38,$81,$38,$80,$38,$82,$38,$8A,$30,$B9,$00,$7C,$00
+    db $7D,$7D,$7D,$7D,$7E,$7E,$7F,$7F,$7D,$7D,$7D,$75,$7E,$46,$FF,$83
+    db $45,$82,$45,$82,$46,$81,$47,$80,$45,$82,$45,$82,$46,$81,$83,$00
+org (Picture_Week3End1*$10000)+$3C00
+    db $49,$00,$09,$00,$8F,$00,$48,$00,$49,$00,$49,$00,$86,$00,$00,$00
+    db $B6,$B6,$F6,$F6,$70,$70,$B7,$B7,$B6,$B6,$B6,$B6,$79,$79,$CF,$CF
+    db $B6,$49,$F6,$09,$70,$8F,$B7,$48,$B6,$49,$B6,$49,$79,$86,$CF
+org (Picture_Week3End1*$10000)+$3C40
+    db $25,$00,$25,$01,$3C,$00,$20,$00,$24,$00,$25,$01,$19,$01,$C3,$82
+    db $DA,$DB,$DB,$DA,$C2,$C2,$DE,$DE,$DA,$DA,$DB,$DA,$E7,$E6,$BE,$7D
+    db $DA,$24,$DA,$24,$C2,$3C,$DE,$20,$DA,$24,$DA,$24,$E6,$18,$3C
+org (Picture_Week3End1*$10000)+$3C80
+    db $D2,$40,$1C,$00,$10,$00,$17,$03,$D7,$C3,$D3,$C2,$D7,$84,$C7,$04
+    db $6D,$AD,$23,$23,$2E,$2E,$2B,$2C,$EA,$2D,$E9,$2A,$AF,$68,$3F,$F8
+    db $2D,$12,$23,$1C,$2E,$10,$28,$10,$28,$10,$29,$10,$2B,$10,$3B
+org (Picture_Week3End1*$10000)+$3CC0
+    db $62,$00,$4A,$00,$5A,$00,$5A,$00,$5A,$00,$5A,$00,$5A,$00,$10,$08
+    db $9D,$9D,$BD,$B5,$BD,$A5,$BD,$A5,$BD,$A5,$BD,$A5,$BD,$A5,$FF,$EF
+    db $9D,$62,$BD,$42,$BD,$42,$BD,$42,$A5,$42,$A5,$42,$A5,$42,$E7,$00
+org (Picture_Week3End1*$10000)+$3D00
+    db $69,$00,$49,$00,$49,$00,$49,$00,$49,$00,$49,$00,$48,$00,$00,$02
+    db $96,$96,$B6,$B6,$B6,$B6,$B6,$B6,$B6,$B6,$B6,$B6,$B7,$B7,$FF,$FF
+    db $96,$69,$B6,$49,$B6,$49,$B6,$49,$B6,$49,$B6,$49,$B7,$48,$FD,$00
+org (Picture_Week3End1*$10000)+$3D40
+    db $24,$00,$24,$00,$07,$00,$04,$00,$24,$00,$24,$00,$C3
+org (Picture_Week3End1*$10000)+$3D4F
+    db $18,$DB,$DB,$DB,$DB,$F8,$F8,$FB,$FB,$DB,$DB,$DB,$DB,$3C,$3C
+org (Picture_Week3End1*$10000)+$3D60
+    db $DB,$24,$DB,$24,$F8,$07,$FB,$04,$DB,$24,$DB,$24,$3C,$C3,$E7
+org (Picture_Week3End1*$10000)+$3D80
+    db $92,$00,$90,$00,$8C,$00,$02,$00,$92,$00,$92,$00,$0C,$00,$00,$61
+    db $6D,$6D,$6F,$6F,$73,$73,$FD,$FD,$6D,$6D,$6D,$6D,$F3,$F3,$FF,$FF
+    db $6D,$92,$6F,$90,$73,$8C,$FD,$02,$6D,$92,$6D,$92,$F3,$0C,$9E
+org (Picture_Week3End1*$10000)+$3DC0
+    db $48,$03,$40,$03,$30,$03,$08,$03,$48,$03,$48,$03,$30,$03,$00,$87
+    db $B7,$B7,$BF,$BF,$CF,$CF,$F7,$F7,$B7,$B7,$B7,$B7,$CF,$CF,$FF,$FF
+    db $B4,$48,$BC,$40,$CC,$30,$F4,$08,$B4,$48,$B4,$48,$CC,$30,$78
+org (Picture_Week3End1*$10000)+$3E00
+    db $08,$C2,$10,$C2,$10,$C6,$10,$86,$20,$86,$20,$80,$3C,$80,$00,$81
+    db $F7,$F7,$EF,$EF,$EF,$EF,$EF,$EF,$DF,$DF,$DF,$DF,$C3,$C3,$FF,$FF
+    db $35,$08,$2D,$10,$29,$10,$69,$10,$59,$20,$5F,$20,$43,$3C,$7E
+org (Picture_Week3End1*$10000)+$3E40
+    db $92,$00,$92,$00,$F2,$00,$82,$00,$92,$00,$92,$00,$62,$00,$00,$08
+    db $6D,$6D,$6D,$6D,$0D,$0D,$7D,$7D,$6D,$6D
+org (Picture_Week3End1*$10000)+$3E5C
+    db $9D,$9D,$FF,$FF,$6D,$92,$6D,$92,$0D,$F2,$7D,$82,$6D,$92,$6D,$92
+    db $9D,$62,$F7,$00
+org (Picture_Week3End1*$10000)+$3E80
+    db $59,$00,$48,$00,$48,$02,$49,$00,$49,$00,$59,$00,$28,$00,$00,$86
+    db $A6,$A6,$B7,$B7,$B7,$B7,$B6,$B6,$B6,$B6,$A6,$A6,$D7,$D7,$FF,$FF
+    db $A6,$59,$B7,$48,$B5,$48,$B6,$49,$B6,$49,$A6,$59,$D7,$28,$79
+org (Picture_Week3End1*$10000)+$3EC0
+    db $20,$0F,$20,$0F,$E0,$0F,$20,$0F,$20,$00,$66,$00,$A6,$00,$00,$00
+    db $DF,$DF,$DF,$DF,$1F,$1F,$DF,$DF,$DF,$DF,$99,$99,$59,$59
+org (Picture_Week3End1*$10000)+$3EE0
+    db $D0,$20,$D0,$20,$10,$E0,$D0,$20,$DF,$20,$99,$66,$59,$A6,$FF
+org (Picture_Week3End1*$10000)+$3F00
+    db $FF,$02,$FF,$00,$FF,$00,$7F,$80,$0F,$F0,$0F,$F0,$0F,$F0,$00,$FF
+    db $FC,$03,$FF,$00,$FF,$00,$FF,$80,$FF,$F0,$FF,$F0,$FF,$F0
+org (Picture_Week3End1*$10000)+$3F20
+    db $3C,$00,$07,$00,$03,$00,$03,$00,$00,$00,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$3F40
+    db $00,$FF,$00,$FF,$01,$FE,$03,$FC,$03,$FC,$03,$FC,$03,$FC,$03,$FC
+    db $FF,$FF,$FF,$FF,$FF,$FE,$FF,$FC,$FF,$FC,$FF,$FC,$FF,$FC,$FF,$FC
+    db $00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$3F80
+    db $FF,$00,$FE,$00,$FE,$00,$FC,$00,$F0,$00,$C1,$01,$83,$03,$87,$07
+    db $FF,$00,$FE,$00,$FE,$00,$FC,$00,$F0,$00,$C1,$00,$83,$00,$87,$00
+    db $00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$3FC0
+    db $0F,$0E,$0F,$0D,$0E,$0C,$1C,$18,$3C,$34,$F9,$E9,$F3,$D3,$E7,$A6
+    db $0E,$01,$0D,$02,$0C,$02,$18,$04,$34,$08,$E9,$10,$D3,$20,$A6,$41
+org (Picture_Week3End1*$10000)+$3FE6
+    db $00,$00,$00,$00,$00,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$4000
+    db $CF,$4C,$0F,$0D,$0E,$08,$1F,$1B,$FF,$F3,$FB,$E2,$F7,$84,$EF,$2C
+    db $4C,$83,$0D,$02,$08,$06,$1B,$04,$F2,$0D,$E1,$1A,$87,$70,$2F,$C0
+org (Picture_Week3End1*$10000)+$4026
+    db $00,$00,$00,$00,$01,$00,$03,$00,$03,$00
+org (Picture_Week3End1*$10000)+$4040
+    db $BF,$B4,$7F,$20,$FF,$40,$FF,$80,$FF,$00,$FF,$00,$FF,$00,$F0,$0F
+    db $B3,$0C,$1F,$60,$3F,$C0,$7F,$80,$FF,$00,$FF,$00,$FF,$00,$FF,$0F
+    db $03,$00,$1E,$00,$3C,$00,$7C,$00,$E0,$00,$C0,$00,$C0
+org (Picture_Week3End1*$10000)+$4080
+    db $F0,$0F,$F0,$0F,$F0,$0F,$E0,$1F,$00,$FF,$00,$FF,$00,$FF,$00,$FF
+    db $FF,$0F,$FF,$0F,$FF,$0F,$FF,$1F,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF
+    db $C0,$00,$00
+org (Picture_Week3End1*$10000)+$40AC
+    db $00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$40C0
+    db $03,$FC,$03,$FC,$03,$FC,$03,$FC,$03,$FC,$03,$FC,$03,$FC,$03,$FC
+    db $FF,$FC,$FF,$FC,$FF,$FC,$FF,$FC,$FF,$FC,$FF,$FC,$FF,$FC,$FF,$FC
+org (Picture_Week3End1*$10000)+$40EC
+    db $00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$4100
+    db $0F,$0E,$1F,$1D,$1E,$1C,$1F,$1B,$1F,$1B,$1F,$1B,$1F,$1B,$1F,$1A
+    db $0E,$01,$1D,$02,$1C,$02,$19,$06,$19,$06,$19,$06,$19,$06,$18,$07
+    db $00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$4140
+    db $CF,$4C,$0F,$0D,$0E,$04,$7F,$63,$7F,$63,$7F,$63,$7F,$62,$7F,$61
+    db $4C,$83,$0D,$02,$04,$0A,$61,$1E,$61,$1E,$61,$1E,$60,$1F,$60,$1F
+    db $00,$00,$00
+org (Picture_Week3End1*$10000)+$416C
+    db $00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$4180
+    db $BF,$B4,$7F,$20,$FF,$40,$FF,$40,$FF,$40,$FF,$40,$FF,$C0,$FF,$80
+    db $B3,$0C,$1F,$60,$3F,$C0,$3F,$C0,$3F,$C0,$3F,$C0,$BF,$40,$BF,$40
+    db $03,$00,$1E,$00,$3C,$00,$3C,$00,$3C,$00,$3E,$00,$3F,$00,$3F,$00
+org (Picture_Week3End1*$10000)+$41C0
+    db $F0,$0F,$F0,$0F,$F0,$0F,$C0,$3F,$C0,$3F,$F0,$0F,$F0,$0F,$F0,$0F
+    db $FF,$0F,$FF,$0F,$FF,$0F,$FF,$3F,$FF,$3F,$FF,$0F,$FF,$0F,$FF,$0F
+    db $C0,$00,$00
+org (Picture_Week3End1*$10000)+$41EC
+    db $00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$4207
+    db $FF,$00,$FF,$00,$FF,$01,$FE,$00,$FF
+org (Picture_Week3End1*$10000)+$4218
+    db $FF,$FF,$FF,$FF,$FF,$FE,$FF,$FF
+org (Picture_Week3End1*$10000)+$4226
+    db $00,$00,$00,$00,$00,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$4246
+    db $00,$FF,$30,$CF,$18,$E7,$D9,$26,$E8,$17
+org (Picture_Week3End1*$10000)+$4257
+    db $FF,$FF,$CF,$FF,$E7,$FF,$26,$FF,$17
+org (Picture_Week3End1*$10000)+$426C
+    db $00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$4286
+    db $00,$FF,$30,$CF,$19,$E6,$D9,$26,$E9,$16
+org (Picture_Week3End1*$10000)+$4297
+    db $FF,$FF,$CF,$FF,$E6,$FF,$26,$FF,$16
+org (Picture_Week3End1*$10000)+$42AC
+    db $00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$42C6
+    db $00,$FF,$C0,$3F,$80,$7E,$B8,$46,$70,$8F
+org (Picture_Week3End1*$10000)+$42D7
+    db $FF,$FF,$3F,$FE,$7E,$FE,$46,$FE,$8E
+org (Picture_Week3End1*$10000)+$42EB
+    db $01,$00,$01,$00,$00
+org (Picture_Week3End1*$10000)+$4301
+    db $FF
+org (Picture_Week3End1*$10000)+$4306
+    db $00,$FF,$00,$8F,$01,$8A,$71,$72,$71,$76,$FF,$FF,$FF,$FF
+org (Picture_Week3End1*$10000)+$4317
+    db $FF,$8F,$8F,$8B,$8A,$73,$72,$73,$72,$00,$00
+org (Picture_Week3End1*$10000)+$4326
+    db $00,$00,$00,$70,$00,$74,$00,$8C,$00,$88
+org (Picture_Week3End1*$10000)+$4347
+    db $FF,$00,$8F,$00,$8B,$70,$73,$70,$77
+org (Picture_Week3End1*$10000)+$4356
+    db $FF,$FF,$8F,$8F,$8B,$8B,$73,$73,$73,$73
+org (Picture_Week3End1*$10000)+$4366
+    db $00,$00,$00,$70,$00,$74,$00,$8C,$00,$88
+org (Picture_Week3End1*$10000)+$4381
+    db $FF
+org (Picture_Week3End1*$10000)+$4386
+    db $00,$FF,$00,$FF,$20,$DF,$E0,$1F,$F0,$0F,$FF,$FF,$FF,$FF
+org (Picture_Week3End1*$10000)+$4397
+    db $FF,$FF,$FF,$FF,$DF,$FF,$1F,$FF,$0F,$00,$00
+org (Picture_Week3End1*$10000)+$43AC
+    db $00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$43C0
+    db $02,$FC,$02,$FC,$00,$FC,$00,$FC,$00,$FC,$00,$FC,$00,$FC,$00,$FC
+    db $FE,$FC,$FE,$FC,$FC,$FC,$FC,$FC,$FC,$FC,$FC,$FC,$FC,$FC,$FC,$FC
+org (Picture_Week3End1*$10000)+$43E6
+    db $00,$00,$00,$00,$00,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$4400
+    db $1F,$11,$3F,$21,$3F,$21,$7F,$61,$7F,$61,$7F,$61,$7F,$62,$7F,$62
+    db $10,$0F,$20,$1F,$20,$1F,$60,$1F,$60,$1F,$60,$1F,$60,$1F,$60,$1F
+org (Picture_Week3End1*$10000)+$442C
+    db $00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$4440
+    db $BF,$31,$9F,$19,$9F,$19,$9F,$19,$9F,$19,$BF,$B1,$BF,$B1,$3F,$22
+    db $30,$8F,$18,$87,$18,$87,$18,$87,$18,$87,$B0,$0F,$B0,$0F,$20,$1F
+org (Picture_Week3End1*$10000)+$446C
+    db $00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$4480
+    db $FF,$60,$FF,$40,$FF,$40,$FF,$40,$FF,$40,$FF,$60,$FF,$80,$FF,$C0
+    db $5F,$A0,$5F,$A0,$5F,$A0,$5F,$A0,$5F,$A0,$5F,$A0,$BF,$40,$BF,$40
+    db $1E,$00,$1C,$00,$1C,$00,$1C,$00,$1C,$00,$1E,$00,$3F,$00,$3F,$00
+org (Picture_Week3End1*$10000)+$44C0
+    db $E0,$1F,$C0,$3F,$C0,$3F,$C0,$3F,$C0,$3F,$F0,$0F,$F0,$0F,$F0,$0F
+    db $FF,$1F,$FF,$3F,$FF,$3F,$FF,$3F,$FF,$3F,$FF,$0F,$FF,$0F,$FF,$0F
+org (Picture_Week3End1*$10000)+$44E6
+    db $00,$00,$00,$00,$00,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$4500
+    db $60,$9F
+org (Picture_Week3End1*$10000)+$4508
+    db $C0,$3F,$81,$7E,$B9,$46,$71,$8E,$FF,$9F
+org (Picture_Week3End1*$10000)+$4519
+    db $3F,$FF,$7E,$FF,$46,$FF,$8E
+org (Picture_Week3End1*$10000)+$452C
+    db $00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$4540
+    db $60,$9F,$00,$FF,$00,$FF,$00,$FF,$C0,$3F,$80,$7F,$B9,$46,$70,$8F
+    db $FF,$9F,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$3F,$FF,$7F,$FF,$46,$FF,$8F
+org (Picture_Week3End1*$10000)+$4580
+    db $60,$9F,$00,$FF,$00,$FF,$00,$FF,$30,$CF,$18,$E7,$D9,$26,$E8,$17
+    db $FE,$9E,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$CF,$FF,$E7,$FF,$26,$FF,$17
+    db $00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$45C0
+    db $00,$8F,$00,$FF,$00,$FF,$00,$FF,$30,$CF,$18,$E6,$D8,$26,$E8,$17
+    db $03,$03,$8F,$8F,$8F,$8F,$FF,$FF,$FF,$CF,$FE,$E6,$FE,$26,$FE,$16
+    db $00,$70,$00,$00,$00,$00,$00,$00,$00,$00,$00,$01,$00,$01,$00
+org (Picture_Week3End1*$10000)+$4600
+    db $60,$9F,$00,$FF,$00,$FF,$00,$FF,$00,$8F,$00,$8B,$71,$72,$70,$77
+    db $FE,$9E,$FF,$FF,$FF,$FF,$FF,$FF,$8F,$8F,$8B,$8B,$73,$72,$73,$73
+    db $00,$00,$00,$00,$00,$00,$00,$00,$00,$70,$00,$74,$00,$8C,$00,$88
+org (Picture_Week3End1*$10000)+$4640
+    db $00,$8F,$00,$FF,$00,$FF,$00,$FF,$30,$CF,$19,$E6,$D9,$26,$E9,$16
+    db $03,$03,$8F,$8F,$8F,$8F,$FF,$FF,$FF,$CF,$FF,$E6,$FF,$26,$FF,$16
+    db $00,$70,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$4680
+    db $00,$FF,$00,$FF,$00,$FF,$00,$FF,$C0,$3F,$80,$7F,$B8,$47,$70,$8F
+    db $FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$3F,$FF,$7F,$FF,$47,$FF,$8F
+    db $00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$46C0
+    db $F0,$0F,$F8,$07,$FC,$03,$FC,$03,$FC,$03,$1C,$03,$1C,$03,$0C,$03
+    db $FF,$0F,$FF,$07,$FF,$03,$FF,$03,$FF,$03,$1F,$03,$1F,$03,$0F,$03
+    db $00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$4700
+    db $00,$FC,$00,$FC,$02,$FC,$03,$FC,$03,$FC,$03,$FC,$03,$FC,$03,$FC
+    db $FC,$FC,$FC,$FC,$FE,$FC,$FF,$FC,$FF,$FC,$FF,$FC,$FF,$FC,$FF,$FC
+    db $00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$4740
+    db $7F,$63,$7F,$73,$7F,$7B,$1F,$1B,$1F,$1B,$1F,$1B,$1F,$1B,$1F,$1A
+    db $61,$1E,$71,$0E,$79,$06,$19,$06,$19,$06,$19,$06,$19,$06,$18,$07
+    db $00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$4780
+    db $7F,$63,$7F,$63,$7F,$63,$7F,$63,$7F,$63,$7F,$63,$7F,$62,$7F,$61
+    db $61,$1E,$61,$1E,$61,$1E,$61,$1E,$61,$1E,$61,$1E,$60,$1F,$60,$1F
+    db $00
+org (Picture_Week3End1*$10000)+$47A8
+    db $00,$00,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$47C0
+    db $FF,$40,$FF,$40,$FF,$40,$FF,$40,$FF,$40,$FF,$40,$FF,$C0,$FF,$80
+    db $3F,$C0,$3F,$C0,$3F,$C0,$3F,$C0,$3F,$C0,$3F,$C0,$BF,$40,$BF,$40
+    db $3E,$00,$3C,$00,$3C,$00,$3C,$00,$3C,$00,$3E,$00,$3F,$00,$3F
+org (Picture_Week3End1*$10000)+$4800
+    db $E0,$1F,$C0,$3F,$C0,$3F,$C0,$3F,$C0,$3E,$F1,$0C,$F1,$0C,$F1,$0C
+    db $FF,$1F,$FF,$3F,$FF,$3F,$FF,$3F,$FE,$3E,$FC,$0D,$FC,$0D,$FC,$0D
+    db $00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$01,$00,$01,$00,$01
+org (Picture_Week3End1*$10000)+$4840
+    db $00,$FF,$00,$FF,$00,$FF,$00,$0F,$F0,$07,$98,$03,$68,$03,$68,$03
+    db $FF,$FF,$FF,$FF,$FF,$FF,$0F,$0F,$07,$F7,$63,$9B,$93,$6B,$93,$6B
+    db $00,$00,$00,$00,$00,$00,$00,$00,$F0,$00,$F8,$00,$F8,$00,$F8
+org (Picture_Week3End1*$10000)+$4880
+    db $60,$9F,$00,$FF,$00,$FF,$00,$FF,$30,$CF,$19,$E6,$D9,$26,$E9,$16
+    db $FF,$9F,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$CF,$FF,$E6,$FF,$26,$FF,$16
+    db $00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$48C0
+    db $60,$9F,$00,$FF,$00,$FF,$00,$FF,$C0,$3F,$81,$7E,$BB,$44,$72,$8D
+    db $FF,$9F,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$3F,$FE,$7E,$FC,$44,$FD,$8C
+    db $00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$01
+org (Picture_Week3End1*$10000)+$4900
+    db $60,$9F,$00,$FF,$00,$FF,$7F,$80,$83,$7F,$3E,$F0,$71,$E0,$E0,$C3
+    db $FF,$9F,$FF,$FF,$FF,$FF,$80,$80,$7C,$03,$C1,$31,$80,$6E,$00,$DC
+    db $00,$00,$00,$00,$00,$00,$00,$00,$7F,$00,$F0,$00,$E0,$00,$C3
+org (Picture_Week3End1*$10000)+$4940
+    db $60,$9F,$00,$FF,$00,$FF,$FF,$00,$1F,$FF,$EE,$E0,$F1
+org (Picture_Week3End1*$10000)+$494F
+    db $FF,$FF,$9F,$FF,$FF,$FF,$FF,$00,$00,$E0,$1F,$11,$F1,$00,$0E,$00
+    db $00,$00,$00,$00,$00,$00,$00,$00,$00,$FF,$00,$E0,$00,$00,$00
+org (Picture_Week3End1*$10000)+$4980
+    db $60,$9F,$00,$FF,$00,$FF,$FF,$00,$1F,$FF,$EE,$E0,$F1,$00,$00,$FF
+    db $FE,$9E,$FF,$FF,$FF,$FF,$00,$00,$E0,$1F,$11,$F1,$00,$0E,$00,$00
+    db $00,$00,$00,$00,$00,$00,$00,$00,$FF,$00,$E0,$00,$00,$00
+org (Picture_Week3End1*$10000)+$49C0
+    db $00,$8F,$00,$FF,$00,$FF,$FF,$00,$1F,$FF,$EE,$E0,$F1
+org (Picture_Week3End1*$10000)+$49CF
+    db $FF,$03,$03,$8F,$8F,$8F,$8F,$00,$00,$E0,$1F,$11,$F1,$00,$0E,$00
+    db $00,$00,$70,$00,$00,$00,$00,$00,$00,$FF,$00,$E0,$00,$00,$00
+org (Picture_Week3End1*$10000)+$4A00
+    db $00,$FF,$00,$FF,$00,$FF,$FF,$00,$1F,$FF,$EE,$E0,$F1,$00,$00,$FF
+    db $FF,$FF,$FF,$FF,$FF,$FF,$00,$00,$E0,$1F,$11,$F1,$00,$0E,$00,$00
+    db $00,$00,$00,$00,$00,$00,$00,$00,$FF,$00,$E0,$00,$00,$00
+org (Picture_Week3End1*$10000)+$4A40
+    db $00,$FF,$00,$FF,$00,$FF,$FF,$00,$1F,$FF,$EF,$E0,$F0,$00,$00,$FF
+    db $FF,$FF,$FF,$FF,$FF,$FF,$00,$00,$E0,$1F,$10,$F0,$00,$0F,$00,$00
+    db $00,$00,$00,$00,$00,$00,$00,$00,$FF,$00,$E0,$00,$00,$00,$FF,$00
+org (Picture_Week3End1*$10000)+$4A80
+    db $00,$FF,$00,$FF,$00,$FF,$FF,$00,$8F,$FF,$77,$70,$F8,$00,$00,$FF
+    db $FF,$FF,$FF,$FF,$FF,$FF,$00,$00,$70,$8F,$88,$F8,$00,$07,$00,$00
+    db $00,$00,$00,$00,$00,$00,$00,$00,$FF,$00,$70,$00,$00,$00
+org (Picture_Week3End1*$10000)+$4AC0
+    db $00,$FF,$00,$FF,$00,$FF,$FF,$00,$8C,$FF,$77,$70,$F8
+org (Picture_Week3End1*$10000)+$4ACF
+    db $FC,$FF,$FF,$FF,$FF,$FF,$FF,$00,$00,$73,$8C,$88,$F8,$00,$07,$00
+    db $03,$00,$00,$00,$00,$00,$00,$00,$00,$FF,$00,$70,$00,$00,$00,$FC
+org (Picture_Week3End1*$10000)+$4B04
+    db $00,$FF,$E0,$1F,$10,$EF,$C8,$F7,$EC,$73,$74,$3B
+org (Picture_Week3End1*$10000)+$4B14
+    db $FF,$FF,$1F,$1F,$EF,$0F,$37,$C7,$13,$63,$0B,$B3
+org (Picture_Week3End1*$10000)+$4B26
+    db $00,$00,$E0,$00,$F0,$00,$70,$00,$38
+org (Picture_Week3End1*$10000)+$4B41
+    db $02
+org (Picture_Week3End1*$10000)+$4B44
+    db $FF,$00
+org (Picture_Week3End1*$10000)+$4B48
+    db $3F,$C0
+org (Picture_Week3End1*$10000)+$4B4E
+    db $FF,$00,$FC,$03
+org (Picture_Week3End1*$10000)+$4B55
+    db $00
+org (Picture_Week3End1*$10000)+$4B59
+    db $C0
+org (Picture_Week3End1*$10000)+$4B5F
+    db $00,$3C,$00,$07
+org (Picture_Week3End1*$10000)+$4B68
+    db $03,$00,$07
+org (Picture_Week3End1*$10000)+$4B6E
+    db $0F
+org (Picture_Week3End1*$10000)+$4B80
+    db $DF,$D3,$EF,$4B,$F7,$21
+org (Picture_Week3End1*$10000)+$4B8B
+    db $2C,$FF,$34,$FF,$18,$D3,$0C,$8B,$64,$C1,$36
+org (Picture_Week3End1*$10000)+$4B9A
+    db $C8,$37
+org (Picture_Week3End1*$10000)+$4B9E
+    db $D0,$2F,$00,$00,$80
+org (Picture_Week3End1*$10000)+$4BAE
+    db $C0
+org (Picture_Week3End1*$10000)+$4BC0
+    db $3F,$27,$0F,$0B,$07,$03
+org (Picture_Week3End1*$10000)+$4BCD
+    db $6D,$EF,$65,$27,$18,$0B,$04,$03,$04
+org (Picture_Week3End1*$10000)+$4BDC
+    db $69,$86,$61,$8E
+org (Picture_Week3End1*$10000)+$4C00
+    db $0C,$03
+org (Picture_Week3End1*$10000)+$4C10
+    db $0F
+org (Picture_Week3End1*$10000)+$4C40
+    db $E1,$1C,$C0,$3C,$C0,$3C,$C0,$3C,$C0,$3C,$F0,$0C,$F0,$0C,$F0,$0C
+    db $FC,$1D,$FD,$3C,$FC,$3C,$FD,$3C,$FD,$3C,$FD,$0C,$FD,$0C,$FD,$0C
+    db $01,$00,$01
+org (Picture_Week3End1*$10000)+$4C66
+    db $01,$00,$01,$00,$01,$00,$01,$00,$01,$00
+org (Picture_Week3End1*$10000)+$4C80
+    db $98,$03,$F0,$03,$00,$03,$00,$6B,$60,$03,$40,$03,$60,$03,$60,$0B
+    db $63,$9B,$0B,$F3,$F3,$03,$03,$6B,$0B,$63,$2B,$43,$0B,$63,$03,$6B
+    db $F8,$00,$F8,$00,$F0,$00,$00,$00,$68,$00,$68,$00,$68,$00,$60,$00
+org (Picture_Week3End1*$10000)+$4CC0
+    db $60,$9F,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$01,$FE,$00,$FF
+    db $FF,$9F,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FE,$FF,$FF
+    db $00,$00,$00
+org (Picture_Week3End1*$10000)+$4CEC
+    db $00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$4D00
+    db $62,$9D,$02,$FD,$02,$FD,$02,$FD,$32,$CD,$1A,$E5,$DA,$25,$EA,$15
+    db $FD,$9C,$FD,$FC,$FD,$FC,$FD,$FC,$FD,$CC,$FD,$E4,$FD,$24,$FD,$14
+    db $01,$00,$01,$00,$01,$00,$01,$00,$01,$00,$01,$00,$01,$00,$01,$00
+org (Picture_Week3End1*$10000)+$4D40
+    db $C0,$80,$C0,$80,$C0,$80,$E0,$C0,$D0,$E0,$70,$E0,$70,$E0,$70,$E0
+    db $00,$BF,$00,$BF,$00,$BF,$00,$DF,$20,$CF,$80,$6F,$80,$6F,$80,$6F
+    db $80,$00,$80,$00,$80,$00,$C0,$00,$E0,$00,$E0,$00,$E0,$00,$E0,$00
+org (Picture_Week3End1*$10000)+$4D80
+    db $00,$07,$00,$03,$00,$03,$00,$03,$00,$03,$00,$03,$00,$03,$00,$03
+    db $00,$F8,$01,$FC,$01,$FC,$01,$FC,$01,$FC,$01,$FC,$01,$FC,$01,$FC
+    db $07,$00,$03,$00,$03,$00,$03,$00,$03,$00,$03,$00,$03,$00,$03,$00
+org (Picture_Week3End1*$10000)+$4DC0
+    db $00,$FF,$00,$FF,$00,$FF,$00,$FF,$01,$FE,$02,$FC,$02,$FC,$02,$FC
+    db $FF,$00,$C0,$00,$80,$00,$80,$00,$80,$00,$81,$01,$81,$01,$81,$01
+    db $FF,$00,$FF,$00,$FF,$00,$FF,$00,$FE,$00,$FC,$00,$FC,$00,$FC,$00
+org (Picture_Week3End1*$10000)+$4E00
+    db $00,$FF,$00,$FF,$00,$FF,$F0,$0F,$08,$67,$04,$93,$04,$93,$94,$F3
+    db $FF,$00,$00,$00,$00,$00,$00,$00,$F0,$90,$F8,$68,$F8,$68,$68,$98
+    db $FF,$00,$FF,$00,$FF,$00,$0F,$00,$67,$00,$93,$00,$93,$00,$F3,$00
+org (Picture_Week3End1*$10000)+$4E47
+    db $FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$FF,$00,$00,$00,$00,$00,$00
+    db $00,$00,$00,$00,$00,$00,$00,$00,$00,$FF,$00,$FF,$00,$FF,$00,$FF
+    db $00,$FF,$00,$FF,$00,$FF,$00,$FF,$00
+org (Picture_Week3End1*$10000)+$4E88
+    db $01,$FE,$02,$FC,$02,$FC,$02,$FC,$FF,$00,$00,$00,$00,$00,$00,$00
+    db $00,$00,$01,$01,$01,$01,$01,$01,$FF,$00,$FF,$00,$FF,$00,$FF,$00
+    db $FE,$00,$FC,$00,$FC,$00,$FC,$00
+org (Picture_Week3End1*$10000)+$4EC0
+    db $00,$FE,$00,$FC,$00,$FC,$00,$FC,$00,$FC,$00,$FC,$00,$FC,$00,$FC
+    db $F0,$01,$38,$03,$18,$03,$18,$03,$18,$03,$18,$03,$18,$03,$18,$03
+    db $FE,$00,$FC,$00,$FC,$00,$FC,$00,$FC,$00,$FC,$00,$FC,$00,$FC,$00
+org (Picture_Week3End1*$10000)+$4F00
+    db $00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$4F11
+    db $FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00
+    db $00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$4F40
+    db $34,$1B,$34,$1B,$34,$1B,$74,$3B,$B4,$7B,$E4,$7B,$E4,$7B,$E4,$7B
+    db $0B,$D3,$0B,$D3,$0B,$D3,$0B,$B3,$48,$30,$18,$60,$18,$60,$18,$60
+    db $18,$00,$18,$00,$18,$00,$38,$00,$78,$00,$78,$00,$78,$00,$78,$00
+org (Picture_Week3End1*$10000)+$4F86
+    db $00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$FF,$FF,$FF,$FF,$FF,$FF
+    db $FF,$FF,$FF,$FF,$FF,$FF,$1F,$1F,$0F,$0F,$00,$00,$00,$00,$00,$00
+    db $00,$00,$00,$00,$00,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$4FC0
+    db $7F,$80,$3F,$C0,$3F,$C0,$3F,$C0,$3F,$C0,$FF,$00,$FF,$00,$FF,$00
+    db $FF,$80,$FF,$C0,$FF,$C0,$FF,$C0,$FF,$C0,$FF,$00,$FF,$00,$FF,$00
+    db $07,$00,$03,$00,$03,$00,$03,$00,$03,$00,$07,$00,$0F,$00,$0F,$00
+org (Picture_Week3End1*$10000)+$5000
+    db $FF,$68,$FF,$29,$FF,$29,$FF,$29,$FF,$29,$FF,$68,$FF,$18,$FF,$34
+    db $A0,$5F,$A1,$5E,$A1,$5E,$A1,$5E,$A1,$5E,$A0,$5F,$D0,$2F,$D0,$2F
+    db $80,$00,$80,$00,$80,$00,$80,$00,$80,$00,$80,$00,$C0,$00,$C0,$00
+org (Picture_Week3End1*$10000)+$5040
+    db $DF,$C8,$9F,$88,$9F,$88,$9F,$88,$9F,$88,$DF,$D8,$DF,$D4,$CF,$44
+    db $C0,$1F,$80,$1F,$80,$1F,$80,$1F,$80,$1F,$D0,$0F,$D0,$0F,$40,$8F
+    db $00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$5080
+    db $84,$83,$C0,$43,$E0,$63,$E0,$63,$E0,$63,$E0,$63,$E0,$63,$E0,$63
+    db $87,$03,$43,$83,$63,$83,$63,$83,$63,$83,$63,$83,$63,$83,$63,$83
+    db $00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$50C0
+    db $E0,$1D,$C0,$3C,$C0,$3E,$C0,$3F,$C0,$3E,$F1,$0C,$F1,$0C,$F1,$0C
+    db $FC,$1D,$FE,$3C,$FF,$3E,$FF,$3F,$FE,$3E,$FC,$0D,$FC,$0D,$FC,$0D
+    db $00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$01,$00,$01,$00,$01,$00
+org (Picture_Week3End1*$10000)+$5100
+    db $60,$0B,$60,$03,$00,$07,$00,$0F,$F0,$07,$98,$03,$68,$03,$68,$03
+    db $03,$6B,$07,$63,$6F,$07,$0F,$0F,$07,$F7,$63,$9B,$93,$6B,$93,$6B
+    db $60,$00,$60,$00,$60,$00,$00,$00,$F0,$00,$F8,$00,$F8,$00,$F8,$00
+org (Picture_Week3End1*$10000)+$5140
+    db $62,$9D,$02,$FD,$02,$FD,$02,$FD,$02,$FD,$02,$FD,$02,$FD,$02,$FD
+    db $FD,$9C,$FD,$FC,$FD,$FC,$FD,$FC,$FD,$FC,$FD,$FC,$FD,$FC,$FD,$FC
+    db $01,$00,$01,$00,$01,$00,$01,$00,$01,$00,$01,$00,$01,$00,$01,$00
+org (Picture_Week3End1*$10000)+$5180
+    db $D0,$E0,$E0,$C0,$E0,$C0,$E0,$C0,$D0,$E0,$70,$E0,$70,$E0,$70,$E0
+    db $20,$CF,$00,$DF,$00,$DF,$00,$DF,$20,$CF,$80,$6F,$80,$6F,$80,$6F
+    db $E0,$00,$C0,$00,$C0,$00,$C0,$00,$E0,$00,$E0,$00,$E0,$00,$E0,$00
+org (Picture_Week3End1*$10000)+$51C0
+    db $00,$03,$00,$03,$00,$03,$00,$03,$00,$03,$00,$03,$00,$03,$00,$03
+    db $01,$FC,$01,$FC,$01,$FC,$01,$FC,$01,$FC,$01,$FC,$01,$FC,$01,$FC
+    db $03,$00,$03,$00,$03,$00,$03,$00,$03,$00,$03,$00,$03,$00,$03,$00
+org (Picture_Week3End1*$10000)+$5200
+    db $02,$FC,$01,$FE
+org (Picture_Week3End1*$10000)+$5207
+    db $FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$81,$01,$80,$00,$80,$00,$80
+    db $00,$80,$00,$80,$00,$80,$00,$80,$00,$FC,$00,$FE,$00,$FF,$00,$FF
+    db $00,$FF,$00,$FF,$00,$FF,$00,$FF,$00
+org (Picture_Week3End1*$10000)+$5240
+    db $64,$F3,$08,$07,$F0,$0F
+org (Picture_Week3End1*$10000)+$524D
+    db $FF,$00,$FF,$98,$68,$F0,$F0,$00,$00,$00,$00,$00,$00,$00,$00,$00
+    db $00,$00,$00,$F3,$00,$07,$00,$0F,$00,$FF,$00,$FF,$00,$FF,$00,$FF
+    db $00,$FF
+org (Picture_Week3End1*$10000)+$5280
+    db $00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF
+    db $00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00
+    db $FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF
+org (Picture_Week3End1*$10000)+$52C0
+    db $02,$FC,$01,$FE,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF
+    db $01,$01,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00
+    db $FC,$00,$FE,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF
+org (Picture_Week3End1*$10000)+$5300
+    db $00,$FC,$00,$FC,$00,$FC,$00,$FC,$00,$FC,$00,$FC,$00,$FC,$00,$FC
+    db $18,$03,$18,$03,$18,$03,$18,$03,$18,$03,$18,$03,$18,$03,$18,$03
+    db $FC,$00,$FC,$00,$FC,$00,$FC,$00,$FC,$00,$FC,$00,$FC,$00,$FC
+org (Picture_Week3End1*$10000)+$5340
+    db $B4,$7B,$74,$3B,$74,$3B,$74,$3B,$B4,$7B,$E4,$7B,$E4,$7B,$E4,$7B
+    db $48,$30,$08,$B0,$08,$B0,$08,$B0,$48,$30,$18,$60,$18,$60,$18,$60
+    db $78,$00,$38,$00,$38,$00,$38,$00,$78,$00,$78,$00,$78,$00,$78
+org (Picture_Week3End1*$10000)+$5380
+    db $00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF
+    db $0F,$0F,$03,$03,$03,$03,$03,$03,$03,$03,$03,$03,$03,$03,$03,$03
+    db $00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$53C0
+    db $FF,$2C,$FF,$2C,$FF,$2C,$FF,$2C,$FF,$2C,$FF,$2C,$FF,$34,$FF,$18
+    db $C8,$37,$C8,$37,$C8,$37,$C8,$37,$C8,$37,$C8,$37,$D0,$2F,$D0,$2F
+    db $C0,$00,$C0,$00,$C0,$00,$C0,$00,$C0,$00,$C0,$00,$C0,$00,$C0
+org (Picture_Week3End1*$10000)+$5400
+    db $EF,$6C,$EF,$6C,$EF,$6D,$EF,$6D,$EF,$6D,$EF,$6D,$EF,$65,$DF,$C8
+    db $68,$87,$68,$87,$69,$86,$69,$86,$69,$86,$69,$86,$61,$8E,$C0,$1F
+    db $00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$5440
+    db $E0,$63,$E4,$E3,$CC,$C3,$8C,$83,$8C,$83,$8C,$83,$8C,$83,$84,$83
+    db $63,$83,$E7,$03,$CF,$03,$8F,$03,$8F,$03,$8F,$03,$8F,$03,$87,$03
+    db $00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$5480
+    db $02,$FC,$02,$FC,$00,$FC,$00,$FC,$00,$FC,$0C,$F0,$3C,$C0,$7C,$80
+    db $FE,$FC,$FE,$FC,$FC,$FC,$FC,$FC,$FC,$FC,$FC,$F0,$FC,$C0,$FC,$80
+    db $00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$54C0
+    db $02,$FD,$02,$FD,$02,$FD,$02,$FD,$02,$FD,$02,$FD,$02,$FD,$02,$FD
+    db $FD,$FC,$FD,$FC,$FD,$FC,$FD,$FC,$FD,$FC,$FD,$FC,$FD,$FC,$FD,$FC
+    db $01,$00,$01,$00,$01,$00,$01,$00,$01,$00,$01,$00,$01,$00,$01
+org (Picture_Week3End1*$10000)+$5500
+    db $00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF
+    db $80,$00,$80,$00,$80,$00,$80,$00,$80,$00,$80,$00,$80,$00,$80,$00
+    db $FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF
+org (Picture_Week3End1*$10000)+$5540
+    db $00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF
+    db $07,$07,$07,$07,$07,$07,$03,$03,$03,$03,$03,$03,$03,$03,$03,$03
+    db $00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$5580
+    db $9F,$88,$9F,$88,$9F,$88,$9F,$88,$DF,$D8,$DF,$D4,$CF,$44,$EF,$6C
+    db $80,$1F,$80,$1F,$80,$1F,$80,$1F,$D0,$0F,$D0,$0F,$40,$8F,$68,$87
+    db $00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$55C0
+    db $C4,$43,$C0,$43,$E0,$63,$E0,$63,$E0,$63,$E0,$63,$E0,$63,$E0,$63
+    db $47,$83,$43,$83,$63,$83,$63,$83,$63,$83,$63,$83,$63,$83,$63,$83
+    db $00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$5600
+    db $00,$FF,$00,$FF,$01,$FE,$03,$FC,$0F,$F0,$3F,$C0,$7F,$80,$FF,$00
+    db $FF,$FF,$FF,$FF,$FF,$FE,$FF,$FC,$FF,$F0,$FF,$C0,$FF,$80,$FF,$00
+    db $00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$5640
+    db $FC,$00,$FC,$00,$FE,$00,$FC,$00,$F0,$00,$C1,$01,$07,$07,$0F,$0E
+    db $FC,$00,$FC,$00,$FE,$00,$FC,$00,$F0,$00,$C1,$00,$07,$00,$0E,$01
+    db $00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$5680
+    db $7F,$63,$7F,$73,$7F,$7B,$1C,$18,$3C,$34,$F9,$E9,$E7,$A6,$CF,$4C
+    db $61,$1E,$71,$0E,$79,$06,$18,$04,$34,$08,$E9,$10,$A6,$41,$4C,$83
+    db $00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$56C0
+    db $7F,$63,$7F,$63,$7F,$63,$1F,$1B,$FF,$F3,$FB,$E2,$EF,$2C,$BF,$B4
+    db $61,$1E,$61,$1E,$61,$1E,$1B,$04,$F2,$0D,$E1,$1A,$2F,$C0,$B3,$0C
+    db $00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$01,$00,$03,$00,$03
+org (Picture_Week3End1*$10000)+$5700
+    db $FF,$40,$FF,$40,$FF,$40,$FF,$80,$FF,$00,$FF,$00,$F0,$0F,$F0,$0F
+    db $3F,$C0,$3F,$C0,$3F,$C0,$7F,$80,$FF,$00,$FF,$00,$FF,$0F,$FF,$0F
+    db $3E,$00,$3C,$00,$3C,$00,$7C,$00,$E0,$00,$C0,$00,$C0,$00,$C0
+org (Picture_Week3End1*$10000)+$5740
+    db $E0,$1D,$C0,$3C,$C0,$3E,$E0,$1F,$00,$FE,$01,$FC,$01,$FC,$01,$FC
+    db $FC,$1D,$FE,$3C,$FF,$3E,$FF,$1F,$FE,$FE,$FC,$FD,$FC,$FD,$FC,$FD
+    db $00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$01,$00,$01,$00,$01
+org (Picture_Week3End1*$10000)+$5780
+    db $60,$0B,$60,$03,$00,$07,$00,$0F,$F0,$07,$98,$03,$68,$03,$98,$03
+    db $03,$6B,$07,$63,$6F,$07,$0F,$0F,$07,$F7,$63,$9B,$93,$6B,$63,$9B
+    db $60,$00,$60,$00,$60,$00,$00,$00,$F0,$00,$F8,$00,$F8,$00,$F8
+org (Picture_Week3End1*$10000)+$57C0
+    db $D0,$E0,$E0,$C0,$E0,$C0,$E0,$C0,$D0,$E0,$70,$E0,$70,$E0,$D0,$E0
+    db $20,$CF,$00,$DF,$00,$DF,$00,$DF,$20,$CF,$80,$6F,$80,$6F,$20,$CF
+    db $E0,$00,$C0,$00,$C0,$00,$C0,$00,$E0,$00,$E0,$00,$E0,$00,$E0
+org (Picture_Week3End1*$10000)+$5800
+    db $B4,$7B,$74,$3B,$74,$3B,$74,$3B,$B4,$7B,$E4,$7B,$E4,$7B,$B4,$7B
+    db $48,$30,$08,$B0,$08,$B0,$08,$B0,$48,$30,$18,$60,$18,$60,$48,$30
+    db $78,$00,$38,$00,$38,$00,$38,$00,$78,$00,$78,$00,$78,$00,$78
+org (Picture_Week3End1*$10000)+$5840
+    db $00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF
+    db $07,$07,$07,$07,$07,$07,$03,$03,$03,$03,$03,$03,$03,$03,$07,$07
+    db $00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$5880
+    db $7F,$80,$3F,$C0,$3F,$C0,$3F,$C0,$3F,$C0,$FF,$00,$FF,$00,$7F,$80
+    db $FF,$80,$FF,$C0,$FF,$C0,$FF,$C0,$FF,$C0,$FF,$00,$FF,$00,$FF,$80
+    db $07,$00,$03,$00,$03,$00,$03,$00,$03,$00,$07,$00,$0F,$00,$07
+org (Picture_Week3End1*$10000)+$58C0
+    db $FF,$2C,$FF,$2C,$FF,$2C,$FF,$2C,$FF,$2C,$FF,$2C,$FF,$18,$FF,$68
+    db $C8,$37,$C8,$37,$C8,$37,$C8,$37,$C8,$37,$C8,$37,$D0,$2F,$A0,$5F
+    db $C0,$00,$C0,$00,$C0,$00,$C0,$00,$C0,$00,$C0,$00,$C0,$00,$80
+org (Picture_Week3End1*$10000)+$5900
+    db $EF,$6C,$EF,$6D,$EF,$6D,$EF,$6D,$EF,$6D,$EF,$6D,$EF,$65,$DF,$C8
+    db $68,$87,$69,$86,$69,$86,$69,$86,$69,$86,$69,$86,$61,$8E,$C0,$1F
+    db $00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$5940
+    db $E0,$E3,$E4,$E3,$8C,$83,$8C,$83,$8C,$83,$8C,$83,$8C,$83,$84,$83
+    db $E3,$03,$E7,$03,$8F,$03,$8F,$03,$8F,$03,$8F,$03,$8F,$03,$87,$03
+    db $00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$5980
+    db $00,$FF,$01,$FE,$03,$FC,$03,$FC,$0F,$F0,$3F,$C0,$7F,$80,$FF,$00
+    db $FF,$FF,$FF,$FE,$FF,$FC,$FF,$FC,$FF,$F0,$FF,$C0,$FF,$80,$FF,$00
+    db $00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$59C0
+    db $FE,$00,$FE,$00,$FC,$00,$F0,$00,$C1,$01,$83,$03,$87,$07,$0F,$0E
+    db $FE,$00,$FE,$00,$FC,$00,$F0,$00,$C1,$00,$83,$00,$87,$00,$0E,$01
+org (Picture_Week3End1*$10000)+$5A00
+    db $0F,$0D,$0E,$0C,$1C,$18,$3C,$34,$F9,$E9,$F3,$D3,$E7,$A6,$CF,$4C
+    db $0D,$02,$0C,$02,$18,$04,$34,$08,$E9,$10,$D3,$20,$A6,$41,$4C,$83
+org (Picture_Week3End1*$10000)+$5A40
+    db $0F,$0D,$0E,$08,$1F,$1B,$FF,$F3,$FB,$E2,$F7,$84,$EF,$2C,$BF,$B4
+    db $0D,$02,$08,$06,$1B,$04,$F2,$0D,$E1,$1A,$87,$70,$2F,$C0,$B3,$0C
+    db $00,$00,$00
+org (Picture_Week3End1*$10000)+$5A68
+    db $01,$00,$03,$00,$03,$00,$03
+org (Picture_Week3End1*$10000)+$5A80
+    db $7F,$20,$FF,$40,$FF,$80,$FF,$00,$FF,$00,$FF,$00,$F0,$0F,$F0,$0F
+    db $1F,$60,$3F,$C0,$7F,$80,$FF,$00,$FF,$00,$FF,$00,$FF,$0F,$FF,$0F
+    db $1E,$00,$3C,$00,$7C,$00,$E0,$00,$C0,$00,$C0,$00,$C0,$00,$C0
+org (Picture_Week3End1*$10000)+$5AC0
+    db $F0,$0F,$F0,$0F,$E0,$1F,$00,$FE,$01,$FC,$01,$FC,$01,$FC,$01,$FC
+    db $FF,$0F,$FF,$0F,$FF,$1F,$FE,$FE,$FC,$FD,$FC,$FD,$FC,$FD,$FC,$FD
+org (Picture_Week3End1*$10000)+$5AE8
+    db $01,$00,$01,$00,$01,$00,$01
+org (Picture_Week3End1*$10000)+$5B00
+    db $00,$FC,$00,$FC,$00,$0D,$F0,$05,$98,$01,$68,$01,$68,$01,$98,$00
+    db $FD,$FC,$FC,$FC,$0C,$0D,$04,$F5,$60,$99,$90,$69,$90,$69,$60,$98
+    db $01
+org (Picture_Week3End1*$10000)+$5B26
+    db $F0,$00,$F8,$00,$F8,$00,$F8,$00,$F8
+org (Picture_Week3End1*$10000)+$5B40
+    db $F0,$03,$00,$03,$00,$0B,$00,$3B,$00,$3B,$00,$2B,$00,$AB,$00,$A3
+    db $0B,$F3,$F3,$03,$03,$0B,$C3,$3B,$C3,$3B,$D3,$2B,$53,$AB,$53,$A3
+    db $F8,$00,$F0,$00,$00,$00,$C0,$00,$C0,$00,$D0,$00,$50,$00,$50
+org (Picture_Week3End1*$10000)+$5B80
+    db $E0,$C0,$E0,$C0,$E0,$C0,$D0,$E0,$70,$E0,$70,$E0,$70,$E0,$D0,$E0
+    db $00,$DF,$00,$DF,$00,$DF,$20,$CF,$80,$6F,$80,$6F,$80,$6F,$20,$CF
+    db $C0,$00,$C0,$00,$C0,$00,$E0,$00,$E0,$00,$E0,$00,$E0,$00,$E0
+org (Picture_Week3End1*$10000)+$5BC0
+    db $00,$FF,$00,$FF,$00,$FF,$01,$FE,$02,$FC,$02,$FC,$02,$FC,$02,$FC
+    db $80,$00,$80,$00,$80,$00,$80,$00,$81,$01,$81,$01,$81,$01,$81,$01
+    db $FF,$00,$FF,$00,$FF,$00,$FE,$00,$FC,$00,$FC,$00,$FC,$00,$FC
+org (Picture_Week3End1*$10000)+$5C00
+    db $00,$FF,$00,$FF,$F0,$0F,$08,$67,$04,$93,$04,$93,$94,$F3,$64,$F3
+    db $00,$00,$00,$00,$00,$00,$F0,$90,$F8,$68,$F8,$68,$68,$98,$98,$68
+    db $FF,$00,$FF,$00,$0F,$00,$67,$00,$93,$00,$93,$00,$F3,$00,$F3
+org (Picture_Week3End1*$10000)+$5C40
+    db $00,$FF,$00,$FF,$00,$FF,$01,$FE,$02,$FC,$02,$FC,$02,$FC,$02,$FC
+    db $00,$00,$00,$00,$00,$00,$00,$00,$01,$01,$01,$01,$01,$01,$01,$01
+    db $FF,$00,$FF,$00,$FF,$00,$FE,$00,$FC,$00,$FC,$00,$FC,$00,$FC
+org (Picture_Week3End1*$10000)+$5C80
+    db $74,$3B,$74,$3B,$74,$3B,$B4,$7B,$E4,$7B,$E4,$7B,$E4,$7B,$B4,$7B
+    db $08,$B0,$08,$B0,$08,$B0,$48,$30,$18,$60,$18,$60,$18,$60,$48,$30
+    db $38,$00,$38,$00,$38,$00,$78,$00,$78,$00,$78,$00,$78,$00,$78
+org (Picture_Week3End1*$10000)+$5CD0
+    db $07,$07,$07,$07,$03,$03,$03,$03,$03,$03,$03,$03,$03,$03,$07,$07
+    db $00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$5D00
+    db $3F,$C0,$3F,$C0,$3F,$C0,$3F,$C0,$FF,$00,$FF,$00,$FF,$00,$7F,$80
+    db $FF,$C0,$FF,$C0,$FF,$C0,$FF,$C0,$FF,$00,$FF,$00,$FF,$00,$FF,$80
+    db $03,$00,$03,$00,$03,$00,$03,$00,$07,$00,$0F,$00,$0F,$00,$07
+org (Picture_Week3End1*$10000)+$5D40
+    db $FF,$29,$FF,$29,$FF,$29,$FF,$29,$FF,$68,$FF,$18,$FF,$34,$FF,$2C
+    db $A1,$5E,$A1,$5E,$A1,$5E,$A1,$5E,$A0,$5F,$D0,$2F,$D0,$2F,$C8,$37
+    db $80,$00,$80,$00,$80,$00,$80,$00,$80,$00,$C0,$00,$C0,$00,$C0
+org (Picture_Week3End1*$10000)+$5D80
+    db $FF,$00,$FF,$00,$FC,$00,$F0,$00,$C1,$01,$83,$03,$07,$07,$0F,$0E
+    db $FF,$00,$FF,$00,$FC,$00,$F0,$00,$C1,$00,$83,$00,$07,$00,$0E,$01
+org (Picture_Week3End1*$10000)+$5DC0
+    db $1F,$1D,$1E,$1C,$1C,$18,$3C,$34,$F9,$E9,$F3,$D3,$E7,$A6,$CF,$4C
+    db $1D,$02,$1C,$02,$18,$04,$34,$08,$E9,$10,$D3,$20,$A6,$41,$4C,$83
+    db $00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$5E00
+    db $0F,$0D,$0E,$04,$1F,$1B,$FF,$F3,$FB,$E2,$F7,$84,$EF,$2C,$BF,$B4
+    db $0D,$02,$04,$0A,$1B,$04,$F2,$0D,$E1,$1A,$87,$70,$2F,$C0,$B3,$0C
+org (Picture_Week3End1*$10000)+$5E28
+    db $01,$00,$03,$00,$03,$00,$03
+org (Picture_Week3End1*$10000)+$5E40
+    db $F0,$00,$00,$00,$00,$0B,$00,$3B,$00,$3B,$00,$2B,$00,$AB,$00,$A3
+    db $0A,$F0,$F3,$00,$03,$0B,$C3,$3B,$C3,$3B,$D3,$2B,$53,$AB,$53,$A3
+    db $F8,$00,$F0
+org (Picture_Week3End1*$10000)+$5E66
+    db $C0,$00,$C0,$00,$D0,$00,$50,$00,$50
+org (Picture_Week3End1*$10000)+$5E80
+    db $00,$03,$00,$03,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF
+    db $07,$03,$FF,$03,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF
+org (Picture_Week3End1*$10000)+$5EC0
+    db $00,$03,$00,$03,$00,$03,$00,$07,$00,$0F,$00,$0F,$00,$1F,$00,$1F
+    db $01,$FC,$01,$FC,$01,$FC,$01,$F8,$00,$F0,$00,$F0,$00,$E0,$00,$E0
+    db $03,$00,$03,$00,$03,$00,$07,$00,$0F,$00,$0F,$00,$1F,$00,$1F
+org (Picture_Week3End1*$10000)+$5F00
+    db $01,$FE,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF
+    db $80,$00,$80,$00,$C0,$00,$E0,$00,$FF,$00,$7F,$00,$00,$00,$00,$00
+    db $FE,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF
+org (Picture_Week3End1*$10000)+$5F40
+    db $08,$07,$F0,$0F,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF
+    db $F0,$F0,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$5F5C
+    db $00,$00,$00,$00,$07,$00,$0F,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00
+    db $FF,$00,$FF
+org (Picture_Week3End1*$10000)+$5F80
+    db $00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF
+    db $00,$00,$00,$00,$00,$00,$00,$00,$FF,$00,$FF,$00,$00,$00,$00,$00
+    db $FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF
+org (Picture_Week3End1*$10000)+$5FC0
+    db $01,$FE,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF
+    db $00,$00,$00,$00,$00,$00,$00,$00,$FF,$00,$FF,$00,$00,$00,$00,$00
+    db $FE,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF
+org (Picture_Week3End1*$10000)+$6000
+    db $00,$FC,$00,$FC,$00,$FC,$00,$FE,$00,$FF,$00,$FF,$00,$FF,$00,$FF
+    db $18,$03,$18,$03,$38,$03,$78,$01,$F0,$00,$E0,$00,$00,$00,$00,$00
+    db $FC,$00,$FC,$00,$FC,$00,$FE,$00,$FF,$00,$FF,$00,$FF,$00,$FF
+org (Picture_Week3End1*$10000)+$6040
+    db $00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$80,$00,$80
+    db $00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$7F,$00,$7F
+org (Picture_Week3End1*$10000)+$606C
+    db $80,$00,$80
+org (Picture_Week3End1*$10000)+$6080
+    db $FF,$2C,$FF,$2C,$FF,$2C,$FF,$2C,$FF,$2C,$FF,$34,$FF,$18,$FF,$68
+    db $C8,$37,$C8,$37,$C8,$37,$C8,$37,$C8,$37,$D0,$2F,$D0,$2F,$A0,$5F
+    db $C0,$00,$C0,$00,$C0,$00,$C0,$00,$C0,$00,$C0,$00,$C0,$00,$80
+org (Picture_Week3End1*$10000)+$60C0
+    db $E0,$C0,$E0,$C0,$E0,$C0,$D0,$E0,$70,$E0,$70,$E0,$70,$E1,$D0,$E1
+    db $00,$DF,$00,$DF,$00,$DF,$20,$CF,$80,$6F,$80,$6F,$80,$6E,$20,$CE
+    db $C0,$00,$C0,$00,$C0
+org (Picture_Week3End1*$10000)+$60E8
+    db $E0,$00,$E0,$00,$E1,$00,$E1
+org (Picture_Week3End1*$10000)+$6100
+    db $00,$3C,$00,$38,$00,$70,$00,$70,$00,$E0,$00,$C0,$00,$C0,$00,$80
+    db $00,$C3,$00,$C7,$00,$8F,$00,$8F,$00,$1F,$00,$3F,$00,$3F,$00,$7F
+    db $3C,$00,$38,$00,$70,$00,$70,$00,$E0,$00,$C0,$00,$C0,$00,$80
+org (Picture_Week3End1*$10000)+$6141
+    db $03,$00,$01,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00
+    db $FC,$00,$FE,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$03
+    db $00,$01
+org (Picture_Week3End1*$10000)+$6166
+    db $00,$00,$00,$00,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$6180
+    db $00,$C0,$00,$C0,$00,$E0,$00,$E0,$00,$70,$00,$30,$00,$38,$00,$18
+    db $00,$3F,$00,$3F,$00,$1F,$00,$1F,$00,$8F,$00,$CF,$00,$C7,$00,$E7
+    db $C0,$00,$C0,$00,$E0,$00,$E0,$00,$70,$00,$30,$00,$38,$00,$18
+org (Picture_Week3End1*$10000)+$61C6
+    db $00,$FF,$01,$FE,$01,$FE,$01,$FE,$01,$FE,$FF,$FF,$FF,$FF,$FF,$FF
+    db $FF,$FF,$FF,$FE,$FF,$FE,$FF,$FE,$FF,$FE,$00,$00,$00,$00,$00,$00
+    db $00,$00,$00,$00,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$6200
+    db $0F,$0D,$0E,$04,$3F,$33,$E3,$E3,$0F,$0E,$3F,$3C,$FF,$9C,$FF,$C0
+    db $0D,$02,$04,$0A,$33,$0C,$E2,$01,$0D,$02,$3F,$00,$83,$7C,$3F,$C0
+    db $00,$00,$00,$00,$00,$00,$00,$00,$01,$00,$03,$00,$03,$00,$3F
+org (Picture_Week3End1*$10000)+$6240
+    db $02,$FD,$02,$FD,$02,$FD,$C2,$3D,$82,$7D,$BA,$45,$72,$8D,$62,$9D
+    db $FD,$FC,$FD,$FC,$FD,$FC,$FD,$3C,$FD,$7C,$FD,$44,$FD,$8C,$FD,$9C
+    db $01,$00,$01,$00,$01,$00,$01,$00,$01,$00,$01,$00,$01,$00,$01
+org (Picture_Week3End1*$10000)+$6280
+    db $E0,$C3,$E0,$C3,$60,$C7,$50,$E6,$70,$E6,$70,$EC,$70,$EC,$50,$E8
+    db $00,$DC,$00,$DC,$80,$58,$A0,$49,$80,$69,$80,$63,$80,$63,$A0,$47
+    db $C3,$00,$C3,$00,$C7,$00,$E6,$00,$E6,$00,$EC,$00,$EC,$00,$E8
+org (Picture_Week3End1*$10000)+$62C0
+    db $00,$80,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00
+    db $00,$7F,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF
+    db $80
+org (Picture_Week3End1*$10000)+$6300
+    db $00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$1F,$00
+    db $00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$E0
+org (Picture_Week3End1*$10000)+$6328
+    db $00,$00,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$6340
+    db $00
+org (Picture_Week3End1*$10000)+$6345
+    db $00,$00,$00,$00,$00,$00,$00,$00,$00,$FF,$00,$00,$FF,$00,$FF,$00
+    db $FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$6366
+    db $00,$00,$00,$00,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$6381
+    db $00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$80,$00,$00
+    db $FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$7F
+org (Picture_Week3End1*$10000)+$63C1
+    db $1C,$00,$0C,$00,$0E,$00,$06,$00,$06,$00,$03,$00,$03,$00,$01,$00
+    db $E3,$00,$F3,$00,$F1,$00,$F9,$00,$F9,$00,$FC,$00,$FC,$00,$FE,$1C
+    db $00,$0C,$00,$0E,$00,$06,$00,$06,$00,$03,$00,$03,$00,$01
+org (Picture_Week3End1*$10000)+$6400
+    db $74,$3B,$74,$3B,$64,$3B,$A4,$7B,$E4,$7B,$E4,$7B,$E4,$7B,$A4,$7B
+    db $08,$B0,$08,$B0,$18,$A0,$58,$20,$18,$60,$18,$60,$18,$60,$58,$20
+    db $38,$00,$38,$00,$38,$00,$78,$00,$78,$00,$78,$00,$78,$00,$78
+org (Picture_Week3End1*$10000)+$6440
+    db $00,$FF,$00,$FF
+org (Picture_Week3End1*$10000)+$6446
+    db $C0,$3F,$80,$7F,$B8,$47,$70,$8F,$60,$9F,$FF,$FF,$FF,$FF,$FF,$FF
+    db $FF,$3F,$FF,$7F,$FF,$47,$FF,$8F,$FF,$9F,$00,$00,$00,$00,$00,$00
+    db $00,$00,$00,$00,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$6480
+    db $01,$FE
+org (Picture_Week3End1*$10000)+$648C
+    db $01,$FE,$07,$F8,$FF,$FE,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF
+    db $FF,$FE,$FF,$F8,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00
+    db $00,$00,$00
+org (Picture_Week3End1*$10000)+$64C0
+    db $FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FB,$04,$F0,$0F
+org (Picture_Week3End1*$10000)+$64D0
+    db $FF,$00,$FF,$00,$FF,$00,$FF
+org (Picture_Week3End1*$10000)+$64DB
+    db $04,$FF,$0F,$FF,$FF
+org (Picture_Week3End1*$10000)+$64E2
+    db $FC,$00,$F0,$00,$60,$00,$00,$00,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$6500
+    db $02,$FD,$02,$FD,$02,$FC,$02,$FC,$03,$FC,$03,$FC,$02,$FC,$02,$FD
+    db $FD,$FC,$FD,$FC,$FD,$FD,$FD,$FD,$FC,$FC,$FC,$FC,$FD,$FD,$FD,$FC
+    db $01,$00,$01,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$01
+org (Picture_Week3End1*$10000)+$6540
+    db $50,$E0,$68,$F0,$37,$F8,$1B,$7F,$0F,$3F,$85,$1F,$C0,$0F,$60,$00
+    db $A0,$4F,$90,$67,$C8,$30,$E4,$9B,$F0,$CF,$7A,$65,$3F,$30,$9F,$9F
+    db $E0,$00,$F0,$00,$F8,$00,$7F,$00,$3F,$00,$1F,$00,$0F,$00,$00
+org (Picture_Week3End1*$10000)+$6580
+    db $00,$00,$00,$00,$9F,$00,$6F,$9F,$9F,$FF,$F1,$FF,$00,$FF,$00,$00
+    db $00,$FF,$00,$FF,$00,$60,$90,$0F,$60,$9F,$0E,$F1,$FF,$00,$FF,$FF
+    db $00,$00,$00,$00,$00,$00,$9F,$00,$FF,$00,$FF,$00,$FF,$00,$00
+org (Picture_Week3End1*$10000)+$65C1
+    db $00,$00,$00,$9F,$00,$6F,$9C,$9E,$FC,$F2,$FD,$02,$FD,$02,$01,$00
+    db $FF,$00,$FF,$00,$60,$90,$0C,$61,$9D,$0D,$F0,$FD,$00,$FD,$FC,$00
+    db $00,$00,$00,$00,$00,$9C,$00,$FC,$00,$FD,$00,$FD,$00,$01
+org (Picture_Week3End1*$10000)+$6600
+    db $30,$0F,$47,$1F,$9F,$3F,$2F,$7F,$6E,$FF,$EE,$FF,$E0,$FE,$C0,$EF
+    db $0F,$C0,$38,$A7,$60,$5F,$D0,$AF,$91,$6E,$1F,$EE,$3F,$E1,$7F,$D0
+    db $0F,$00,$1F,$00,$3F,$00,$7F,$00,$FF,$00,$FF,$00,$FE,$00,$EF
+org (Picture_Week3End1*$10000)+$6641
+    db $FF,$CF,$FF,$BF,$FF,$70,$FF,$EF,$FF,$EF,$FF,$00,$70,$00,$3F,$FF
+    db $00,$30,$CF,$40,$BF,$8F,$70,$10,$EF,$FF,$EF,$FF,$8F,$FF,$C0,$FF
+    db $00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$70,$00,$3F
+org (Picture_Week3End1*$10000)+$6682
+    db $3E,$FF,$DF,$FF,$EF,$FF,$77,$FF,$77,$FF,$00,$E7,$00,$CF,$FF,$00
+    db $C1,$3E,$20,$DF,$10,$EF,$88,$77,$FF,$77,$FF,$18,$FF,$30,$FF,$00
+    db $FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$E7,$00,$CF
+org (Picture_Week3End1*$10000)+$66C0
+    db $C0,$00,$20,$80,$9F,$C0,$4F,$E3,$67,$F3,$75,$FB,$74,$FB,$34,$78
+    db $00,$3F,$C0,$5F,$60,$A0,$B0,$53,$98,$6B,$8A,$71,$CB,$70,$EB,$B3
+org (Picture_Week3End1*$10000)+$66E2
+    db $80,$00,$C0,$00,$E3,$00,$F3,$00,$FB,$00,$FB,$00,$78
+org (Picture_Week3End1*$10000)+$6700
+    db $00,$00,$01,$00,$9E,$01,$6D,$9F,$9F,$FF,$F2,$FF,$00,$FF,$00,$00
+    db $00,$FF,$00,$FE,$01,$60,$92,$0D,$60,$9F,$0D,$F2,$FF,$00,$FF,$FF
+    db $00,$00,$00
+org (Picture_Week3End1*$10000)+$6726
+    db $9F,$00,$FF,$00,$FF,$00,$FF,$00,$00
+org (Picture_Week3End1*$10000)+$6740
+    db $A4,$7B,$64,$FB,$C4,$F3,$84,$E3,$0C,$C3,$1C,$83,$34,$03,$64,$0B
+    db $58,$20,$98,$60,$38,$C8,$78,$98,$F0,$30,$E0,$60,$C8,$C8,$98,$90
+    db $78,$00,$F8,$00,$F0,$00,$E0,$00,$C0,$00,$80,$00,$00,$00,$08
+org (Picture_Week3End1*$10000)+$6780
+    db $0F,$F0,$1F,$E0,$1F,$E0,$3F,$C1,$7F,$80,$7F,$80,$7F,$80,$3F,$C0
+    db $FF,$F0,$FF,$E0,$FF,$E0,$FE,$C1,$FF,$80,$FF,$80,$FF,$80,$FF,$C0
+    db $00
+org (Picture_Week3End1*$10000)+$67A4
+    db $03,$00,$02,$00,$07,$00,$0F,$00,$0F,$00,$07
+org (Picture_Week3End1*$10000)+$67C1
+    db $FF,$00,$FF,$00,$FF,$00,$FE,$01,$FC,$01,$00,$F5,$08,$01,$60,$FF
+    db $FF,$FF,$FF,$FF,$FF,$FE,$FE,$FC,$FD,$00,$01,$00,$FD,$9C,$61
+org (Picture_Week3End1*$10000)+$67E8
+    db $01,$00,$01,$00,$F5,$00,$9D
+org (Picture_Week3End1*$10000)+$6800
+    db $02,$FD,$02,$FD,$02,$FD,$02,$FC,$02,$FC,$02,$FC,$02,$FC,$02,$FC
+    db $FD,$FC,$FD,$FC,$FD,$FC,$FD,$FD,$FD,$FD,$FD,$FD,$FD,$FD,$FD,$FD
+    db $01,$00,$01,$00,$01
+org (Picture_Week3End1*$10000)+$6840
+    db $3F,$80,$0F,$C0,$E0,$F8,$FF,$FF,$7F,$7F,$7C,$7F,$3C,$BF,$1F,$DF
+    db $C0,$40,$F0,$30,$1F,$E7,$04,$FF,$87,$FF,$87,$FC,$C7,$7C,$E7,$3F
+    db $80,$00,$C0,$00,$F8,$00,$FF,$00,$7F,$00,$7F,$00,$BF,$00,$DF
+org (Picture_Week3End1*$10000)+$6880
+    db $FF,$00,$FF,$00,$56,$3F,$DB,$BF,$DF,$BF,$FF,$80,$FE,$C0,$E3,$C0
+    db $00,$00,$00,$00,$A9,$96,$24,$9B,$BD,$9F,$80,$80,$C1,$C1,$DC,$DC
+    db $00,$00,$00,$00,$3F,$00,$BF,$00,$BF,$00,$80,$00,$C0,$00,$C0
+org (Picture_Week3End1*$10000)+$68C0
+    db $FF,$00,$FF,$00,$96,$FF,$6D,$FF,$FF,$FF,$FF,$00,$97,$00,$6C,$00
+    db $00,$00,$00,$00,$69,$96,$92,$6D,$FB,$FF,$00,$00,$68,$68,$93,$93
+    db $00,$00,$00,$00,$FF,$00,$FF,$00,$FF,$00,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$6900
+    db $FE,$01,$FE,$01,$A2,$C0,$BE,$DC,$BE,$DC,$F2,$1C,$F2,$3C,$7E,$3C
+    db $01,$00,$01,$00,$5D,$9D,$41,$9D,$DD,$9D,$1D,$11,$3D,$31,$BD,$BD
+    db $01,$00,$01,$00,$C0,$00,$DC,$00,$DC,$00,$1C,$00,$3C,$00,$3C
+org (Picture_Week3End1*$10000)+$6940
+    db $80,$F6,$83,$F8,$07,$F8,$07,$70,$06,$30,$04,$81,$04,$C1,$04,$F1
+    db $FF,$89,$7C,$84,$F8,$00,$F8,$88,$F9,$C9,$FB,$7A,$FB,$3A,$FB,$0A
+    db $F6,$00,$F8,$00,$F8,$00,$70,$00,$30,$00,$81,$00,$C1,$00,$F1
+org (Picture_Week3End1*$10000)+$6980
+    db $00
+org (Picture_Week3End1*$10000)+$6986
+    db $00,$00,$00,$B9,$00,$B9,$19,$A0,$1F,$A0,$FF,$FF,$00,$00,$00
+org (Picture_Week3End1*$10000)+$6997
+    db $FF,$FF,$46,$FF,$46,$E6,$46,$E0,$40,$00,$00,$00,$00,$00,$00,$00
+    db $00,$B9,$00,$B9,$00,$A0,$00,$A0
+org (Picture_Week3End1*$10000)+$69C0
+    db $00,$06,$FC,$01,$FE,$01,$0E,$00,$06,$D0,$02,$D8,$82,$58,$82,$58
+    db $FF,$F9,$03,$02,$01,$00,$F1,$F1,$F9,$29,$FD,$25,$7D,$25,$7D,$25
+    db $06
+org (Picture_Week3End1*$10000)+$69E4
+    db $01
+org (Picture_Week3End1*$10000)+$69E8
+    db $D0,$00,$D8,$00,$58,$00,$58
+org (Picture_Week3End1*$10000)+$6A00
+    db $17,$F8,$17,$F8,$04,$F0,$07,$E3,$07,$C3,$04,$13,$04,$33,$07,$F3
+    db $F8,$10,$E8,$10,$FB,$0B,$F8,$1B,$FB,$3B,$FB,$E8,$FB,$C8,$FB,$0B
+    db $F8,$00,$F8,$00,$F0,$00,$E3,$00,$C3,$00,$13,$00,$33,$00,$F3
+org (Picture_Week3End1*$10000)+$6A40
+    db $FF,$00,$FF,$00,$A0,$C0,$BC,$DF,$BC,$DF,$F0,$1F,$F0,$3F,$7C,$3F
+    db $00,$00,$00,$00,$5F,$9F,$43,$9C,$DF,$9C,$1F,$10,$3F,$30,$BF,$BC
+org (Picture_Week3End1*$10000)+$6A64
+    db $C0,$00,$DF,$00,$DF,$00,$1F,$00,$3F,$00,$3F
+org (Picture_Week3End1*$10000)+$6A80
+    db $C4,$1B,$04,$3B,$04,$7B,$04,$F3,$04,$E3,$04,$E3,$04,$C3,$04,$83
+    db $38,$20,$F8,$C0,$F8,$80,$F8,$08,$F8,$18,$F8,$18,$F8,$38,$F8,$78
+    db $18,$00,$38,$00,$78,$00,$F0,$00,$E0,$00,$E0,$00,$C0,$00,$80
+org (Picture_Week3End1*$10000)+$6AC0
+    db $E0,$E3,$E4,$E3,$8D,$82,$8F,$80,$8F,$80,$8F,$80,$8F,$80,$87,$80
+    db $E3,$03,$E7,$03,$8F,$02,$8F,$00,$8F,$00,$8F,$00,$8F,$00,$87,$00
+    db $00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$6B00
+    db $1F,$E0,$1F,$E0,$FF,$00,$FF,$01,$FF,$00,$FF,$00,$FF,$00,$FF,$00
+    db $FF,$E0,$FF,$E0,$FF,$00,$FE,$01,$FF,$00,$FF,$00,$FF,$00,$FF,$00
+    db $03,$00,$03,$00,$03,$00,$06,$00,$7F,$00,$7F,$00,$7F,$00,$FF
+org (Picture_Week3End1*$10000)+$6B41
+    db $FC,$00,$00,$00,$FD,$00,$FD,$24,$D9,$00,$01,$00,$01,$00,$00,$01
+    db $FC,$00,$00,$FC,$FD,$FC,$FD,$FC,$FD,$FC,$01,$FC,$01,$FC,$00,$01
+    db $00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$6B80
+    db $02,$FC,$02,$FC,$02,$FD,$03,$FD,$02,$FC,$01,$FE,$00,$FF,$00,$FF
+    db $FD,$FD,$FD,$FD,$FD,$FC,$FC,$FD,$FD,$FD,$FE,$FE,$FF,$FF,$FF,$FF
+org (Picture_Week3End1*$10000)+$6BA2
+    db $00,$00,$01,$00,$01,$00,$00,$00,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$6BC0
+    db $1F,$DF,$0E,$EF,$01,$F3,$07,$7F,$87,$BF,$45,$5F,$A0,$2F,$50,$90
+    db $E7,$3F,$F3,$1E,$FE,$0D,$F8,$87,$78,$C7,$BA,$E5,$5F,$70,$AF,$BF
+    db $DF,$00,$EF,$00,$F3,$00,$7F,$00,$BF,$00,$5F,$00,$2F,$00,$10
+org (Picture_Week3End1*$10000)+$6C00
+    db $E3,$D8,$22,$D8,$E3,$D8,$E3,$C3,$FF,$DF,$E0,$C0,$3F,$C0,$00,$00
+    db $DC,$C4,$DD,$05,$1C,$C4,$1C,$DF,$1F,$DF,$1F,$DF,$C0,$00,$FF,$FF
+    db $D8,$00,$D8,$00,$D8,$00,$C3,$00,$DF,$00,$C0,$00,$C0,$00,$00
+org (Picture_Week3End1*$10000)+$6C40
+    db $6C,$01,$94,$01,$FC,$01,$FC,$FC,$FF,$FF,$00,$00,$FF,$00,$00,$00
+    db $93,$92,$6B,$6A,$03,$02,$03,$FF,$FF,$FF,$FF,$FF,$00,$00,$FF,$FF
+    db $01,$00,$01,$00,$01,$00,$FC,$00,$FF,$00,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$6C80
+    db $7E,$BC,$45,$BC,$79,$BC,$7D,$3C,$FF,$BC,$7A,$3C,$C2,$3C,$02,$00
+    db $BD,$3D,$BE,$06,$86,$3A,$82,$BE,$80,$BC,$85,$B9,$3D,$01,$FD,$FD
+    db $BC,$00,$BC,$00,$BC,$00,$3C,$00,$BC,$00,$3C,$00,$3C,$00,$00
+org (Picture_Week3End1*$10000)+$6CC0
+    db $04,$71,$04,$31,$84,$01,$C4,$01,$46,$B0,$46,$B0,$46,$B0,$46,$80
+    db $FB,$8A,$FB,$CA,$7B,$7A,$3B,$3A,$B8,$08,$B8,$08,$B8,$08,$B8,$38
+    db $71,$00,$31
+org (Picture_Week3End1*$10000)+$6CE6
+    db $01,$00,$B0,$00,$B0,$00,$B0,$00,$80
+org (Picture_Week3End1*$10000)+$6D00
+    db $10,$B0,$0F,$A0,$0F,$A0,$1F,$00,$9F,$00,$BF,$00,$BF,$00,$DF,$00
+    db $E0,$50,$E0,$40,$EF,$4F,$4C,$4C,$8C,$8C,$8F,$8F,$87,$87,$40,$40
+    db $B0,$00,$AF,$00,$AF,$00,$1C,$03,$9C,$03,$BF
+org (Picture_Week3End1*$10000)+$6D40
+    db $82,$D8,$02,$58,$02,$58,$A2,$00,$96,$00,$D6,$00,$D6,$00,$B6,$00
+    db $7D,$A5,$7D,$25,$7D,$25,$8D,$8D,$91,$91,$91,$91,$11,$11,$21,$21
+    db $D8,$00,$58,$00,$58,$00,$80,$00,$90,$00,$D0,$00,$D0,$00,$B0
+org (Picture_Week3End1*$10000)+$6D80
+    db $07,$E3,$0A,$C3,$19,$03,$3B,$03,$2F,$D3,$25,$D3,$24,$D3,$24,$10
+    db $FB,$1B,$F7,$36,$E6,$E5,$C4,$C7,$D0,$03,$DA,$09,$DB,$08,$DB,$CB
+    db $E3,$00,$C3,$00,$03,$00,$03,$00,$D3,$00,$D3,$00,$D3,$00,$10
+org (Picture_Week3End1*$10000)+$6DC0
+    db $7C,$BF,$44,$BE,$78,$BC,$7C,$3C,$FC,$BC,$78,$3C,$C0,$3C,$03,$00
+    db $BF,$3C,$BF,$05,$87,$3B,$83,$BF,$83,$BF,$87,$BB,$3F,$03,$FC,$FC
+    db $BF,$00,$BE,$00,$BC,$00,$3C,$00,$BC,$00,$3C
+org (Picture_Week3End1*$10000)+$6DEE
+    db $00
+org (Picture_Week3End1*$10000)+$6E00
+    db $04,$83,$04,$03,$0C,$03,$14,$0B,$24,$13,$4C,$23,$9C,$43,$3C,$83
+    db $F8,$78,$F8,$F8,$F0,$F0,$E8,$E0,$D8,$C8,$B0,$90,$60,$20,$C0,$40
+    db $80,$00,$00,$00,$00,$00,$08,$00,$10,$00,$20,$00,$40,$00,$80
+org (Picture_Week3End1*$10000)+$6E41
+    db $FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$07
+    db $07,$07,$07,$03,$03,$03,$03,$0F,$0F,$0F,$0F,$1F,$1F,$FF,$FF
+org (Picture_Week3End1*$10000)+$6E68
+    db $00,$00,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$6E80
+    db $C7,$40,$C3,$40,$E3,$60,$E3,$61,$E3,$60,$E3,$60,$E3,$60,$E3,$60
+    db $47,$80,$43,$80,$63,$80,$62,$81,$63,$80,$63,$80,$63,$80,$63,$80
+    db $00
+org (Picture_Week3End1*$10000)+$6EA4
+    db $03,$00,$02,$00,$03,$00,$03,$00,$03,$00,$03
+org (Picture_Week3End1*$10000)+$6EC0
+    db $FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$0D,$FF,$3A,$FF,$82
+    db $FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$F2,$0D,$C5,$3A,$7D,$82
+    db $FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$F2,$00,$C5,$00,$7D
+org (Picture_Week3End1*$10000)+$6F00
+    db $10,$00,$00,$FC,$00,$1F,$00,$CF,$00,$47,$00,$03,$00,$1B,$00,$0B
+    db $FE,$10,$FF,$FC,$3F,$1F,$DF,$CF,$DF,$47,$87,$03,$7B,$1B,$FB,$0B
+org (Picture_Week3End1*$10000)+$6F24
+    db $00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$6F40
+    db $00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FE,$00,$FC,$00,$FD,$00,$FD
+    db $FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FE,$FE,$FC,$FD,$FD,$FD,$FD
+    db $00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$6F80
+    db $00,$FF,$00,$FF,$00,$80,$00,$30,$00,$20,$00,$00,$00,$80,$00,$06
+    db $FF,$FF,$FF,$FF,$C6,$80,$B9,$30,$B9,$20,$19,$00,$E6,$80,$F6,$06
+org (Picture_Week3End1*$10000)+$6FC0
+    db $00,$FF,$00,$FF,$00,$1F,$00,$CF,$00,$46,$00,$00,$00,$19,$00,$09
+    db $FF,$FF,$FF,$FF,$3F,$1F,$DF,$CF,$DF,$46,$86,$00,$79,$19,$F9,$09
+    db $00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$7000
+    db $2F,$CF,$1F,$E0,$00,$80,$00,$30,$00,$20,$00,$00,$00,$80,$00,$06
+    db $D0,$DF,$E0,$E0,$C6,$80,$B9,$30,$B9,$20,$19,$00,$E6,$80,$F6,$06
+    db $0F
+org (Picture_Week3End1*$10000)+$7040
+    db $FF,$FF,$FF,$00,$00,$1F,$00,$CF,$00,$47,$00,$03,$00,$1B,$00,$0B
+    db $00,$FF,$00,$00,$3F,$1F,$DF,$CF,$DF,$47,$87,$03,$7B,$1B,$FB,$0B
+    db $FF
+org (Picture_Week3End1*$10000)+$7064
+    db $00,$00,$00
+org (Picture_Week3End1*$10000)+$7080
+    db $FF,$FF,$FF,$00,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF
+    db $00,$FF,$00,$00,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF
+    db $FF,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$70C0
+    db $FE,$FC,$FE,$00,$02,$FC,$02,$FC,$02,$FC,$01,$FE,$00,$FF,$00,$FF
+    db $01,$FD,$01,$01,$FD,$FD,$FD,$FD,$FD,$FD,$FE,$FE,$FF,$FF
+org (Picture_Week3End1*$10000)+$70E0
+    db $FC,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$7100
+    db $46,$80,$86,$70,$04,$01,$04,$00,$04,$00,$F8,$06,$00,$FC,$00,$FD
+    db $B9,$39,$78,$08,$F9,$F9,$F8,$F9,$F8,$F8,$06,$06,$FC,$FD,$FD,$FD
+    db $80,$00,$70
+org (Picture_Week3End1*$10000)+$7126
+    db $01,$00,$00
+org (Picture_Week3End1*$10000)+$712C
+    db $01,$00,$01
+org (Picture_Week3End1*$10000)+$7140
+    db $7F,$00,$36,$00,$36,$80,$3F,$80,$1F,$40,$0F,$20,$0F,$00,$06,$90
+    db $00,$00,$00,$00,$86,$86,$86,$86,$40,$C0,$20,$60,$00,$80,$90,$D0
+    db $66,$19,$36,$00,$96,$20,$8F,$30,$C6,$19,$60,$0F,$80,$0F,$D0,$06
+org (Picture_Week3End1*$10000)+$7180
+    db $E6,$00,$C6,$00,$C2,$18,$C2,$10,$82,$20,$01,$46,$00,$03,$00,$9B
+    db $09,$09,$01,$01,$19,$19,$11,$19,$21,$31,$46,$66,$03,$1B,$9B,$BB
+    db $60,$80,$C0,$00,$98,$40,$18,$C0,$30,$80,$60,$00,$18,$00,$B8
+org (Picture_Week3End1*$10000)+$71C0
+    db $27,$13,$17,$E0,$04,$03,$04,$03,$04,$03,$F8,$07,$00,$FF,$00,$FF
+    db $D8,$CB,$E8,$08,$FB,$FB,$FB,$FB,$FB,$FB,$07,$07,$FF,$FF,$FF,$FF
+    db $13,$00,$E0,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$7200
+    db $FF,$FF,$FF,$00,$00,$FF,$00,$FF,$00,$FE,$00,$FC,$00,$FD,$00,$FD
+    db $00,$FF,$00,$00,$FF,$FF,$FF,$FF,$FF,$FE,$FE,$FC,$FD,$FD,$FD,$FD
+    db $FF,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$7240
+    db $FC,$FF,$FF,$00,$00,$80,$00,$30,$00,$20,$00,$00,$00,$80,$00,$06
+    db $03,$FC,$00,$00,$C6,$80,$B9,$30,$B9,$20,$19,$00,$E6,$80,$F6,$06
+    db $FF,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$7281
+    db $03,$FC,$03,$00,$1F,$00,$CF,$00,$46,$00,$00,$00,$19,$00,$09,$80
+    db $80,$03,$03,$3F,$1F,$DF,$CF,$DF,$46,$86,$00,$79,$19,$F9,$09,$00
+    db $00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$72C0
+    db $00,$FF,$00,$FF,$00,$1F,$00,$CF,$00,$47,$00,$03,$00,$1B,$00,$0B
+    db $FF,$FF,$FF,$FF,$3F,$1F,$DF,$CF,$DF,$47,$87,$03,$7B,$1B,$FB,$0B
+    db $00
+org (Picture_Week3End1*$10000)+$72E6
+    db $00,$00,$00,$00,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$7300
+    db $E3,$E0,$E7,$E0,$8F,$80,$8F,$80,$8F,$81,$8F,$82,$8F,$83,$87,$82
+    db $E3,$00,$E7,$00,$83,$0C,$83,$0C,$82,$0D,$81,$0E,$80,$0F,$80,$07
+    db $03,$00,$03,$00,$03,$00,$03,$00,$02,$00,$01
+org (Picture_Week3End1*$10000)+$7340
+    db $FF,$01,$FF,$00,$FF,$00,$FF,$01,$FF,$C0,$FF,$60,$FF,$C0,$FF,$24
+    db $FC,$03,$FE,$01,$FF,$00,$FE,$01,$3F,$C0,$9F,$60,$1F,$E0,$1B,$E4
+    db $FC,$00,$FE,$00,$FF,$00,$FE,$00,$3F,$00,$9F,$00,$1F,$00,$1B
+org (Picture_Week3End1*$10000)+$7380
+    db $00,$03,$00,$03,$00,$03,$00,$0B,$00,$1B,$00,$03,$00,$03,$00,$23
+    db $F3,$03,$07,$03,$F3,$03,$7B,$0B,$3B,$1B,$03,$03,$67,$03,$6F,$23
+    db $00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$73C0
+    db $00
+org (Picture_Week3End1*$10000)+$73C3
+    db $00,$00,$00,$00,$09,$00,$19,$00,$00,$00,$00,$00,$20,$F0,$00,$06
+    db $00,$F0,$00,$79,$09,$39,$19,$00,$00,$66,$00,$6F,$20
+org (Picture_Week3End1*$10000)+$7409
+    db $FF,$01,$FF,$01,$FF,$01,$FF
+org (Picture_Week3End1*$10000)+$7419
+    db $FF,$FF,$FF,$FF,$FF,$FF,$FF
+org (Picture_Week3End1*$10000)+$7441
+    db $FC,$01,$FC,$01,$FC,$FE,$FE,$80,$80,$26,$26,$30,$30,$00,$00,$FC
+    db $FC,$FD,$FD,$FC,$FC,$FE,$FE,$80,$80,$26,$26,$30,$30,$00,$00
+org (Picture_Week3End1*$10000)+$7462
+    db $01,$00,$01
+org (Picture_Week3End1*$10000)+$7468
+    db $7E,$00,$D9,$00,$CF,$00,$FF
+org (Picture_Week3End1*$10000)+$7481
+    db $09,$96,$06,$A6,$06,$20,$08,$20,$0E,$00,$20,$00,$00,$00,$00,$09
+    db $29,$86,$A0,$06,$00,$08,$49,$0E,$8F,$20,$2E,$00,$00,$00,$00,$29
+    db $00,$A6,$10,$86,$20,$49,$20,$8F,$20,$2E
+org (Picture_Week3End1*$10000)+$74AE
+    db $80
+org (Picture_Week3End1*$10000)+$74C0
+    db $00,$03,$98,$03,$58,$03,$47,$07,$40,$00,$06,$46,$00,$00,$00,$00
+    db $03,$43,$1B,$5B,$03,$03,$07,$27,$00,$30,$46,$46,$00,$00,$00,$00
+    db $40,$00,$58,$80,$18,$40,$20,$40,$37,$40,$49,$00,$0F,$00,$1F
+org (Picture_Week3End1*$10000)+$7500
+    db $00,$FF,$00,$FF,$00,$FF,$F0,$FF,$10,$1F,$48,$4F,$C8,$CF,$08,$0F
+    db $FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$1F,$1F,$4F,$4F,$CF,$CF,$0F,$0F
+    db $00
+org (Picture_Week3End1*$10000)+$7528
+    db $E0,$00,$B0,$00,$30,$00,$F0
+org (Picture_Week3End1*$10000)+$7540
+    db $C7,$40,$C3,$40,$E3,$60,$E3,$61,$E3,$60,$E3,$60,$E3,$60,$E3,$60
+    db $43,$84,$43,$80,$63,$80,$62,$81,$63,$80,$63,$80,$63,$80,$63,$80
+    db $03,$00,$03,$00,$03,$00,$02,$00,$03,$00,$03,$00,$03,$00,$03
+org (Picture_Week3End1*$10000)+$7580
+    db $FF,$0C,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$0D,$FF,$3A,$FF,$82
+    db $F3,$0C,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$F2,$0D,$C5,$3A,$7D,$82
+    db $F3,$00,$FF,$00,$FF,$00,$FF,$00,$FF,$00,$F2,$00,$C5,$00,$7D
+org (Picture_Week3End1*$10000)+$75C0
+    db $00,$07,$00,$0F,$00,$1F,$00,$CF,$00,$47,$00,$03,$00,$1B,$00,$0B
+    db $0F,$07,$FF,$0F,$3F,$1F,$DF,$CF,$DF,$47,$87,$03,$7B,$1B,$FB,$0B
+    db $00,$00,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$75EC
+    db $00,$00,$00
+org (Picture_Week3End1*$10000)+$7600
+    db $00,$FE,$00,$FF,$00,$FF,$00,$FF,$00,$FE,$00,$FC,$00,$FD,$00,$FD
+    db $FF,$FE,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FE,$FE,$FC,$FD,$FD,$FD,$FD
+    db $00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$7640
+    db $00,$00,$00,$00,$00,$80,$00,$30,$00,$20,$00,$00,$00,$80,$00,$06
+    db $00,$00,$F9,$00,$C6,$80,$B9,$30,$B9,$20,$19,$00,$E6,$80,$F6,$06
+    db $00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$7680
+    db $00,$06,$00,$0F,$00,$1F,$00,$CF,$00,$46,$00,$00,$00,$19,$00,$09
+    db $0F,$06,$FF,$0F,$3F,$1F,$DF,$CF,$DF,$46,$86,$00,$79,$19,$F9,$09
+    db $00,$00,$00
+org (Picture_Week3End1*$10000)+$76C0
+    db $01,$FF,$00,$FF
+org (Picture_Week3End1*$10000)+$76C9
+    db $FF,$00,$FF,$00,$FF,$07,$F8,$FF,$FF,$FF,$FF
+org (Picture_Week3End1*$10000)+$76D9
+    db $FF,$FF,$FF,$FF,$FF,$FF,$F8,$00
+org (Picture_Week3End1*$10000)+$7700
+    db $A6,$A6,$D9,$FF,$00,$FF,$00,$FF,$00,$FF,$70,$8F,$F8,$07,$FF,$00
+    db $A6,$A6,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$8F,$FF,$07,$FF,$00
+    db $59
+org (Picture_Week3End1*$10000)+$7740
+    db $40,$40,$B0,$FF,$00,$FF,$00,$FF,$00,$FF,$70,$8F,$F8,$07,$FF,$00
+    db $40,$40,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$8F,$FF,$07,$FF,$00
+    db $A0
+org (Picture_Week3End1*$10000)+$7780
+    db $26,$26,$D9
+org (Picture_Week3End1*$10000)+$7785
+    db $FF,$00,$FF,$00,$FF,$70,$8F,$F8,$07,$FF,$00,$26,$26
+org (Picture_Week3End1*$10000)+$7794
+    db $FF,$FF,$FF,$FF,$FF,$FF,$FF,$8F,$FF,$07,$FF,$00,$59
+org (Picture_Week3End1*$10000)+$77C0
+    db $58,$5F,$B0,$FF,$00,$FF,$00,$FF,$00,$FF,$70,$8F,$F8,$07,$FE,$01
+    db $5F,$5F,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$8F,$FF,$07,$FF,$01
+    db $A0,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$7800
+    db $E3,$E0,$E7,$E0,$8F,$80,$8F,$80,$8F,$80,$8F,$81,$8F,$83,$87,$80
+    db $E3,$00,$E3,$04,$83,$0C,$83,$0C,$83,$0C,$82,$0D,$80,$0F,$83,$04
+    db $03,$00,$03,$00,$03,$00,$03,$00,$03,$00,$02,$00,$00,$00,$03
+org (Picture_Week3End1*$10000)+$7840
+    db $FF,$01,$FF,$00,$FF,$00,$FF,$01,$FF,$10,$FF,$C0,$FF,$00,$FF,$00
+    db $FC,$03,$FE,$01,$FF,$00,$FE,$01,$EF,$10,$3F,$C0,$FF,$00,$FF,$00
+    db $FC,$00,$FE,$00,$FF,$00,$FE,$00,$EF,$00,$3F,$00,$FF,$00,$FF
+org (Picture_Week3End1*$10000)+$7887
+    db $00,$00,$00
+org (Picture_Week3End1*$10000)+$788F
+    db $00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$789C
+    db $00,$00,$00,$00
+org (Picture_Week3End1*$10000)+$E14E
+    db $20,$00,$21
+org (Picture_Week3End1*$10000)+$E156
+    db $22,$00,$23,$00,$24,$00,$25,$00,$26,$00,$27,$00,$28,$00,$29
+org (Picture_Week3End1*$10000)+$E168
+    db $2A,$00,$2B,$00,$2C,$00,$2D,$00,$2D,$00,$2E,$00,$2F,$00,$30
+org (Picture_Week3End1*$10000)+$E17A
+    db $31,$00,$32,$00,$33,$00,$34,$00,$35,$00,$36,$00,$37,$00,$38,$00
+    db $39,$00,$3A,$00,$3B,$00,$3C,$00,$3D,$00,$3E,$00,$3F,$00,$40,$00
+    db $41,$00,$42,$00,$43,$00,$44,$00,$45,$00,$46,$00,$47,$00,$48,$00
+    db $49,$00,$4A,$00,$4B,$00,$4C,$00,$2D,$00,$4D,$00,$4E,$00,$4F,$00
+    db $50,$00,$51
+org (Picture_Week3End1*$10000)+$E1C0
+    db $52,$00,$53,$00,$54,$00,$55,$00,$56,$00,$57,$00,$58,$00,$59,$00
+    db $5A,$00,$5B,$00,$5C,$00,$5D,$00,$5E,$00,$5F,$00,$60,$00,$56,$40
+    db $61,$00,$62,$00,$63,$00,$64,$00,$65,$00,$66,$00,$67,$00,$68,$00
+    db $69,$00,$6A,$00,$6B,$00,$2D,$00,$6C,$00,$6D
+org (Picture_Week3End1*$10000)+$E200
+    db $6E,$00,$6F,$00,$70,$00,$71,$00,$72,$00,$73,$00,$74,$00,$75,$00
+    db $76,$00,$77,$00,$78,$00,$79,$00,$7A,$00,$73,$00,$7B,$00,$7C,$00
+    db $7D,$00,$7E,$00,$7F,$00,$80
+org (Picture_Week3End1*$10000)+$E22E
+    db $81,$00,$82,$00,$83,$00,$84,$00,$85,$00,$86,$00,$87,$00,$6D
+org (Picture_Week3End1*$10000)+$E240
+    db $88,$00,$89,$00,$8A,$00,$8B,$00,$8C,$00,$8D,$00,$8E,$00,$8F,$00
+    db $90,$00,$91,$00,$92,$00,$93,$00,$94,$00,$95,$00,$96,$00,$97,$00
+    db $98,$00,$99,$00,$9A,$00,$9B,$00,$9C,$00,$9D,$00,$9E,$00,$9F,$00
+    db $A0,$00,$81,$00,$82,$00,$A1,$00,$A2
+org (Picture_Week3End1*$10000)+$E27C
+    db $A3,$00,$6D,$00,$07,$00,$A4,$00,$A5,$00,$A6,$00,$A7,$00,$A8,$00
+    db $A9,$00,$AA,$00,$AB,$00,$AC,$00,$AD,$00,$AE,$00,$AF,$00,$B0,$00
+    db $B1,$00,$B2,$00,$B3,$00,$B4,$00,$B5,$00,$B6,$00,$B7,$00,$B8,$00
+    db $B9,$00,$BA,$00,$BB,$00,$A0
+org (Picture_Week3End1*$10000)+$E2B6
+    db $2A,$00,$2B,$00,$2C,$00,$BC,$00,$87,$00,$17,$00,$BD,$00,$BE,$00
+    db $BF,$00,$C0,$00,$C1,$00,$C2,$00,$C3,$00,$C4,$00,$C5,$00,$C6,$00
+    db $C7,$00,$C8,$00,$C9,$00,$CA,$00,$CB,$00,$CC,$00,$CD,$00,$CE,$00
+    db $CF,$00,$D0,$00,$D1,$00,$D2,$00,$D3,$00,$D4,$00,$D5,$00,$A0
+org (Picture_Week3End1*$10000)+$E2F8
+    db $2A,$00,$2B,$00,$D6
+org (Picture_Week3End1*$10000)+$E300
+    db $17,$00,$D7,$00,$D8,$00,$D9,$00,$DA,$00,$DB,$00,$DC,$00,$DD,$00
+    db $DE,$00,$DF,$00,$E0,$00,$E1,$00,$E2,$00,$E3,$00,$E4,$00,$E5,$00
+    db $E6,$00,$E7,$00,$E6,$00,$E7,$00,$E6,$00,$E7,$00,$E8,$00,$E9,$00
+    db $EA,$00,$EB,$00,$BB,$00,$A0
+org (Picture_Week3End1*$10000)+$E33A
+    db $2A,$00,$EC
+org (Picture_Week3End1*$10000)+$E340
+    db $17,$00,$ED,$00,$EE,$00,$EF,$00,$F0,$00,$F1,$00,$F2,$00,$F3,$00
+    db $F4,$00,$F5,$00,$F6,$00,$F7,$00,$F8,$00,$F9,$00,$FA,$00,$FB,$00
+    db $17,$00,$17,$00,$17,$00,$17
+org (Picture_Week3End1*$10000)+$E36E
+    db $FC,$00,$E9,$00,$EA,$00,$D4,$00,$D5,$00,$A0
+org (Picture_Week3End1*$10000)+$E380
+    db $17,$00,$17,$00,$FD,$00,$FE,$00,$FF,$00,$00,$01,$01,$01,$02,$01
+    db $17,$00,$17,$00,$17,$00,$17,$00,$17,$00,$17,$00,$17,$00,$17,$00
+    db $17,$00,$17,$00,$17,$00,$17
+org (Picture_Week3End1*$10000)+$E3B0
+    db $FC,$00,$E9,$00,$EA,$00,$EB,$00,$BB,$00,$A0
+org (Picture_Week3End1*$10000)+$E3C0
+    db $17,$00,$17,$00,$03,$01,$04,$01,$05,$01,$06,$01,$07,$01,$17,$00
+    db $17,$00,$08,$01,$09,$01,$0A,$01,$0B,$01,$0C,$01,$0B,$01,$0D,$01
+    db $17,$00,$17,$00,$17
+org (Picture_Week3End1*$10000)+$E3F2
+    db $FC,$00,$E9,$00,$EA,$00,$D4,$00,$D5,$00,$0E,$01
+org (Picture_Week3End1*$10000)+$E400
+    db $17,$00,$17,$00,$0F,$01,$10,$01,$11,$01,$12,$01,$13,$01,$17,$00
+    db $08,$01,$0A,$01,$14,$01,$15,$01,$16,$01,$17,$01,$18,$01,$19,$01
+    db $1A,$01,$17,$00,$17,$00,$17,$00,$17,$00,$17,$00
+org (Picture_Week3End1*$10000)+$E434
+    db $FC,$00,$E9,$00,$EA,$00,$EB,$00,$1B
+org (Picture_Week3End1*$10000)+$E440
+    db $17,$00,$17,$00,$1C,$01,$1D,$01,$1E,$01,$1F,$01,$20,$01,$21,$01
+    db $08,$01,$22,$01,$23,$01,$24,$01,$25,$01,$26,$01,$27
+org (Picture_Week3End1*$10000)+$E460
+    db $25,$01,$28
+org (Picture_Week3End1*$10000)+$E480
+    db $17,$00,$17,$00,$0F,$01,$10,$01,$11,$01,$12,$01,$31,$01,$32,$01
+    db $17,$00,$33,$01,$34,$01,$35,$01,$36,$01,$37,$01,$38,$01,$39,$01
+    db $39,$01,$39,$01,$3A,$01,$38,$01,$3B,$01,$3C,$01,$3D,$01,$3E,$01
+    db $17,$00
+org (Picture_Week3End1*$10000)+$E4B6
+    db $3F,$01,$40,$01,$41,$01,$42
+org (Picture_Week3End1*$10000)+$E4C0
+    db $17,$00,$17,$00,$1C,$01,$1D,$01,$1E,$01,$1F,$01,$43,$01,$44,$01
+    db $17,$00,$17,$00,$45,$01,$46,$01,$47,$01,$48,$01,$49,$01,$4A,$01
+    db $4A,$01,$4A,$01,$4B,$01,$49,$01,$4C,$01,$3C,$01,$4D,$01,$4E,$01
+    db $17,$00
+org (Picture_Week3End1*$10000)+$E4F6
+    db $3F,$01,$4F,$01,$50,$01,$51
+org (Picture_Week3End1*$10000)+$E502
+    db $17,$00,$52,$01,$10,$01,$11,$01,$12,$01,$31,$01,$32
+org (Picture_Week3End1*$10000)+$E514
+    db $53,$01,$46,$01,$47,$01,$54,$01,$4A,$01,$4A,$01,$4A,$01,$4A,$01
+    db $4A,$01,$4A,$01,$4C,$01,$3C,$01,$4D,$01,$55
+org (Picture_Week3End1*$10000)+$E536
+    db $3F,$01,$40,$01,$56,$01,$57
+org (Picture_Week3End1*$10000)+$E542
+    db $58,$01,$59,$01,$5A,$01,$5B,$01,$5C,$01,$5D,$01,$5E
+org (Picture_Week3End1*$10000)+$E554
+    db $53,$01,$5F,$01,$47,$01,$54,$01,$4A,$01,$4A,$01,$4A,$01,$4A,$01
+    db $4A,$01,$4A,$01,$4C,$01,$3C,$01,$60,$01,$61
+org (Picture_Week3End1*$10000)+$E576
+    db $62,$01,$63,$01,$64,$01,$65
+org (Picture_Week3End1*$10000)+$E580
+    db $66,$01,$67,$01,$68,$01,$69,$01,$6A,$01,$6B,$01,$6C,$01,$6D
+org (Picture_Week3End1*$10000)+$E594
+    db $53,$01,$6E,$01,$47,$01,$6F,$01,$70,$01,$4A,$01,$4A,$01,$4A,$01
+    db $71,$01,$70,$01,$4C,$01,$3C,$01,$72,$01,$73
+org (Picture_Week3End1*$10000)+$E5B6
+    db $74,$01,$75,$01,$56,$01,$57
+org (Picture_Week3End1*$10000)+$E5C0
+    db $76,$01,$77,$01,$78,$01,$6A,$01,$6B,$01,$6C,$01,$79,$01,$7A
+org (Picture_Week3End1*$10000)+$E5D4
+    db $53,$01,$6E,$01,$7B,$01,$7C,$01,$7D,$01,$7E,$01,$7E,$01,$7E,$01
+    db $7F,$01,$7D,$01,$80,$01,$81,$01,$72,$01,$73
+org (Picture_Week3End1*$10000)+$E5F6
+    db $74,$01,$82,$01,$64,$01,$65
+org (Picture_Week3End1*$10000)+$E600
+    db $68,$01,$69,$01,$6A,$01,$6B,$01,$6C,$01,$79,$01,$7A
+org (Picture_Week3End1*$10000)+$E614
+    db $53,$01,$83,$01,$84,$01,$3C,$01,$3C,$01,$3C,$01,$3C,$01,$3C,$01
+    db $3C,$01,$3C,$01,$85,$01,$86,$01,$72,$01,$73
+org (Picture_Week3End1*$10000)+$E636
+    db $74,$01,$75,$01,$56,$01,$57,$01,$87,$01,$88,$01,$6A,$01,$6B,$01
+    db $6C,$01,$79,$01,$7A
+org (Picture_Week3End1*$10000)+$E654
+    db $89,$01,$8A,$01,$8B,$01,$3C,$01,$3C,$01,$8C,$01,$8D,$01,$8D,$01
+    db $8E,$01,$3C,$01,$3C,$01,$8F,$01,$90,$01,$73
+org (Picture_Week3End1*$10000)+$E674
+    db $91,$01,$74,$01,$82,$01,$64,$01,$65,$01,$92,$01,$93,$01,$6B,$01
+    db $6C,$01,$79,$01,$7A
+org (Picture_Week3End1*$10000)+$E694
+    db $94,$01,$95,$01,$96,$01,$96,$01,$97,$01,$98,$01,$99,$01,$9A,$01
+    db $9B,$01,$96,$01,$96,$01,$9C,$01,$9D,$01,$73
+org (Picture_Week3End1*$10000)+$E6B6
+    db $74,$01,$75,$01,$56,$01,$57,$01,$9E,$01,$9F,$01,$6C,$01,$79,$01
+    db $7A
+org (Picture_Week3End1*$10000)+$E6D0
+    db $91
+org (Picture_Week3End1*$10000)+$E6D4
+    db $A0,$01,$A1,$01,$A2,$01,$A3,$01,$A4,$01,$A5,$01,$A6,$01,$A7,$01
+    db $A8,$01,$A2,$01,$A3,$01,$A9,$01,$AA,$01,$73
+org (Picture_Week3End1*$10000)+$E6F6
+    db $74,$01,$82,$01,$64,$01,$AB,$01,$AC,$01,$AD,$01,$79,$01,$7A
+org (Picture_Week3End1*$10000)+$E714
+    db $AE,$01,$AF,$01,$B0,$01,$B1,$01,$B2,$01,$B3,$01,$B4,$01,$B5,$01
+    db $B6,$01,$B0,$01,$B1,$01,$B7,$01,$B8,$01,$B9
+org (Picture_Week3End1*$10000)+$E736
+    db $74,$01,$75,$01,$56,$01,$BA,$01,$BB,$01,$BC,$01,$7A
+org (Picture_Week3End1*$10000)+$E74C
+    db $BD,$01,$BE,$01,$BF,$01,$BE,$01,$BF,$01,$C0,$01,$C1,$01,$C2,$01
+    db $C3,$01,$C4,$01,$C5,$01,$C6,$01,$C7,$01,$C2,$01,$C8,$01,$C9,$01
+    db $CA,$01,$BE,$01,$CB
+org (Picture_Week3End1*$10000)+$E776
+    db $74,$01,$82,$01,$64,$01,$CC,$01,$CD,$01,$CE
+org (Picture_Week3End1*$10000)+$E790
+    db $CF
+org (Picture_Week3End1*$10000)+$E794
+    db $CF
+org (Picture_Week3End1*$10000)+$E798
+    db $CE
+org (Picture_Week3End1*$10000)+$E79C
+    db $D0,$01,$D1,$01,$D2,$01,$D3,$01,$D4
+org (Picture_Week3End1*$10000)+$E7AC
+    db $CF
+org (Picture_Week3End1*$10000)+$E7B0
+    db $CE
+org (Picture_Week3End1*$10000)+$E7B6
+    db $74,$01,$75,$01,$56,$01,$D5,$01,$D6,$01,$D7
+org (Picture_Week3End1*$10000)+$E7CC
+    db $D8,$01,$D9,$01,$DA,$01,$D9,$01,$DA,$01,$D9,$01,$D7
+org (Picture_Week3End1*$10000)+$E7DC
+    db $DB,$01,$DC,$01,$DD,$01,$DE,$01,$DF
+org (Picture_Week3End1*$10000)+$E7E8
+    db $D8,$01,$D9,$01,$DA,$01,$D9,$01,$D7
+org (Picture_Week3End1*$10000)+$E7F6
+    db $74,$01,$82,$01,$64,$01,$E0,$01,$E1,$01,$E2,$01,$E2,$01,$E2,$01
+    db $E2,$01,$E2,$01,$E2,$01,$E2,$01,$E2,$01,$E2,$01,$E2,$01,$E2,$01
+    db $E2,$01,$E2,$01,$E2,$01,$E2,$01,$E2,$01,$E2,$01,$E2,$01,$E2,$01
+    db $E2,$01,$E2,$01,$E2,$01,$E2,$01,$E2,$01,$E2,$01,$E2,$01,$E2,$01
+    db $E2,$01,$E2,$01,$E2,$01,$E2,$01,$E2,$01,$E2,$01,$E2,$01,$E2,$01
+    db $E2,$01,$E2,$01,$E2,$01,$E2,$01,$E2,$01,$E2,$01,$E2,$01,$E2,$01
+    db $E2,$01,$E2,$01,$E2,$01,$E2,$01,$E2,$01,$E2,$01,$E2,$01,$E2,$01
+    db $E2,$01,$E2,$01,$E2,$01,$E2,$01,$E2,$01,$E2,$01,$E2,$01,$E2,$01
+    db $E2,$01,$E2,$01,$E2,$01,$E2,$01,$E2,$01,$E2,$01,$E2,$01,$E2,$01
+    db $E2,$01,$E2,$01,$E2,$01,$E2,$01,$E2,$01,$E2,$01,$E2,$01,$E2,$01
+    db $E2,$01,$E2,$01,$E2,$01,$E2,$01,$E2,$01,$E2,$01,$E2,$01,$E2,$01
+    db $E2,$01,$E2,$01,$E2,$01,$E2,$01,$E2,$01,$E2,$01,$E2,$01,$E2,$01
+    db $E2,$01,$E2,$01,$E2,$01,$E2,$01,$E2,$01,$E2,$01,$E2,$01,$E2,$01
+    db $E2,$01,$E2,$01,$E2,$01,$E2,$01,$E2,$01,$E2,$01,$E2,$01,$E2,$01
+    db $E2,$01,$E2,$01,$E2,$01,$E2,$01,$E2,$01,$E2,$01,$E2,$01,$E2,$01
+    db $E2,$01,$E2,$01,$E2,$01,$E2,$01,$E2,$01,$E2,$01,$E2,$01,$E2,$01
+    db $E2,$01,$E2,$01,$E2,$01,$E2,$01,$E2
+org (Picture_Week3End1*$10000)+$EA2E
+    db $7E,$23,$60,$1E
+org (Picture_Week3End1*$10000)+$EA3C
+    db $71,$1B
+
+; Week3End2
+org (Picture_Week3End2*$10000)+$EA28
+    db $60,$1E
+org (Picture_Week3End2*$10000)+$EA36
+    db $71,$1B
+
+; Week3End3
+org (Picture_Week3End3*$10000)+$EA26
+    db $60,$1E
+org (Picture_Week3End3*$10000)+$EA34
+    db $71,$1B
+
+; Week3End4
+org (Picture_Week3End4*$10000)+$EA2E
+    db $60,$1E
+org (Picture_Week3End4*$10000)+$EA36
+    db $71,$1B
