@@ -9,6 +9,8 @@
 ;
 ; Converted from the IPS files to asar source: each change is listed as code where it is
 ; code (with the instruction it replaces) and as data otherwise. Large data is in the folder named after the patch, next to this file.
+;
+; Its messages are in code/text/dialogue.txt, as the texts tagged opt_itemfix_official.
 
 if !opt_itemfix_official
 
@@ -37,23 +39,12 @@ if !week == 3
     org $1F9683
         ; was 41
         db $1D
-
 endif
 
 if !week == 3 || !week == 4
     org $098541
         ; was 49
         db $57
-
-    org $3CBF7B
-        ; was 0C 32 FF 29 1A 2B 2D 27 1E 2B FF 30 1E 27 2D FF 21 2E 27 2D 22 27 20 FF 1F 28 2B F8 26 2E 2C 21 2B 28 28 26 2C FF 1B 2E 2D FF 21 1A 2C 27 4D 2D F9 2B 1E 2D 2E 2B 27 1E 1D FF 32 1E 2D 41 FA F6 08 4D 26 FF 20 1E 2D 2D 22 27 20 FF 30 28 2B 2B 22 1E 1D 41
-        db $18,$28,$2E,$FF,$1F,$28,$2E,$27,$1D,$FF,$2D,$21,$1E,$FF,$01,$28
-        db $28,$24,$FF,$28,$1F,$F8,$0C,$2E,$1D,$28,$2B,$1A,$3E,$FF,$18,$28
-        db $2E,$FF,$1C,$1A,$27,$FF,$2E,$2C,$1E,$FF,$22,$2D,$FF,$2D,$28,$FF
-        db $2B,$1E,$1A,$1D,$F9,$2D,$21,$1E,$FF,$1A,$27,$1C,$22,$1E,$27,$2D
-        db $FF,$21,$32,$25,$22,$1A,$27,$FA,$F6,$25,$1A,$27,$20,$2E,$1A,$20
-        db $1E,$41,$FF,$FF
-
 endif
 
 if !week == 4
@@ -901,60 +892,5 @@ if !week == 4
     org $2EF3AC
         ; was $00FE,$06E4,$02EA,$02EA,$0399
         dw $027B,$06E4,$02EA,$02EA,$027D
-
-    org $3C8E77
-        ; was 2E 2C 1E
-        db $1B,$2E,$32
-
-    org $3C8E81
-        ; was FF 35 34 FF 26 22 27 2E 2D 1E 2C 41
-        db $1E,$2F,$1E,$2B,$41,$FF,$FF,$FF,$FF,$FF,$FF,$FF
-
-    org $3C8EAD
-        ; replaces:
-        ;   sbc.l $271E25,x
-        ;   ora.w $22FF,x
-        sbc.l $251E2C,x
-        and.b $FF
-
-    org $3C913B
-        ; was 18 28 2E FF 1F 28 2E 27 1D FF 1A FF 1B 28 28 26 1E 2B 1A 27 20 3E
-        db $13,$21,$1E,$FF,$0C,$22,$20,$21,$2D,$32,$FF,$01,$28,$28,$26,$1E
-        db $2B,$1A,$27,$20,$3E,$FF
-
-    org $3C9159
-        ; replaces:
-        ;   bit.w $2E2D
-        ;   and.b [$FF]
-        bit.b $22
-        and.b $25
-
-    org $3CEC87
-        ; was 03 28 FF 32 28 2E FF 2D 21 22 27 24 FF 2D 21 22 2C FF 2D 2B 1E 1E FF 1C 1A 27 FF 1B 1E F8 1C 2E 2D FF 1D 28 30 27 3F F9 08 2D FF 2C 2E 2B 1E FF 1D 28 1E 2C 27 4D 2D FF 2C 1E 1E 26 FF 25 22 24 1E FF 22 2D 41 FB 03 28 FF 32 28 2E FF 2D 21 22 27 24 FF 2D 21 22 2C FF 2D 2B 1E 1E FF 1C 1A 27 FF 1B 1E F8 1C 2E 2D FF 1D 28 30 27 3F F9 08 2D FF 2C 2E 2B 1E FF 1D 28 1E 2C 27 4D 2D FF 2C 1E 1E 26 FF 25 22 24 1E FF 22 2D 41 FA F6 01 32 FF 2D 21 1E FF 30 1A 32 42 FF 32 28 2E FF 2C 1E 1E 26 FF 29 2B 1E 2D 2D 32 F6 2C 2D 2B 28 27 20 41 FA F6 18 28 2E FF 26 22 20 21 2D FF 1B 1E FF 1A 1B 25 1E FF 2D 28 FF 29 2E 25 25 FF 28 2E 2D
-        db $12,$2D,$2B,$1A,$27,$20,$1E,$41,$FF,$16,$21,$1E,$27,$1E,$2F,$1E
-        db $2B,$FF,$08,$FF,$25,$1E,$1A,$2F,$1E,$FF,$2D,$21,$1E,$F8,$21,$28
-        db $2E,$2C,$1E,$FF,$22,$2D,$FF,$2C,$2D,$1A,$2B,$2D,$2C,$FF,$2B,$1A
-        db $22,$27,$22,$27,$20,$41,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF
-        db $FF,$FF,$FF,$FF,$FB,$12,$2D,$2B,$1A,$27,$20,$1E,$41,$FF,$16,$21
-        db $1E,$27,$1E,$2F,$1E,$2B,$FF,$08,$FF,$25,$1E,$1A,$2F,$1E,$FF,$2D
-        db $21,$1E,$F8,$21,$28,$2E,$2C,$1E,$FF,$22,$2D,$FF,$2C,$2D,$1A,$2B
-        db $2D,$2C,$FF,$2B,$1A,$22,$27,$22,$27,$20,$41,$FF,$FF,$FF,$FF,$FF
-        db $FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$FF,$F9,$01,$32,$FF,$2D,$21
-        db $1E,$FF,$30,$1A,$32,$42,$FF,$32,$28,$2E,$FF,$2C,$1E,$1E,$26,$FF
-        db $29,$2B,$1E,$2D,$2D,$32,$FA,$F6,$2C,$2D,$2B,$28,$27,$20,$41,$FF
-        db $F6,$18,$28,$2E,$FF,$26,$22,$20,$21,$2D,$FF,$1B,$1E,$FF,$1A,$1B
-        db $25,$1E,$FF,$2D,$28,$FF,$29,$2E,$25,$25,$FF,$28,$2E,$2D,$FF
-
-    org $3CEDA7
-        ; was 0E 2E 2D 2C 22 1D 1E FF 1D 2E 2B 22 27 20
-        db $13,$2B,$1E,$1E,$1C,$2E,$2D,$2D,$22,$27,$20,$FF,$22,$27
-
-    org $3CF748
-        ; was 16 1E FF 2C 21 28 2E 25 1D FF 1C 28 26 1E FF 1B 1A 1C 24 FF 21 1E 2B 1E F6 1A 1F 2D 1E 2B FF 2D 21 1A 2D 41
-        db $18,$28,$2E,$FF,$1A,$25,$2C,$28,$FF,$27,$1E,$1E,$1D,$FF,$2D,$21
-        db $1E,$FF,$01,$28,$28,$24,$FF,$28,$1F,$F6,$0C,$2E,$1D,$28,$2B,$1A
-        db $41,$FF,$FF,$FF
-
 endif
-
 endif

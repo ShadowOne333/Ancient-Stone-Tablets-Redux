@@ -1,0 +1,60 @@
+
+---- The Legend of Zelda : Ancient Stone Tablets ----
+					version française
+
+Plateforme : Super Nintendo
+
+------------------
+
+Hack : Blyn
+Traduction originale du script: Happexamendios
+Traduction des sous-titres : Blyn
+Relecture et correction : Blyn, Ours1011, Manu-Rid
+Tests : Spiral, Exocil, Ours1011, Manu-Rid, Tomdomix, Blyn
+
+Remerciements :
+4ph, pour le partage d'informations sur ce jeu.
+Euclid, Con et tous ceux qui ont travaillé sur la restauration du jeu original.
+
+------------------
+
+Ce qui a été traduit :
+
+- Menus ------------100%
+- Script -----------100%
+- GFX --------------100%
+- Intro ------------100%
+- Générique de fin--100%
+
+------------------
+
+L'archive contient 2 dossiers, avec leurs propres patchs de traduction.
+- Version originale : Permet de jouer au au jeu original en français.
+- Version Master Quest : Permet de jouer à la version "Master Quest" du jeu en français.
+  Cette version propose des donjons différents, avec une difficulté accrue.
+  
+A vous de choisir ! :-)
+
+Application des patchs :
+
+Les patchs IPS doivent être appliqués sur les rom officielles du jeu ("Official Version").
+Elles sont récupérables à l'adresse suivante:
+http://bszelda.zeldalegends.net/sekibanfiles.shtml
+
+Utilisez LunarIps pour appliquer les patchs :
+http://fusoya.eludevisibility.org/lips/
+
+------------------
+
+Ces patchs ne sont pas officiels et ne sont pas supportés par Nintendo.
+
+Ces patchs sont gratuits et peuvent être distribués gratuitement tant 
+qu'ils ne sont pas modifiés, appliqués ou distribués avec une rom, 
+et que l'archive originale n'est pas modifiée non plus. Ni 
+argent, biens ou services ne peuvent être demandés pour ces 
+patchs, dans leurs formes originales ou appliquées.
+
+Tous ceux qui utilisent ces patchs le font à leurs propres 
+risques. Aucune personne citée dans cette documentation ne 
+pourra être responsable de n'importe quels dommages 
+provenant de leur usage.

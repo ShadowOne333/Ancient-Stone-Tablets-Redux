@@ -8,7 +8,9 @@
  *                 same order as the names. The picture code has already been adjusted by
  *                 code/pictures/picture_code.asm.
  * <out-dir>       receives pictures.asm (included by code/main.asm) and one .bin per used bank.
- * <free-banks>    "1=22,27,34;2=27,34;..." : banks of each week image that hold nothing.
+ * <free-banks>    "1=22,27,34;2=27,34;..." : banks of each week image that hold nothing;
+ *                 "3D:9100" is a bank free from $9100 on, "3D:9100-FF00" one free from
+ *                 $9100 up to (not including) $FF00.
  *
  * Compression format (decoded by Kernel_Decompress in code/pictures/kernel.asm):
  *   00-7E  literal run of (c+1) bytes follows
@@ -30,7 +32,7 @@
 #define BANK       0x8000
 
 typedef struct { int dst; unsigned char *data; int len; } Chunk;
-typedef struct { int week, bank, pos; } Run;          /* free space: pos..0x10000 in a bank */
+typedef struct { int week, bank, pos, end; } Run;     /* free space: pos..end in a bank */
 typedef struct { int week, bank, addr, dst; } Placed;
 
 static Chunk chunks[512];
@@ -121,6 +123,7 @@ static Run runs[256];
 static int nruns;
 static unsigned char banks[4][0x40][BANK];
 static int used[4][0x40];
+static int first[4][0x40];                     /* offset of the bank's free space */
 
 int main(int argc, char **argv)
 {
@@ -139,8 +142,15 @@ int main(int argc, char **argv)
         int week = (int)strtol(s, &s, 10);
         if (*s++ != '=' || week < 1 || week > 4) die("bad free-bank list");
         for (;;) {
-            int bank = (int)strtol(s, &s, 16);
-            runs[nruns].week = week; runs[nruns].bank = bank; runs[nruns].pos = 0x8000; nruns++;
+            int bank = (int)strtol(s, &s, 16), start = 0x8000, end = 0x10000;
+            if (*s == ':') {            /* bank:start or bank:start-end - free only there */
+                s++;
+                start = (int)strtol(s, &s, 16);
+                if (*s == '-') { s++; end = (int)strtol(s, &s, 16); }
+                if (start < 0x8000 || end > 0x10000 || start >= end) die("bad free-bank list");
+            }
+            runs[nruns].week = week; runs[nruns].bank = bank; runs[nruns].pos = start; runs[nruns].end = end; nruns++;
+            first[week - 1][bank & 0x3F] = start - 0x8000;
             if (*s == ',') { s++; continue; }
             if (*s == ';') s++;
             break;
@@ -172,9 +182,9 @@ int main(int argc, char **argv)
             /* best fit: the run with the least space that still holds the chunk */
             int best = -1;
             for (int r = 0; r < nruns; r++) {
-                int room = 0x10000 - runs[r].pos;
+                int room = runs[r].end - runs[r].pos;
                 if (room < chunks[c].len) continue;
-                if (best < 0 || room < 0x10000 - runs[best].pos) best = r;
+                if (best < 0 || room < runs[best].end - runs[best].pos) best = r;
             }
             if (best < 0) { fprintf(stderr, "picpack: no room for picture %s\n", argv[4 + p]); return 1; }
             Run *r = &runs[best];
@@ -196,9 +206,9 @@ int main(int argc, char **argv)
             snprintf(path, sizeof path, "%s/pictures_week%d_bank%02X.bin", outdir, w + 1, b);
             FILE *bf = fopen(path, "wb");
             if (!bf) die("cannot write a bank file");
-            fwrite(banks[w][b], 1, used[w][b], bf);
+            fwrite(banks[w][b] + first[w][b], 1, used[w][b] - first[w][b], bf);
             fclose(bf);
-            fprintf(asmf, "    org $%02X8000 : incbin \"pictures_week%d_bank%02X.bin\"\n", b, w + 1, b);
+            fprintf(asmf, "    org $%02X%04X : incbin \"pictures_week%d_bank%02X.bin\"\n", b, 0x8000 + first[w][b], w + 1, b);
         }
         if (any) fprintf(asmf, "endif\n");
     }

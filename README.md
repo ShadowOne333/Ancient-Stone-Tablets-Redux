@@ -13,6 +13,8 @@ The project is built with [Asar](https://github.com/RPGHacker/asar) 1.91 or 2.00
 
 * [**Source layout**](#source-layout)
 
+* [**Text and translations**](#text-and-translations)
+
 * [**Redux Features**](#redux-features)
 
 * [**Master Quest**](#master-quest)
@@ -29,7 +31,7 @@ The project is built with [Asar](https://github.com/RPGHacker/asar) 1.91 or 2.00
 
 ## Building
 
-You need asar 1.91 or 2.00 (`asar` on the PATH, an `asar`/`asar.exe` next to the Makefile or in `bin/`, or `make ASAR=path/to/asar.exe`), GNU make, and the usual shell tools: `dd`, `cat`, `cp`, `wc`, `find`. On Windows, MSYS2 or Git for Windows' shell provides them. The two small helper tools come prebuilt for Windows in `tools/win32`. On other systems they are compiled automatically with `cc`.
+You need asar 1.91 or 2.00 (`asar` on the PATH, an `asar`/`asar.exe` next to the Makefile or in `bin/`, or `make ASAR=path/to/asar.exe`), GNU make, and the usual shell tools: `dd`, `cat`, `cp`, `wc`, `find`. On Windows, MSYS2 or Git for Windows' shell provides them. The small helper tools come prebuilt for Windows in `tools/win32`. On other systems they are compiled automatically with `cc`.
 
 1. Put the four week ROMs in `rom/` as `bszelda_ast1.smc` … `bszelda_ast4.smc`. Headered
    (`.smc`) and headerless files both work. To use other names, pass the paths, e.g. `make ROM_W1=rom/week1.sfc ROM_W2=…`. Paths cannot contain spaces.
@@ -53,7 +55,9 @@ You need asar 1.91 or 2.00 (`asar` on the PATH, an `asar`/`asar.exe` next to the
 | `bszelda_mq2.smc` | d3dd4f957aad5fe7e307bd55e82c1ac0 |
 | `bszelda_mq3.smc` | 5a7e4f9ddec58a3a526f8b1c539f48df |
 | `bszelda_mq4.smc` | 100419ecdc41393f05ea19aff2a932c3 |
-5. `make clean` removes `build/`.
+5. `TR=<translation>` builds any of the above in another language, e.g. `make TR=french`,
+   `make mq TR=french`, `make optional TR=spanish` (see [Text and translations](#text-and-translations)).
+6. `make clean` removes `build/`.
 
 The files that contain math start with `asar 1.91`. Asar 2.00 accepts that line; asar 1.91
 needs it, because without it 1.91 reads `1+2*3` left to right (as 9).
@@ -69,7 +73,9 @@ rom/*.smc ──dd──► build/extracted/week1-4.sfc          the 2 MiB game 
 pictures ──asar code/pictures/picture_code.asm──► picture code adjusted to run from WRAM
          ──tools/picpack──► compressed into free banks + build/<config>/pictures.asm
 
-week<n>.sfc ──asar -Dweek=<n> code/main.asm──► each week image patched
+code/text/*.txt ──tools/textconv──► build/text/dialogue.asm, descriptions.asm   the text as asar source
+
+week<n>.sfc ──asar -Dweek=<n> code/main.asm──► each week image patched (with the text)
              ──cat──► 8 MiB ROM ──asar code/finalize.asm──► checksum
 ```
 
@@ -107,9 +113,41 @@ Each week is assembled separately onto its own 2 MiB image with the `lorom` mapp
 | `code/optional/` | The optional patches, one file each (the English dub: `msu_dub.asm` by hand, `msu_dub_game.asm` converted from its IPS files) |
 | `code/mq/` | Master Quest edition: save RAM redirection and its optional patches |
 | `code/optional/<patch>/` | Graphics and other large data of each optional patch (`code/mq/optional/mq_<patch>/` for the MQ ones); `new_gfx/` also has the list of code addresses per week |
+| `code/text/` | The English text as readable text files: all messages (`dialogue.txt`), the item descriptions (`descriptions.txt`), the fonts' tables and where the text goes (`text.asm`). The format is in `code/text/README.md`. |
+| `code/text/translations/` | Fan translations of the week ROMs, one folder per language: the text (as in `code/text/`), the rest as asar source, and the authors' release files (`code/text/translations/README.md`) |
 | `CHANGES.md` | What differs from the original game, and version history |
-| `tools/` | `picpack.c` (picture compression), `mkips.c` (IPS make/apply/check), `msudub.c` (English dub MSU-1 files) |
-| `tools/gen/` | Python scripts that made New GFX's data files (not needed to build): `find_sites.py`, `hud_tiles.py`, `menu_glyphs.py`, `select_glyph.py`, `sanctuary_light.py`, `lz2.py` (the game's graphics compression) |
+| `tools/` | `picpack.c` (picture compression into free banks, or parts of banks: `3D:9100-FF00`), `mkips.c` (IPS make/apply/check), `textconv.c` (text files to asar source), `msudub.c` (English dub MSU-1 files) |
+| `tools/gen/` | Python scripts (not needed to build): New GFX's `find_sites.py`, `hud_tiles.py`, `menu_glyphs.py`, `select_glyph.py`, `sanctuary_light.py`, `lz2.py` (the game's graphics compression); `textdump.py` (the text files, read from week ROMs); `ips2asm.py` and `w65816.py` (the translations' asar source, made from their IPS files); `verify_translations.py` (checks that the translations' source gives the same week ROMs as their IPS files) |
+
+-------------------
+
+## Text and translations
+
+The text (all messages and the item descriptions) is built from readable text files:
+`code/text/` for English, `code/text/translations/<language>/` for a translation. Edit them and
+build to change the text; messages can get longer or shorter. The format is in
+`code/text/README.md`. The messages of the optional patches with text (Item fix, Hurricane
+spin, 1/4 magic meter) are there too, tagged with the patch (e.g. `[0BE ... opt_itemfix_official+w3]`),
+and are used when that patch is on.
+
+`code/text/translations/` holds fan translations of the week ROMs. `TR=` builds the single ROM
+in that language: the translation's asar source is assembled onto the week ROMs first, then
+they are merged as usual with its text, so the same four (or MQ) week ROMs are used.
+
+| `TR=` | Language | Outputs |
+|---|---|---|
+| `japanese` | Japanese text restored (kanji) | `make TR=japanese` |
+| `japanese-darkshade` | Japanese, with Darkshade's Japanese title screen | `make TR=japanese-darkshade` |
+| `spanish` | Spanish (Dervour Traducciones) | `make TR=spanish` |
+| `french` | French (Blyn and team), main and Master Quest | `make TR=french`, `make mq TR=french` |
+
+The outputs are named after the language, e.g. `out/BS Zelda AST - Single ROM (SA-1) (French).sfc`
+and `out/Optional patches (French)/`. The patches that would overwrite a translation's text or
+code (New GFX, the English dub, the patches with English messages, and for French a few more)
+are left out of its folder, and are off in its ROMs even when `code/main.asm` turns them on;
+`code/text/translations/README.md` lists them, and why the German translation and Conn's
+Japanese title screen are kept but not built. `python3 tools/gen/verify_translations.py`
+checks that each translation's source gives exactly the week ROMs its authors' IPS files give.
 
 -------------------
 

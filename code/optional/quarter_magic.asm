@@ -7,6 +7,8 @@
 ;
 ; Converted from the IPS files to asar source: each change is listed as code where it is
 ; code (with the instruction it replaces) and as data otherwise. Large data is in the folder named after the patch, next to this file.
+;
+; Its messages are in code/text/dialogue.txt, as the texts tagged opt_quarter_magic.
 
 if !opt_quarter_magic
 
@@ -22,7 +24,6 @@ if !week == 2
         sta.l $7EF33E
         sta.l $40033E
         rtl
-
 endif
 
 if !week == 2 || !week == 3 || !week == 4
@@ -36,7 +37,6 @@ if !week == 2 || !week == 3 || !week == 4
         ;   sta.l $7EF37D
         jsl.l $A29170
         nop #2
-
 endif
 
 if !week == 3
@@ -144,18 +144,11 @@ if !week == 3
         jsl QuarterMagic_W3_229027|$800000
     QuarterMagic_W3_229193:
         rtl
-
-    org $3CD84B
-        ; was 0F 25 1E 1A 2C 1E FF 1C 28 27 2D 22 27 2E 1E FF 2D 28 FF 1D 28 FF 32 28 2E 2B F9 1B 1E 2C 2D
-        db $00,$2C,$FF,$2B,$1E,$30,$1A,$2B,$1D,$FF,$08,$FF,$22,$27,$1C,$2B
-        db $1E,$1A,$2C,$1E,$FF,$32,$28,$2E,$2B,$F9,$26,$1A,$20,$22,$1C
-
 endif
 
 if !week == 3 || !week == 4
     org $229070
         db $40,$40,$B8,$F8,$64,$FC,$C7,$FF,$A6,$FF,$82,$FF,$E6,$FF,$FF,$FF
-
 endif
 
 if !week == 4
@@ -259,7 +252,5 @@ if !week == 4
         jsl QuarterMagic_W4_229127|$800000
     QuarterMagic_W4_229193:
         rtl
-
 endif
-
 endif

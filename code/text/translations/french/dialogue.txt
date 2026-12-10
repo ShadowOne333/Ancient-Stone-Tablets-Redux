@@ -1,0 +1,2209 @@
+# BS Zelda: Ancient Stone Tablets - dialogue French
+# Each message starts with [number] (hexadecimal, as the game's message number) and ends
+# where the next one starts; the end code is added when it is converted. Line breaks in this
+# file are only for reading: the box's lines are started by {line1} {line2} {line3} (or
+# {scroll}, which scrolls the box up a line). {waitkey} waits for a button press.
+# Characters and {codes}: see the table file next to this one and code/text/README.md; {$XX} is
+# any byte, {sp} a space at the end of a line ({sp 3}: three).
+# [number w4 mq4] is that message's text in those week ROMs only (w = main edition, mq =
+# Master Quest); every other ROM uses the untagged [number]. A tag like opt_hurricane+w4 is
+# the text with that optional patch in week 4 (code/optional).
+
+[000]
+
+
+[001]
+{speed 00}
+{line3}{sp 4}
+{line2}  ▶{choose}
+
+[002]
+{speed 00}
+{line2}{sp 4}
+{line3}  ▶{choose}
+
+[003]
+{speed 00}{$63}Sauver et continuer
+{line2}Sauver et quitter
+{line3}Continuer sans sauver
+
+[004]
+{speed 00}0- {number 00}. 1- {number 01}
+{line2}2- {number 02}. 3- {number 03}
+
+[005]
+Nous pouvons pas y aller
+{line2}ensemble.
+
+[006]
+{speed 00}
+{line1}▶
+{line2}{sp 2}
+{line3}  {choose3}
+
+[007]
+{speed 00}
+{line1}{sp 2}
+{line2}▶
+{line3}  {choose3}
+
+[008]
+{speed 00}
+{line1}{sp 2}
+{line2}{sp 2}
+{line3}▶{choose3}
+
+[009]
+{speed 00}
+{line1}▶
+{line2}  {choose2}
+
+[00A]
+{speed 00}
+{line1}{sp 2}
+{line2}▶{choose2}
+
+[00B]
+
+
+[00C]
+
+
+[00D]
+
+
+[00E]
+
+
+[00F]
+
+
+[010]
+
+
+[011]
+Ah, tu te réveilles enfin,
+{line2}enfant d'un autre monde.
+{line3}Une mystérieuse lumière est{waitkey}
+{scroll}apparue, et te voilà ici.
+{scroll}Je ne sais pas qui tu es,
+{scroll}mais selon la princesse Zelda,{waitkey}
+{scroll}tu es notre seul espoir pour
+{scroll}sortir de la crise qui frappe
+{scroll}Hyrule…{waitkey}
+{scroll}J'ai d'abord eu du mal à y
+{scroll}croire, mais à présent je
+{scroll}suis persuadé que je dois lui{waitkey}
+{scroll}faire confiance.
+{scroll}Si tu veux en savoir plus,
+{scroll}tu dois te rendre au Palais{waitkey}
+{scroll}de l'Est. Son emplacement
+{scroll}est indiqué sur ta carte.
+{scroll}Sors et appuie sur le bouton{waitkey}
+{scroll}X pour le voir.{sound 2D}
+
+[012]
+Va au temple à l'est d'ici
+{line2}pour trouver la première
+{line3}tablette de pierre.{waitkey}
+{scroll}Tu dois absolument commencer
+{scroll}par ça.
+
+[013]
+Tu auras besoin de palmes
+{line2}pour traverser les eaux
+{line3}profondes et continuer ta{waitkey}
+{scroll}quête. Tu peux en trouver
+{scroll}à la Cascade de Zora.
+
+[014]
+Il y a un passage derrière
+{line2}la cascade. La seconde
+{line3}tablette t'y attend avec{waitkey}
+{scroll}ses indices sur ta destinée.
+
+[015]
+Bienvenue.
+{line2}Tu as assez voyagé pour
+{line3}aujourd'hui.{waitkey}
+{scroll}Si tu penses ne rien avoir
+{scroll}oublié derrière toi, tu peux
+{scroll}te reposer un moment.
+
+[016]
+Bravo pour avoir trouvé
+{line2}les tablettes de pierre, mais
+{line3}tu as oublié quelque chose.{waitkey}
+{scroll}Tu devrais poursuivre tes
+{scroll}recherches.
+
+[017]
+Touille, touille et ratatouille!
+{line2}Chauffe la tambouille,
+{line3}le chaudron gargouille…{waitkey}
+{scroll}Quoi?
+{scroll}Il y a des rochers sur la
+{scroll}route? Ce sera difficile{waitkey}
+{scroll}de passer sans les bottes
+{scroll}de Pégase.
+
+[018]
+Des pelures d'oignons,
+{line2}quelques trognons…
+{line3}Un brouet aux champignons!{waitkey}
+{scroll}Cette nouvelle potion est
+{scroll}très efficace.
+{scroll}Tu devrais essayer.{waitkey}
+{scroll}Gnii hi hi! Elle va accroître
+{scroll}ton talent à l'épée pendant
+{scroll}un moment.{waitkey}
+{scroll}Quoi?
+{scroll}Il y a des rochers sur la
+{scroll}route? Ce sera difficile{waitkey}
+{scroll}de passer sans les bottes
+{scroll}de Pégase.
+
+[019]
+La rouge soigne la vie.
+{line2}La verte remplit la magie.
+{line3}La bleue fait les deux!{waitkey}
+{scroll}Ici, tu peux boire une potion
+{scroll}rouge même si tu n'as pas de
+{scroll}rubis. Tiens, avale ça!
+
+[01A]
+La rouge soigne la vie.
+{line2}La verte remplit la magie.
+{line3}La bleue fait les deux!{waitkey}
+{scroll}La potion dorée n'est faite
+{scroll}qu'une seule fois par jour.{waitkey}
+{scroll}Elle te rend vie et magie,
+{scroll}et te permet de charger ton
+{scroll}épée plus rapidement!{waitkey}
+{scroll}Ici, tu peux boire une potion
+{scroll}rouge même si tu n'as pas de
+{scroll}rubis. Tiens, avale ça!
+
+[01B]
+Si tu veux une potion, il te
+{line2}faut un flacon pour la mettre
+{line3}dedans.. Hé hé hé!
+
+[01C]
+Hii hiii, merci!
+{line2}Cette potion va remplir ta
+{line3}jauge de magie.
+
+[01D]
+Hii hiii, merci!
+{line2}C'est une potion de vie.
+{line3}Elle guérit les blessures.
+
+[01E]
+Hii hiii, merci!
+{line2}Cette potion va remplir ta
+{line3}jauge de vie et de magie.
+
+[01F]
+Hii hiii, merci!
+{line2}C'est une potion puissante!
+{line3}Elle n'est préparée qu'une{waitkey}
+{scroll}fois par jour, mais elle
+{scroll}procure vie, magie et tu
+{scroll}seras plus combatif!
+
+[020]
+Bon, que me veux-tu?
+{line2}  ▶Je veux les palmes.
+{line3}    Je passais par là.{choose}
+
+[021]
+Ce n'est pas aussi simple
+{line2}que ça! Elles sont à toi pour
+{line3}300 rubis.{waitkey}
+{scroll}Que vas-tu faire?
+{scroll}  ▶Payer 300 rubis.
+{scroll}    Trop cher, je ne paie pas!{choose}
+
+[022]
+Wa ha ha! Tiens, je te donne
+{line2}ces palmes!
+{line3}A bientôt!
+
+[023]
+Tu n'as pas assez d'argent!
+{line2}Reviens quand tu auras les
+{line3}moyens de payer.{waitkey}
+{scroll}Wa ha ha! On se reverra!
+
+[024]
+Ha ouais? Alors reviens
+{line2}dès que tu voudras taper
+{line3}la discute!{waitkey}
+{scroll}Wa ha ha! A bientôt!
+
+[025]
+Reviens quand tu auras
+{line2}obtenu plus de rubis.
+{line3}Wa ha ha! A la prochaine!
+
+[026]
+Bonjour, bonjour!
+{line2}C'est une agence de location.
+{line3}N'hésite pas à regarder!{waitkey}
+{scroll}Pourquoi n'entrerais-tu pas?
+{scroll}  ▶Je cherche ma route.
+{scroll}    D'accord, j'entre.{choose}
+
+[027]
+Pfff, tu n'es pas un client!
+{line2}Tu dois aller plus loin pour
+{line3}atteindre la Cascade de Zora.{waitkey}
+{scroll}Allez, va t'en.
+
+[028]
+Merci!
+{line2}C'est par là.
+{line3}Passe la porte à ta gauche,{waitkey}
+{scroll}et entre.
+{scroll}Viens, viens…
+
+[029]
+Allez, entre!
+{line2}Que veux-tu louer
+{line3}aujourd'hui?
+
+[02A]
+Tu veux une pelle?
+{line2}C'est 100 rubis pour en
+{line3}profiter pendant 10 minutes.{waitkey}
+{scroll}Ca te convient?
+{scroll}  ▶Pas question!
+{scroll}    Oui, c'est bon!{choose}
+
+[02B]
+Hé hé, merci! Creuse le sol
+{line2}pour trouver tout un tas
+{line3}de trésors.
+
+[02C]
+Hé hé, merci! Aujourd'hui,
+{line2}un trésor spécial a été
+{line3}indiqué sur ta carte.{sound 2D}
+
+[02D]
+Ah, dommage!
+{line2}A bientôt, cher client!
+
+[02E]
+C'est dommage! J'allais te
+{line2}dire où creuser pour trouver
+{line3}de fabuleux trésors.
+
+[02F]
+Tu n'as pas assez de rubis,
+{line2}c'est dommage!
+{line3}Et je ne fais pas crédit!
+
+[030]
+Tu veux une épée Niv.2?
+{line2}C'est 100 rubis pour en
+{line3}profiter pendant 10 minutes.{waitkey}
+{scroll}Ca te convient?
+{scroll}  ▶Pas question!
+{scroll}    Oui, c'est bon!{choose}
+
+[031]
+Tu as trouvé un arc.
+{line2}Il peut tirer des flèches…
+{line3}…tant que tu en as!
+
+[032]
+{position 01}Tu as trouvé les bottes de
+{line2}Pégase. Tu peux courir en
+{line3}gardant le bouton A appuyé!
+
+[033]
+Tu as trouvé un boomerang!
+{line2}Il peut assommer les ennemis
+{line3}et attraper des objets.
+
+[034]
+Tu as trouvé des bombes.
+{line2}Tu peux soulever une bombe
+{line3}en appuyant sur le bouton A.
+
+[035]
+
+
+[036]
+Tu as trouvé la grande clé.{waitkey}
+{line2}Elle ouvre les verrous que
+{line3}les petites clés ne peuvent
+{scroll}ouvrir.
+
+[037]
+Tu as trouvé la carte!
+{line2}Tu peux t'en servir pour voir
+{line3}ta position et le reste du{waitkey}
+{scroll}donjon en appuyant sur le
+{scroll}bouton X.
+
+[038]
+Tu as trouvé la boussole.
+{line2}Elle t'indique l'emplacement
+{line3}du boss!
+
+[039]
+Tu as trouvé une étrange
+{line2}tablette de pierre.
+{line3}Quelle peut bien en être{waitkey}
+{scroll}la signification?
+
+[03A]
+Tu as trouvé une épée.
+{line2}C'est une épée Niv.3!
+{line3}Grâce à elle, tu pourras{waitkey}
+{scroll}couper tout un tas de trucs!
+
+[03B]
+Hééé! A l'aide!
+{line2}J'étais venu chercher des
+{line3}champignons, mais maintenant{waitkey}
+{scroll}je ne peux plus rentrer!
+{scroll}Je suis forgeron, peux-tu
+{scroll}m'aider à revenir chez moi?
+
+[03C]
+Tu as trouvé un fragment de
+{line2}coeur!           {heart1}{heart2}
+
+[03D]
+Tu as trouvé un fragment de
+{line2}coeur!           {heart3}{heart2}
+
+[03E]
+Tu as trouvé un fragment de
+{line2}coeur!           {heart4}{heart5}
+
+[03F]
+Tu as trouvé un fragment de
+{line2}coeur!           {heart6}{heart7}
+{line3}Ta vitalité a augmenté!
+
+[040]
+Tu as acheté les palmes
+{line2}de Zora! Tu pourras nager
+{line3}en eaux profondes.
+
+[041]
+Tu as obtenu un grand sac.
+{line2}Il peut contenir beaucoup
+{line3}d'objets. Pratique, non?
+
+[042]
+Tu obtiens l'épée Niv.1.
+{line2}Appuie sur B pour l'utiliser.
+{line3}Maintiens le bouton pour{waitkey}
+{scroll}charger ton attaque.
+
+[043]
+Tu obtiens le petit bouclier.
+{line2}Il peut protéger des flèches
+{line3}et des pierres.
+
+[044]
+Hourra!
+{line2}Tu as trouvé 100 rubis!
+{line3}Ca fait plaisir!
+
+[045]
+Bravo!
+{line2}Tu as trouvé 300 rubis!
+{line3}Tu es riche!
+
+[046]
+Ecoute attentivement.
+{line2}Tu peux rallumer une torche
+{line3}éteinte avec ta lanterne.
+
+[047]
+Ecoute attentivement.
+{line2}Tu devrais chercher à
+{line3}ouvrir une brèche dans{waitkey}
+{scroll}le fragile mur de gauche.
+
+[048]
+Tu as capturé une fée.
+{line2}  ▶La mettre dans un flacon
+{line3}    La relâcher{choose}
+
+[049]
+Tu as capturé une abeille.{waitkey}
+{line2}Que veux-tu faire?
+{line3}  ▶La mettre dans un flacon
+{scroll}    La relâcher{choose}
+
+[04A]
+Tu devrais te reposer de
+{line2}ce long voyage. Ferme les
+{line3}yeux un moment.
+
+[04B]
+↑ Boutique magique
+{line2}
+{line3}← Château d'Hyrule
+
+[04C]
+↑ et → Boutique magique
+{line2}
+{line3}→ Agence de location
+
+[04D]
+→ Agence de location
+{line2}    Actuellement en mission!
+
+[04E]
+Agence de location
+{line2}Attention!
+{line3}↑ Cascade de Zora
+
+[04F]
+Hé hé! Tu n'as pas assez de
+{line2}rubis! Reviens quand tu en
+{line3}auras plus!
+
+[050]
+Tu n'as pas de flacon vide.
+{line2}Pas le choix…
+{line3}Il faut la relâcher!
+
+[051]
+Tu dois garder ça secret!
+{line2}Ne le dis à personne!
+
+[052]
+Tu n'as pas assez de magie!
+{line2}Tu ne peux pas utiliser ça
+{line3}pour l'instant.
+
+[053]
+Hé hé, merci! C'est beau,
+{line2}hein? C'est une lame aiguisée,
+{line3}alors fais attention.
+
+[054]
+Merci de m'avoir sauvée.
+{line2}Ces monstres m'ont
+{line3}pourchassée jusqu'ici!{waitkey}
+{scroll}Je m'appelle Zelda.
+{scroll}J'habite au Château d'Hyrule
+{scroll}à l'ouest d'ici.{waitkey}
+{scroll}Peux-tu m'y emmener?
+{scroll}  ▶Bien sûr!
+{scroll}    Avec plaisir!{choose}
+
+[055]
+J'ai regardé dehors tôt ce
+{line2}matin et soudain, un rayon
+{line3}de lumière est tombé du ciel.{waitkey}
+{scroll}J'ai compris que c'était
+{scroll}inhabituel. Je suis allée voir
+{scroll}et tu étais là, au sol.
+
+[056]
+Je me suis demandée pourquoi
+{line2}tu te retrouvais ici.
+{line3}…    …    …{waitkey}
+{line3}Je comprends mieux.
+{scroll}Ce n'est pas un hasard, tu es
+{scroll}le Héros de Lumière!
+
+[057]
+Tu me rappelles quelqu'un que
+{line2}j'ai connu. Quelqu'un qui m'a
+{line3}sauvée par le passé.{waitkey}
+{scroll}Et pas seulement moi, mais
+{scroll}tout le royaume d'Hyrule…
+{scroll}Il était petit, mais costaud!
+
+[058]
+Je peux rentrer en sécurité.
+{line2}Merci pour ton aide.
+
+[059]
+Princesse! Heureusement
+{line2}vous êtes saine et sauve!
+{line3}Où êtes-vous allée?
+
+[05A]
+Désolée de vous avoir
+{line2}inquiétée, mais j'ai été
+{line3}poursuivie par des monstres.{waitkey}
+{scroll}Heureusement, cette
+{scroll}personne m'a sauvée!
+
+[05B]
+Quoi?!
+{line2}C'est toi qui a sauvé
+{line3}la princesse?{waitkey}
+{scroll}Comment quelqu'un d'aussi
+{scroll}jeune a pu vaincre de
+{scroll}tels monstres?{waitkey}
+{scroll}Désolé, l'âge importe peu
+{scroll}finalement…{waitkey}
+{scroll}Il faut que je te remercie.
+{scroll}Tiens, accepte ces quelques
+{scroll}rubis en récompense.
+
+[05C]
+Fabuleux!
+{line2}Tu as reçu 300 rubis pour
+{line3}avoir sauvé une vie!
+
+[05D]
+A l'aide!
+{line2}Venez m'aider!
+
+[05E]
+Merci.
+{line2}Reviens au château quand
+{line3}tu veux.
+
+[05F]
+Et bien…
+{line2}Merci infiniment.
+
+[060]
+Hé hé! C'est le Château
+{line2}d'Hyrule. Les gosses sont
+{line3}priés d'aller jouer ailleurs!
+
+[061]
+C'est le Château d'Hyrule.
+{line2}Le brouillard se lève.
+{line3}Il va bientôt pleuvoir…
+
+[062]
+Atchoum!
+{line2}C'est pas agréable de rester
+{line3}debout sous la pluie. Brrr…
+
+[063]
+C'est le Château d'Hyrule.
+{line2}La pluie s'est enfin arrêtée.
+{line3}Tu n'as pas eu froid?
+
+[064]
+Hé, toi! As-tu vu la princesse
+{line2}Zelda? Elle est sortie toute
+{line3}seule ce matin, et elle aurait{waitkey}
+{scroll}déjà dû rentrer.
+{scroll}Je m'inquiète beaucoup, mais
+{scroll}je peux pas quitter mon{waitkey}
+{scroll}poste.
+
+[065]
+Touille, touille et ratatouille!
+{line2}Chauffe la tambouille,
+{line3}le chaudron gargouille…{waitkey}
+{scroll}Est-ce que tu aimes ma
+{scroll}nouvelle potion? C'est
+{scroll}efficace, hein?{waitkey}
+{scroll}Quoi?
+{scroll}Il y a des rochers sur
+{scroll}la route? Ce sera difficile de{waitkey}
+{scroll}passer sans les bottes de
+{scroll}Pégase.
+
+[066]
+Bonjour!
+{line2}J'ai peu de clients, mais plein
+{line3}de choses à vendre!
+
+[067]
+Merci.
+{line2}Tu peux ramasser les bombes
+{line3}que tu as posées en appuyant{waitkey}
+{scroll}sur le bouton A.
+
+[068]
+Merci.
+{line2}Avec un arc, tu peux tirer des
+{line3}flèches en appuyant sur Y.{waitkey}
+{scroll}C'est très utile!
+
+[069]
+Dommage, tu n'as pas assez
+{line2}de rubis. Reviens quand tu
+{line3}auras les moyens!
+
+[06A]
+Bonjour, bonjour! Tu peux
+{line2}emprunter ce que tu veux!
+{line3}Je te conseille la pelle!
+
+[06B]
+Taupi-ho, Taupi-hé,
+{line2}Taupi-hooo! Quelle chance,
+{line3}tu m'as trouvée!{waitkey}
+{scroll}Je vais te dire où se cache
+{scroll}un fabuleux trésor.
+{scroll}Ecoute-moi bien…{waitkey}
+{scroll}Va à l'ouest de la boutique
+{scroll}magique pour une heureuse
+{scroll}découverte! Hop hop hop!
+
+[06C]
+Taupi-ho! Tu as réussi!
+{line2}J'ai creusé un trou. Il y avait
+{line3}un trésor dedans.
+
+[06D]
+La taupinière est ouverte.
+{line2}Tu l'as déjà vue aujourd'hui…
+
+[06E]
+Evacue ton stress au jeu
+{line2}de massacre de pots!
+{line3}C'est 50 rubis pour éclater{waitkey}
+{scroll}autant de pots que tu veux
+{scroll}en 15 secondes.{waitkey}
+{scroll}Evite d'être trop cupide
+{scroll}en cassant les pots
+{scroll}brillants.{waitkey}
+{scroll}Veux-tu essayer?
+{scroll}  ▶Oui!
+{scroll}    Non.{choose}
+
+[06F]
+Bien! Voici un marteau!
+{line2}Tu peux exploser les pots
+{line3}comme un fou.{waitkey}
+{scroll}Utilise le marteau avec Y.
+
+[070]
+Tant pis!
+{line2}Reviens quand tu voudras
+{line3}te détendre.
+
+[071]
+Hein? Tu n'as pas assez de
+{line2}rubis. Reviens quand tu auras
+{line3}assez d'argent.
+
+[072]
+Veux-tu continuer?
+{line2}  ▶Oui!
+{line3}    Non.{choose}
+
+[073]
+Nous ne devrions pas entrer.
+{line2}Dépêchons-nous de retourner
+{line3}au château.
+
+[074]
+La serrure est trop grosse.
+{line2}Il te faut une grande clé.
+
+[075]
+Quelle tristesse!
+{line2}Tu ne peux pas en porter
+{line3}plus!
+
+[076]
+Quoi?
+{line2}Je ne peux pas les donner
+{line3}gratuitement.{waitkey}
+{scroll}C'est à toi si tu me donnes
+{scroll}150 rubis.{waitkey}
+{scroll}Que vas-tu faire?
+{scroll}  ▶Payer 150 rubis.
+{scroll}    C'est trop cher!{choose}
+
+[077]
+… Que vas-tu faire?
+{line2}Glisser…
+
+[078]
+… Attrape des fées…{sp}
+{line2}… avec un filet…
+
+[079]
+… Si tu heurtes un arbre…
+{line2}… quelque chose tombera…
+
+[07A]
+… … Qui es-tu?
+{line2}Qu'es-tu? … …
+
+[07B]
+… Les Zoras adorent l'eau.
+
+[07C]
+… Medaman n'aime pas
+{line2}les flèches…
+
+[07D]
+… Les taupes ont beaucoup
+{line2}de rubis…
+
+[07E]
+… Ne saupoudre pas tout…{sp}
+
+[07F]
+… Le héros ne peut sortir
+{line2}du rêve.
+
+[080]
+Quelle chance!
+{line2}Tu as trouvé 300 rubis!
+{line3}Félicitations!
+
+[081]
+Oh, te voilà debout!
+{line2}Est-ce que tu vas poursuivre
+{line3}ta quête?{waitkey}
+{scroll}Fais bien attention.{waitkey}
+{scroll}Ah! Tu allais oublier tes
+{scroll}affaires!{waitkey}
+{scroll}Tu devrais les prendre avec
+{scroll}toi.
+
+[082]
+Une fois dehors, utilise
+{line2}l'ocarina pour appeler un
+{line3}oiseau qui pourra t'emmener{waitkey}
+{scroll}où tu voudras.
+
+[083]
+Oh, j'allais oublier!
+{line2}Quand tu appelleras l'oiseau,
+{line3}tu devrais aller en priorité{waitkey}
+{scroll}au premier et au second
+{scroll}donjon. Ils sont marqués des
+{scroll}nombres 1 et 2.
+
+[084]
+C'est exact. Dès que tu auras
+{line2}appelé l'oiseau, tu devrais
+{line3}aller au second point.
+
+[085]
+Tu devrais partir en quête de
+{line2}la troisième tablette de
+{line3}pierre dès que possible.{waitkey}
+{scroll}J'ai marqué son emplacement
+{scroll}d'une croix sur ta carte.
+{scroll}Appuie sur le bouton X une{waitkey}
+{scroll}fois dehors.
+
+[086]
+La quatrième tablette de
+{line2}pierre est au nord. C'est
+{line3}indiqué sur ta carte.{waitkey}
+{scroll}Appuie sur le bouton X pour
+{scroll}voir où aller.
+
+[087]
+Tu as trouvé les tablettes
+{line2}de pierre, mais il y a des
+{line3}objets que tu n'as pas encore{waitkey}
+{scroll}découverts. Tu devrais
+{scroll}essayer de les trouver.
+
+[088]
+Oh, bienvenue.
+{line2}As-tu mal quelque part?
+{line3}{waitkey}
+{scroll}Tu as trouvé tous les objets
+{scroll}qu'il fallait découvrir
+{scroll}aujourd'hui.{waitkey}
+{scroll}Ta quête devrait en être
+{scroll}facilitée.
+
+[089]
+Tu as trouvé le marteau
+{line2}magique. Tu peux enfoncer
+{line3}les piquets dans le sol.{waitkey}
+{scroll}Tu peux aussi pilonner plein
+{scroll}d'autres choses!
+
+[08A]
+Boing! Voici le grappin!
+{line2}Il s'étire et…
+{line3}Boing! Il peut s'accrocher à{waitkey}
+{scroll}plein de choses!
+
+[08B]
+Hé! C'est toi qui m'a réveillé
+{line2}de mon profond sommeil?
+{line3}Merci!{waitkey}
+{scroll}Je dois te remercier pour ta
+{scroll}bravoure.
+{scroll}Ca va te plaire…
+
+[08C]
+Hé hé hé, bien fait!
+{line2}Désormais, le coût de la
+{line3}magie sera divisé par deux!{waitkey}
+{scroll}Fais-en bon usage…
+{scroll}Allez, adieu!
+
+[08D]
+Cet étrange champignon a
+{line2}l'odeur douceâtre d'un fruit
+{line3}pourri. Il y a sûrement{waitkey}
+{scroll}quelqu'un qui en veut.
+
+[08E]
+Désolé, mais c'est la pause!
+{line2}Nous ne pouvons pas reforger
+{line3}ton épée…
+
+[08F]
+Merci! Tu veux m'aider?
+{line2}Mais je ne peux travailler
+{line3}qu'avec mon partenaire.
+
+[090]
+Voilà! Ce n'est pas énorme,
+{line2}mais prends ça. Hi-ho!
+
+[091]
+Zzz zzz…
+{line2}  … … …
+{line3}Zzz zzz zzz…
+
+[092]
+… Bâille… Fiston,
+{line2}déjà… l'heure de dîner?…
+{line3}… Bâille…
+
+[093]
+Hein? Que veux-tu?
+{line2}Au fait, as-tu entendu parler
+{line3}de la grotte à l'est{waitkey}
+{scroll}de la ville?
+
+[094]
+Hein? Que veux-tu?
+{line2}La boutique magique est à
+{line3}la recherche de champignons.
+
+[095]
+Hé, tu as entendu parler
+{line2}de Ganon? Il voulait dominer
+{line3}le monde. Quel sale type!{waitkey}
+{scroll}Mon ami Link lui a botté
+{scroll}les fesses! Mais ça veut
+{scroll}dire quoi "dominer le monde"?
+
+[096]
+Bienvenue chez moi.
+{line2}Ca a dû être difficile
+{line3}d'entrer, hein?{waitkey}
+{scroll}Je vais te dire un truc.
+{scroll}Il paraît que quelque
+{scroll}chose vit au fond du puits{waitkey}
+{scroll}des forgerons.
+{scroll}Qu'est-ce que ça peut être
+{scroll}à ton avis?
+
+[097]
+La lame de l'épée a été
+{line2}reforgée. Elle semble irradier
+{line3}une lumière bien mystérieuse.
+
+[098]
+Tu as trouvé le grand
+{line2}bouclier! Tu n'as rien à
+{line3}craindre des boules de feu.{waitkey}
+{scroll}Enfin, normalement…
+
+[099]
+
+
+[09A]
+
+
+[09B]
+C'est de la poudre magique à
+{line2}base de champignons! Des
+{line3}choses bizarres se produiront{waitkey}
+{scroll}si tu saupoudres des objets.
+
+[09C]
+Ne veux-tu pas de ce flacon
+{line2}magique qui peut tout
+{line3}contenir?{waitkey}
+{scroll}100 rubis est un juste prix,
+{scroll}n'est-ce pas?{waitkey}
+{scroll}Que vas-tu faire?
+{scroll}  ▶Acheter
+{scroll}    Ne pas acheter{choose}
+
+[09D]
+Merci bien!
+{line2}Tiens-le au dessus de ta tête
+{line3}que tout le monde le voit!
+
+[09E]
+Oh, c'est dommage!
+{line2}Reviens quand tu auras plus
+{line3}de rubis!
+
+[09F]
+Je t'ai déjà vendu
+{line2}un flacon. Reviens plus tard.
+{line3}… … …
+
+[0A0]
+Aiyaaah! C'est une abeille!
+{line2}Je te l'achète pour 100 rubis.
+
+[0A1]
+C'est un flacon.
+{line2}Tu peux y mettre des choses
+{line3}pour les utiliser plus tard!
+
+[0A2]
+Hum… On dirait que tu as
+{line2}des soucis. Voudrais-tu
+{line3}pouvoir porter plus de{waitkey}
+{scroll}bombes?
+
+[0A3]
+Hum… On dirait que tu as
+{line2}des soucis. Voudrais-tu
+{line3}pouvoir porter plus de{waitkey}
+{scroll}flèches?
+
+[0A4]
+Donne-moi 50 rubis.
+{line2}  ▶Pas question!
+{line3}    D'accord.{choose}
+
+[0A5]
+Donne-moi 100 rubis.
+{line2}  ▶Pas question!
+{line3}    D'accord.{choose}
+
+[0A6]
+Donne-moi 200 rubis.
+{line2}  ▶Pas question!
+{line3}    D'accord.{choose}
+
+[0A7]
+Donne-moi 400 rubis.
+{line2}  ▶Pas question!
+{line3}    D'accord.{choose}
+
+[0A8]
+Tu n'auras rien de plus.
+{line2}Cesse de m'importuner.
+
+[0A9]
+Voici de quoi t'aider à
+{line2}transporter différentes
+{line3}choses durant ta quête.{waitkey}
+{scroll}Fais attention à toi.
+{scroll}S'il y a quelque chose que
+{scroll}tu ne comprends pas, reviens{waitkey}
+{scroll}me voir.
+{scroll}Mes connaissances pourront
+{scroll}t'être utiles.
+
+[0AA]
+Tu dois d'abord aller au Palais
+{line2}de l'Est. Tu y trouveras
+{line3}une épée.{waitkey}
+{scroll}Libère une abeille pour
+{scroll}éliminer les monstres que
+{scroll}tu pourrais rencontrer.{waitkey}
+{scroll}Pour relâcher une abeille,
+{scroll}appuie sur START pour
+{scroll}afficher l'écran d'inventaire.{waitkey}
+{scroll}Choisis l'objet que tu veux
+{scroll}utiliser et reviens à l'écran
+{scroll}de jeu. Appuie ensuite{waitkey}
+{scroll}sur le bouton Y.
+
+[0AB]
+Ecoute-moi bien.
+{line2}Détruire les murs fissurés
+{line3}est une chose aisée.{waitkey}
+{scroll}Pose une bombe contre un mur
+{scroll}et un passage s'ouvrira!
+
+[0AC]
+Lance le boomerang pour
+{line2}ramasser les objets que tu
+{line3}ne peux pas atteindre.
+
+[0AD]
+Quoi? C'est toi qui a sauvé
+{line2}la princesse Zelda?
+{line3}C'est difficile à croire…
+
+[0AE]
+{sp}
+{line2}→ Maison des forgerons
+
+[0AF]
+Tu as trouvé les gants de
+{line2}puissance! Tu sens la force
+{line3}couler dans tes veines.{waitkey}
+{scroll}Tu peux soulever les pierres!
+
+[0B0]
+C'est la baguette de feu!
+{line2}Avec elle, ça va chauffer!
+{line3}Attention au niveau de magie.
+
+[0B1]
+C'est la tunique bleue!
+{line2}Les dégâts infligés par
+{line3}les monstres seront réduits!{waitkey}
+{scroll}Génial, non?
+
+[0B2]
+C'est la cape magique!
+{line2}Elle te rend invisible, mais
+{line3}surveille ta magie!
+
+[0B3]
+C'est la canne de Somaria!
+{line2}Ce bâton étrange te sera utile
+{line3}si tu t'en sers correctement!
+
+[0B4]
+Tu as trouvé le bouclier
+{line2}miroir! Il peut tout
+{line3}renvoyer, même les lasers!
+
+[0B5]
+C'est la baguette de glace!
+{line2}Voilà de quoi jeter un froid!
+{line3}Attention au niveau de magie.
+
+[0B6]
+C'est la tunique rouge!
+{line2}Elle te protègera mieux
+{line3}des dégâts ennemis que la{waitkey}
+{scroll}tunique bleue.
+
+[0B7]
+Hé hé hé, merci!
+{line2}Je vais te donner ce qu'il
+{line3}me reste en échange. Hé hé…
+
+[0B8]
+Hummm, ce doux parfum…
+{line2}Donne-moi ce champignon, je
+{line3}pourrais en faire quelque{waitkey}
+{scroll}chose. Hiii hiii hiiii!
+
+[0B9]
+Je suis venu chercher des
+{line2}rubis, mais je n'ai trouvé que
+{line3}ça. Tiens, j'en veux pas!
+
+[0BA]
+Tu devrais aller fouiner
+{line2}ailleurs! Quelqu'un doit avoir
+{line3}quelque chose pour toi.{waitkey}
+{scroll}Essaie de tout trouver.
+
+[0BB]
+Tu n'as pas le temps de
+{line2}traîner dans le coin.
+
+[0BC]
+Hé? Je ne te connais pas.
+{line2}Tu dois être bien loin de chez
+{line3}toi! Fais attention à toi.
+
+[0BD]
+Tu es la deuxième personne
+{line2}à m'avoir attrapé!
+{line3}Tiens, prends ça.
+
+[0BE]
+Mon associé est parti cueillir
+{line2}des champignons, mais il
+{line3}n'est pas encore rentré.{waitkey}
+{scroll}Je m'inquiète.
+
+[0BF]
+Merci d'avoir secouru
+{line2}mon associé. On a une
+{line3}dette envers toi.{waitkey}
+{scroll}Peut-on forger ton épée?
+{scroll}  ▶D'accord.
+{scroll}    Pas question!{choose}
+
+[0C0]
+Hic…
+{line2}La bière, c'est trop bon…
+{line3}Ouais… Hic!
+
+[0C1]
+On ne passe pas!
+{line2}Pourquoi? Parce que je monte
+{line3}la garde, voilà tout!
+
+[0C2]
+Entre! Regarde tout ce que
+{line2}j'ai. Pourquoi n'achèterais-tu
+{line3}pas une potion rouge?{waitkey}
+{scroll}Viens acheter, viens!
+
+[0C3]
+Tu travailles très dur.
+{line2}Avec l'âge, tu n'auras plus
+{line3}la force de ta jeunesse.{waitkey}
+{scroll}Tu peux rester te reposer,
+{scroll}si tu le souhaites.
+
+[0C4]
+Lance les bombes dans les
+{line2}pots. Si tu les as tous, tu
+{line3}pourras gagner gros.{waitkey}
+{scroll}5 Bombes pour 20 rubis.
+{scroll}  ▶Essayer
+{scroll}    Ne pas essayer{choose}
+
+[0C5]
+20 rubis pour poursuivre.
+{line2}  ▶Continuer
+{line3}    Arrêter{choose}
+
+[0C6]
+Dommage, tu n'as pas assez
+{line2}de rubis. Reviens dès que tu
+{line3}en auras plus.
+
+[0C7]
+Merci d'avoir joué!
+{line2}Si tu as le temps, n'hésite
+{line3}pas à revenir.{waitkey}
+{scroll}Je t'attendrai…
+
+[0C8]
+C'est trop tôt, reviens plus
+{line2}tard.
+
+[0C9]
+Merci.
+{line2}La potion rouge va guérir
+{line3}tes blessures.
+
+[0CA]
+Argh! On ne peut pas remplir
+{line2}un flacon plein! Il te faut un
+{line3}flacon vide.
+
+[0CB]
+Hocus pocus…
+{line2}Si tu veux en savoir plus sur
+{line3}tes objets, appuie sur le{waitkey}
+{scroll}bouton R!
+
+[0CC]
+Hocus pocus…
+{line2}Si tu as les bottes, essaie de
+{line3}garder le bouton A enfoncé.
+
+[0CD]
+Abracadabra alakazam…
+{line2}Il y a quelque chose derrière
+{line3}les chutes d'eau…
+
+[0CE]
+Abracadabra alakazam…
+{line2}Le boomerang peut atteindre
+{line3}les objets éloignés…
+
+[0CF]
+Abracadabra alakazam…
+{line2}Tu devrais essayer de parer
+{line3}les flèches.
+
+[0D0]
+Tu ne peux pas avoir deux
+{line2}boucliers identiques.
+
+[0D1]
+Hé-ho Hé-ho…
+{line2}C'est le chant des forgerons
+{line3}travaillant le métal.{waitkey}
+{scroll}Veux-tu reforger ton épée?
+{scroll}  ▶Volontiers!
+{scroll}    Non merci.{choose}
+
+[0D2]
+Excalibur est par là, mais
+{line2}j'ai ordre de ne laisser
+{line3}passer personne.
+
+[0D3]
+Hocus pocus…
+{line2}Des bottes rouges sont
+{line3}cachées dans le Palais{waitkey}
+{scroll}de l'Est…
+
+[0D4]
+Hocus pocus…
+{line2}Si tu veux les palmes, va voir
+{line3}le roi Zora…
+
+[0D5]
+Abracadabra alakazam…
+{line2}Le boomerang est derrière
+{line3}la cascade au nord-est…
+
+[0D6]
+Abracadabra alakazam…
+{line2}Il y a une tablette de pierre
+{line3}à l'est du village…
+
+[0D7]
+Hocus pocus…
+{line2}Tu ne peux pas entrer dans
+{line3}la grotte à l'est du village{waitkey}
+{scroll}si tu ne sais pas courir.
+
+[0D8]
+Abracadabra alakazam…
+{line2}Il y a une tablette de pierre
+{line3}dans les Bois perdus…
+
+[0D9]
+Hocus pocus…
+{line2}Sans le marteau, impossible
+{line3}d'entrer dans la forêt…
+
+[0DA]
+Abracadabra alakazam…
+{line2}Quelqu'un a besoin d'aide
+{line3}dans la forêt…
+
+[0DB]
+Hocus pocus…
+{line2}La boutique magique a besoin
+{line3}de champignons…
+
+[0DC]
+Abracadabra alakazam…
+{line2}Si tu fonces dans un arbre,
+{line3}quelque chose apparaîtra…
+
+[0DD]
+Hocus pocus…
+{line2}Les taupes sont très
+{line3}capricieuses…
+
+[0DE]
+Tu sembles avoir un destin
+{line2}hors norme. Viens, laisse-moi
+{line3}voir ton avenir.{waitkey}
+{scroll}Je vais te faire un prix.
+{scroll}  ▶Connaître l'avenir.
+{scroll}    Laisser tomber.{choose}
+
+[0DF]
+Hum, on dirait qu'une autre
+{line2}personne m'a trouvé!
+{line3}Mais bonjour quand même…
+
+[0E0]
+Bienvenue.
+{line2}C'est le grand bouclier.
+{line3}Avec ça, tu n'as pas à{waitkey}
+{scroll}craindre les boules de feu.
+
+[0E1]
+{position 01}Très bien alors, cela te
+{line2}coûtera {number 00}{number 01} rubis.
+{line3}Je vais te soigner… Voilà!
+
+[0E2]
+Hocus pocus…
+{line2}La première tablette de pierre
+{line3}est dans le Palais de l'Est…
+
+[0E3]
+Abracadabra Alakazam…
+{line2}Quelque chose d'important
+{line3}est derrière la cascade au{waitkey}
+{scroll}nord-est!
+
+[0E4]
+↑ Bois perdus
+{line2}Il est facile de s'y perdre!
+{line3}Ignorer cet avertissement{waitkey}
+{scroll}peut mener à votre perte.
+
+[0E5]
+Chapitre 2
+{line2}Lundi 6 Avril 19 heures
+{line3}N'oublie pas, hé hé hé!
+
+[0E6]
+Chapitre 3
+{line2}Lundi 13 Avril 19 heures
+{line3}N'oublie pas, hé hé hé!
+
+[0E7]
+Chapitre 4
+{line2}Lundi 20 Avril 19 heures
+{line3}N'oublie pas, hé hé hé!
+
+[0E8]
+Chapitre 2
+{line2}Lundi 8 Juin 19 heures
+{line3}N'oublie pas, hé hé hé!
+
+[0E9]
+Chapitre 3
+{line2}Lundi 15 Juin 19 heures
+{line3}N'oublie pas, hé hé hé!
+
+[0EA]
+Chapitre 4
+{line2}Lundi 22 Juin 19 heures
+{line3}N'oublie pas, hé hé hé!
+
+[0EB]
+Il reste encore beaucoup de
+{line2}chemin à parcourir. Ne rate
+{line3}pas notre prochaine émission!
+
+[0EC]
+Tu veux une épée Niv.3?
+{line2}C'est 100 rubis pour l'avoir
+{line3}pendant 10 minutes.{waitkey}
+{scroll}Cela te convient?
+{scroll}  ▶Non!
+{scroll}    Oui, je la prends!{choose}
+
+[0ED]
+Tu veux une épée Niv.4?
+{line2}C'est 100 rubis pour l'avoir
+{line3}pendant 10 minutes.{waitkey}
+{scroll}Cela te convient?
+{scroll}  ▶Non!
+{scroll}    Oui, je la prends!{choose}
+
+[0EE]
+Hé, me revoilà.
+{line2}Désolé de t'avoir inquiété.
+
+[0EF]
+Merci pour ton aide.
+{line2}Nous avons une dette envers
+{line3}toi.{waitkey}
+{scroll}Veux-tu une nouvelle épée?
+{scroll}  ▶Oui!
+{scroll}    Pas question!{choose}
+
+[0F0]
+Oh, c'est toi!
+{line2}On fait une pause après avoir
+{line3}reforgé ton épée.
+
+[0F1]
+Navré, mais ce n'est pas ici.
+
+[0F2]
+Oh, tu es debout? Tu vas
+{line2}retourner dehors?
+{line3}Fais attention à toi.{waitkey}
+{scroll}Au fait… J'avais gardé tes
+{scroll}affaires en attendant.
+{scroll}N'oublie pas de les prendre{waitkey}
+{scroll}en partant.
+
+[0F3]
+Quand tu es dehors, tu peux
+{line2}utiliser l'ocarina pour appeler
+{line3}un oiseau. Il pourra t'emmener{waitkey}
+{scroll}où tu voudras.
+
+[0F4]
+J'allais oublier! Quand tu
+{line2}appelles l'oiseau, tu peux
+{line3}aller aux donjons 1 à 4.
+
+[0F5]
+Cherche d'abord la cinquième
+{line2}tablette de pierre. Je ne suis
+{line3}pas sûr de son emplacement,{waitkey}
+{scroll}mais si tu appuies sur X
+{scroll}une fois dehors, elle devrait
+{scroll}apparaître sur ta carte.{waitkey}
+{scroll}Moi, je vais chercher le livre
+{scroll}de Mudora.
+
+[0F6]
+Que se passe-t-il?
+{line2}Tu cherches la sixième
+{line3}tablette de pierre? Je ne suis{waitkey}
+{scroll}pas sûr de son emplacement,
+{scroll}mais si tu appuies sur X{waitkey}
+{scroll}une fois dehors, elle devrait
+{scroll}apparaître sur ta carte.
+{scroll}Moi, je vais chercher le livre{waitkey}
+{scroll}de Mudora.
+
+[0F7]
+Tu as trouvé les tablettes
+{line2}de pierre, mais il y a des
+{line3}objets que tu n'as pas{waitkey}
+{scroll}encore découverts.
+{scroll}Tu devrais essayer de les
+{scroll}trouver.
+
+[0F8]
+Bienvenue.
+{line2}Pas de blessures?
+{line3}{waitkey}
+{scroll}Tu as trouvé tout les objets
+{scroll}que tu devais découvrir
+{scroll}aujourd'hui.{waitkey}
+{scroll}Cela devrait être plus simple
+{scroll}maintenant…
+
+[0F9]
+Enfer et damnation!
+{line2}Prends ça et pars, voleur!
+
+[0FA]
+Bienvenue, Héros de Lumière.
+{line2}Les tablettes de pierre que
+{line3}tu as trouvées sont gravées{waitkey}
+{scroll}dans une langue ancienne.
+{scroll}Il est possible de les lire
+{scroll}grâce au livre de Mudora.
+
+[0FB]
+Le château semble dans la
+{line2}tourmente. Je me demande
+{line3}ce qu'il se passe…
+
+[0FC]
+On raconte qu'on peut voler
+{line2}dans le ciel accroché à un
+{line3}oiseau.
+
+[0FD]
+Il paraît qu'on peut donner un
+{line2}coup d'épée avec le bouton B.
+
+[0FE]
+On dit qu'on peut charger
+{line2}l'épée en maintenant le
+{line3}bouton B enfoncé.
+
+[0FF]
+Il paraît qu'on peut courir
+{line2}avec les bottes de Pégase.
+
+[100]
+J'ai appris qu'on peut utiliser
+{line2}le boomerang pour attraper
+{line3}les objets éloignés.
+
+[101]
+On raconte qu'on peut utiliser
+{line2}le grappin pour attraper plein
+{line3}de choses. Intéressant, hein?
+
+[102]
+On m'a raconté qu'on peut
+{line2}utiliser le marteau pour
+{line3}enfoncer les piquets.
+
+[103]
+Oh, c'est toi.
+{line2}Bienvenue. Tu peux te
+{line3}reposer si tu le désires.
+
+[104]
+Oh, alors c'est toi qui a
+{line2}secouru notre chère
+{line3}princesse? Tu as droit à ma{waitkey}
+{scroll}reconnaissance éternelle.
+{scroll}Tu devrais te reposer un
+{scroll}peu…
+
+[105]
+Ouf… Tu m'as sauvé.
+{line2}J'étais près du château, j'ai
+{line3}glissé et je suis tombé{waitkey}
+{scroll}dans la rivière.
+{scroll}Heureusement que tu étais là
+{scroll}pour venir à mon secours…{waitkey}
+{scroll}Bon, allons au château.
+{scroll}C'est ce qu'on a de mieux
+{scroll}à faire…
+
+[106]
+Ce n'est pas le château,
+{line2}on dirait!
+
+[107]
+Oh, Père!
+{line2}Qu'as-tu fait pour être
+{line3}aussi trempé?
+
+[108]
+Je me serais noyé si cette
+{line2}jeune personne n'était pas
+{line3}venue à mon secours.
+
+[109]
+Excellent travail, Héros
+{line2}de Lumière. Continue à
+{line3}faire de ton mieux.
+
+[10A]
+Merci à toi, mon enfant.
+{line2}Que la lumière te guide dans
+{line3}ta quête.
+
+[10B]
+Abracadabra alakazam…
+{line2}Les rochers s'effritent si
+{line3}tu fonces dedans.
+
+[10C]
+Hocus pocus…
+{line2}Tu manques d'objets. Siffle
+{line3}l'oiseau et va au point 1…
+
+[10D]
+Abracadabra alakazam…
+{line2}Tu manques d'objets. Siffle
+{line3}l'oiseau et rends-toi au{waitkey}
+{scroll}point 2…
+
+[10E]
+Hocus pocus…
+{line2}Les choses commencent à se
+{line3}compliquer. Appelle l'oiseau{waitkey}
+{scroll}et va au point 3…
+
+[10F]
+Abracadabra alakazam…
+{line2}Si tu veux continuer ta
+{line3}quête, appelle l'oiseau et{waitkey}
+{scroll}va au point 4…
+
+[110]
+Hocus pocus…
+{line2}La cinquième tablette de
+{line3}pierre est dans le marais du{waitkey}
+{scroll}sud…
+
+[111]
+Abracadabra alakazam…
+{line2}La sixième tablette de pierre
+{line3}est dans le temple du{waitkey}
+{scroll}désert…
+
+[112]
+Hocus Pocus…
+{line2}Si tu veux des palmes, va
+{line3}à la Cascade de Zora…
+
+[113]
+On dirait que jouer de la flûte
+{line2}les plonge en transe.
+{line3}Tentons de jouer doucement.
+
+[114]
+Je suis désolée.
+{line2}Tout notre matériel est déjà
+{line3}loué…
+
+[115]
+Abracadabra alakazam…
+{line2}Les rochers s'effritent si
+{line3}tu fonces dedans.
+
+[116]
+Hocus Pocus…
+{line2}Utilise le boomerang pour
+{line3}attraper les clés éloignées…
+
+[117]
+Abracadabra alakazam…
+{line2}Tu peux utiliser le marteau
+{line3}pour enfoncer les piquets.
+
+[118]
+Hocus Pocus…
+{line2}Utilise le grappin pour
+{line3}attraper des objets…
+
+[119]
+Abracadabra alakazam…
+{line2}Avec les gants de puissance,
+{line3}tu peux soulever les blocs{waitkey}
+{scroll}qui te barrent la route…
+
+[11A]
+Hocus pocus…
+{line2}Utilise la baguette de feu
+{line3}pour allumer les torches{waitkey}
+{scroll}trop éloignées…
+
+[11B]
+Hocus pocus…
+{line2}Au coeur de la forêt repose
+{line3}une puissante épée…
+
+[11C]
+Hum… Je ne vois pas ton
+{line2}avenir pour le moment.
+
+[11D]
+Taupi-ho, Taupi-hé,
+{line2}Taupi-hooo! Quelle chance,
+{line3}tu m'as trouvée!{waitkey}
+{scroll}Je vais te dire où trouver
+{scroll}un fabuleux trésor.
+{scroll}Ecoute-moi bien…{waitkey}
+{scroll}Va près de la maison des
+{scroll}forgerons pour trouver un
+{scroll}trésor. Fais vite!
+
+[11E]
+Taupi-ho, Taupi-hé,
+{line2}Taupi-hooo! Quelle chance,
+{line3}tu m'as trouvée!{waitkey}
+{scroll}Je vais te dire où trouver
+{scroll}un fabuleux trésor.
+{scroll}Ecoute-moi bien…{waitkey}
+{scroll}Va au nord du Santuaire de
+{scroll}l'eau pour trouver un trésor.
+{scroll}Fais vite!
+
+[11F]
+Je suis surpris que tu aies
+{line2}réussi à venir ici.
+{line3}Prends ça…
+
+[120]
+{sp}
+{line2}← Désert du mystère
+
+[121]
+Une paire de gants usés!
+{line2}Tu peux soulever des
+{line3}rochers, mais ça ne durera{waitkey}
+{scroll}pas une éternité!
+
+[122]
+Hé hé! Ca ne va pas?
+{line2}Tu n'as pas assez de rubis.
+{line3}Reviens quand tu auras{waitkey}
+{scroll}remis tes comptes à jour!
+
+[123]
+Bonjour!
+{line2}Bienvenue au stand de tir.
+{line3}C'est 20 Rubis les 5 flèches…{waitkey}
+{scroll}Touche toutes les cibles pour
+{scroll}gagner un prix!
+{scroll}Veux-tu tenter ta chance{waitkey}
+{scroll}et essayer de gagner?
+{scroll}  ▶Oui!
+{scroll}    Non.{choose}
+
+[124]
+Excellent! Vise bien.
+{line2}A toi de jouer!
+
+[125]
+Dans ce cas, tu ferais mieux
+{line2}de rentrer chez toi!
+{line3}Au revoir!
+
+[126]
+Veux-tu réessayer?
+{line2}  ▶Continuer
+{line3}    Arrêter{choose}
+
+[127]
+Nous avons encore besoin
+{line2}de ton aide mon enfant.
+{line3}N'oublie pas de récupérer{waitkey}
+{scroll}tes affaires.
+
+[128]
+Attends, Héros de Lumière!
+{line2}Emmène-moi avec toi.
+
+[129]
+Tu ne peux pas aller à
+{line2}la Montagne de la mort sans
+{line3}quelqu'un qui peut résoudre{waitkey}
+{scroll}l'énigme des tablettes.{waitkey}
+{scroll}Je sais comment lire le livre
+{scroll}de Mudora, et je sens que mon{waitkey}
+{scroll}destin est de t'accompagner
+{scroll}et d'utiliser le livre pour
+{scroll}décrypter les tablettes.{waitkey}
+{scroll}Viens, Héros de Lumière…
+{scroll}Rendons-nous ensemble à
+{scroll}la Montagne de la mort.
+
+[12A]
+Oh, mais ça ne peut…
+{line2}Je suppose que je ne peux…
+{line3}…     …    …{waitkey}
+{scroll}Prends bien soin de la
+{scroll}princesse.
+
+[12B]
+Tu as réussi à trouver
+{line2}six tablettes de pierre.
+{line3}Tu dois chercher la septième{waitkey}
+{scroll}tablette. Elle est sous la{waitkey}
+{scroll}pierre tombale qui ne bouge
+{scroll}pas, même en la poussant.{waitkey}
+{scroll}Essaie de la percuter. Son
+{scroll}emplacement est marqué sur
+{scroll}ta carte.
+
+[12C]
+Tu devrais d'abord appeler
+{line2}l'oiseau et aller aux points
+{line3}1 à 6. Tu pourras ensuite{waitkey}
+{scroll}chercher la septième
+{scroll}tablette.
+
+[12D]
+L'heure est enfin venue de
+{line2}chercher la huitième tablette
+{line3}de pierre.{waitkey}
+{scroll}A la Montagne de la mort!
+{scroll}Vite!
+
+[12E]
+Tu a enfin trouvé les huit
+{line2}tablettes de pierre!
+{line3}C'est bientôt la fin…{waitkey}
+{scroll}Vite! Il faut aller au sommet
+{scroll}de la Montagne de la mort!
+
+[12F]
+Tu as combattu pour le bien
+{line2}d'Hyrule. Merci…
+{line3}Merci, Héros de Lumière.{waitkey}
+{scroll}Grâce à toi, le royaume
+{scroll}d'Hyrule est sauf une fois de
+{scroll}plus. Ton temps dans ce{waitkey}
+{scroll}monde est à présent compté,
+{scroll}mais quitte-le sans regret…
+
+[130]
+Hé hé hé hé!!!
+{line2}Tu as fait bien du chemin pour
+{line3}venir jusqu'ici!{waitkey}
+{scroll}Je ne me suis pas trompé…
+{scroll}Je vais voler ton pouvoir et
+{scroll}l'assimiler. MAINTENANT!
+
+[131]
+Comme je l'avais prévu.
+{line2}Avec cette puissance, le
+{line3}monde sera mien!{waitkey}
+{scroll}Tu vas faire connaissance
+{scroll}avec mon art secret!
+
+[132]
+Tu as la moufle du titan!
+{line2}Tu peux soulever les grosses
+{line3}pierres noires que tu ne{waitkey}
+{scroll}pouvais pas lever avant!
+
+[133]
+Cet endroit élevé est là où
+{line2}tout à commencé…
+{line3}… …Regarde.{waitkey}
+{scroll}Les terres d'Hyrule…
+{scroll}Je n'avais jamais remarqué
+{scroll}à quel point c'était beau.{waitkey}
+{scroll}…Merci, Héros de Lumière.
+{scroll}Ces terres ont été sauvées
+{scroll}grâce à ton aide.{waitkey}
+{scroll}Aucun mot ne peut exprimer
+{scroll}toute ma gratitude.{waitkey}
+{scroll}…Merci du fond du coeur.{waitkey}
+{scroll}Nous n'oublierons jamais ce
+{scroll}que tu as fait…
+{scroll}… … …
+
+[134]
+C'est écrit dans une ancienne
+{line2}langue. Voyons voir…
+{line3}Je crois que ça dit…{waitkey}
+{scroll}"Prends en main cette épée
+{scroll}et fais le vide en toi.{waitkey}
+{scroll}Si tu possèdes la vraie foi,
+{scroll}l'épée ne te rejettera point."{waitkey}
+{scroll}…C'est ce qui est écrit…
+
+[135]
+Faites attention, Princesse.
+
+[136]
+Hé! Qu'est-il arrivé à la
+{line2}princesse?
+
+[137]
+Excalibur a choisi son
+{line2}porteur! Toute sa puissance
+{line3}coule dans tes veines.
+
+[138]
+Je vais prier les Dieux pour
+{line2}ta sûreté. Oh, Dieux…
+
+[139]
+Par les Dieux!
+{line2}Les gens sont revenus sains
+{line3}et saufs. Nous te sommes{waitkey}
+{scroll}reconnaissants.
+
+[13A]
+{hylian1}{hylian2}{hylian2} {hylian1}{hylian2}{hylian2} {hylian3}{hylian2}{hylian2}
+{line2}  {hylian3} {hylian1}{hylian2}{hylian2}{hylian1} {hylian3}
+{line3}{hylian1}{hylian2}{hylian2} {hylian3}{hylian1}{hylian1}{hylian3} {hylian2}{hylian2}{hylian3}
+
+[13B]
+{line2}   Doubleurs
+
+[13C]
+       Zelda
+{line2}   Kouda Mariko
+
+[13D]
+      Aginah
+{line2}    Yada Kouji
+
+[13E]
+           Voyant
+{line2}     Takato Yasuhiro
+
+[13F]
+       Soldat
+{line2}    Endou Moriya
+
+[140]
+   Narrateur
+{line2}     Isobe Kou
+
+[141]
+Tente ta chance! Arrête les
+{line2}rubis tournoyants avec le
+{line3}boomerang. Attrapes-en trois{waitkey}
+{scroll}pour un gros lot.
+{scroll}20 rubis pour un essai.{waitkey}
+{scroll}Tu veux jouer?
+{scroll}  ▶Oui!
+{scroll}    Non.{choose}
+
+[142]
+Mais?! Tu n'as pas assez
+{line2}de rubis! Reviens quand tu
+{line3}en auras plus.
+
+[143]
+Ah?
+{line2}Bon, à plus tard…
+
+[144]
+Crois-tu que cet arbre puisse
+{line2}être abattu?
+{line3}J'ai bien peur que non!
+
+[145]
+Crois-tu que cet arbre puisse
+{line2}être abattu?
+{line3}J'ai bien peur que non!{waitkey}
+{scroll}Tu m'as l'air plutôt costaud!
+{scroll}Tu devrais pouvoir retirer
+{scroll}l'épée de son socle{waitkey}
+{scroll}dans les bois.
+
+[146]
+Maison des bûcherons
+{line2}A. Bumpkin et B. Bumpkin.
+{line3}De sortie tant qu'il fait beau!
+
+[147]
+→ Montagne de la mort
+{line2}
+{line3}↓ Château d'Hyrule
+
+[148]
+→ Sanctuaire
+{line2}
+{line3}← Voyant
+
+[149]
+{sp}
+{line2}↓ Village Cocorico
+
+[14A]
+Comment cela a pu arriver?
+{line2}Le temps qui t'était dévolu
+{line3}est arrivé à terme.{waitkey}
+{scroll}Mais je suppose que tu as
+{scroll}fait de ton mieux.
+
+[14B]
+Si l'écran de résultat n'est
+{line2}pas apparu, attends un peu
+{line3}avant d'appuyer sur RESET.
+
+[14C]
+Grâce à ton courage et à
+{line2}ton dévouement, toutes les
+{line3}énigmes des tablettes ont{waitkey}
+{scroll}pu être résolues.{waitkey}
+{scroll}Utilise le pouvoir des
+{scroll}tablettes et empêche le roi{waitkey}
+{scroll}du Mal de récupérer tous ses
+{scroll}pouvoirs!
+
+[14D]
+Terre et ciel d'Hyrule,
+{line2}daignez m'accorder votre
+{line3}puissance.{waitkey}
+{scroll}Vents et rivières d'Hyrule,
+{scroll}accordez-moi la flèche de
+{scroll}lumière.
+
+[14E]
+Cet arc d'argent est capable
+{line2}de sceller la réincarnation
+{line3}du Mal.{waitkey}
+{scroll}Crois en tes pouvoirs, la
+{scroll}lumière te guidera.
+
+[14F]
+Je ressens une puissance
+{line2}terrible. Quelque chose a été
+{line3}scellé ici.{waitkey}
+{scroll}Nous devons utiliser les huit
+{scroll}tablettes de pierre et le livre
+{scroll}de Mudora pour briser ce{waitkey}
+{scroll}sceau. Attends un moment.
+{scroll}Dès que j'aurai réussi à briser
+{scroll}le mystère de ce sceau,{waitkey}
+{scroll}je t'enverrai un message,
+{scroll}quelque soit l'endroit où tu
+{scroll}te trouveras. Pour{waitkey}
+{scroll}l'instant, tu dois t'armer
+{scroll}de patience et te préparer
+{scroll}pour le combat qui s'annonce.
+
+[150]
+Ces lettres sont difficiles
+{line2}à déchiffrer…
+{line3}Désolée, mais je n'ai pas{waitkey}
+{scroll}encore résolu l'énigme.
+{scroll}Il te faut encore attendre.
+
+[151]
+Je ressens une puissance
+{line2}terrible. Quelque chose a été
+{line3}scellé ici.{waitkey}
+{scroll}Grâce à ton courage et à
+{scroll}ton dévouement, toutes les
+{scroll}énigmes des tablettes ont{waitkey}
+{scroll}pu être résolues.{waitkey}
+{scroll}Utilise le pouvoir des
+{scroll}tablettes et empêche le roi
+{scroll}du Mal de récupérer toute{waitkey}
+{scroll}sa puissance!
+
+[152]
+J'ai appris que Ganon
+{line2}était revenu.
+{line3}Notre sort dépend de toi!
+
+[153]
+Tout va bien?
+{line2}Nous comptons vraiment
+{line3}sur toi!{waitkey}
+{scroll}Mais est-ce vraiment Ganon?
+
+[154]
+Je ne sais pas ce qu'il se
+{line2}passe, mais j'espère que
+{line3}Ganon n'a pas réussi à se{waitkey}
+{scroll}réincarner!
+
+[155]
+Ecoute-moi avec la plus
+{line2}grande attention.
+{line3}Il est dit que Ganon maîtrise{waitkey}
+{scroll}l'art secret de l'invisibilité.
+{scroll}Mais il est aussi dit qu'on
+{scroll}peut le voir s'il y a de la{waitkey}
+{scroll}lumière. Si Ganon devient
+{scroll}invisible, reste calme,
+{scroll}cherche les lampes et{waitkey}
+{scroll}allume-les, comme ça tu
+{scroll}pourras l'apercevoir.
+{scroll}C'est ta seule chance…{waitkey}
+{scroll}Crois en toi et dans
+{scroll}le pouvoir de la flèche
+{scroll}d'argent.
+
+[156]
+Excalibur, l'épée sacrée,
+{line2}est la seule à pouvoir briser
+{line3}le sceau du roi du Mal.{waitkey}
+{scroll}… … …
+{scroll}Tu dois avoir assez de
+{scroll}force pour pouvoir retirer{waitkey}
+{scroll}l'épée.
+{scroll}Dépêche-toi d'aller aux
+{scroll}Bois perdus.
+
+[157]
+Attends! Tu ne peux pas
+{line2}encore entrer. Tu n'as pas
+{line3}trouvé les sept tablettes de{waitkey}
+{scroll}pierre. Nous reviendrons un
+{scroll}peu plus tard.
+
+[158]
+Hocus pocus…
+{line2}Il te manque un objet…
+{line3}Appelle l'oiseau et va au{waitkey}
+{scroll}point 5…
+
+[159]
+Abracadabra alakazam…
+{line2}Pour continuer ta quête,
+{line3}siffle l'oiseau et va au{waitkey}
+{scroll}point 6…
+
+[15A]
+Hocus pocus…
+{line2}Cherche la septième tablette
+{line3}de pierre sous une tombe…
+
+[15B]
+Abracadabra alakazam…
+{line2}La huitième tablette de pierre
+{line3}est au sommet de la{waitkey}
+{scroll}montagne…
+
+[15C]
+Hocus pocus…
+{line2}Si tu mets la cape, tu peux
+{line3}devenir invisible…
+
+[15D]
+Abracadabra alakazam…
+{line2}Si tu as la canne de Somaria,
+{line3}tu pourras faire apparaître{waitkey}
+{scroll}une plate-forme…
+
+[15E]
+Hocus pocus…
+{line2}Les champignons poussent
+{line3}dans la forêt…
+
+[15F]
+Abracadabra alakazam…
+{line2}Utilise la poudre magique pour
+{line3}réveiller le dormeur du puits{waitkey}
+{scroll}des forgerons…
+
+[160]
+Merci d'avoir joué. Si l'écran
+{line2}de résultats ne s'est pas
+{line3}affiché, attends un peu.
+
+[161]
+Que se passe-t-il?
+{line2}Tu n'as pas d'épée?
+{line3}Appelle l'oiseau avec l'ocarina{waitkey}
+{scroll}et dirige-toi à l'endroit
+{scroll}marqué d'un 1.
+
+[162]
+…Est-ce que tu m'entends?
+{line2}
+{line3}…C'est moi, Zelda…{waitkey}
+{scroll}Entends-moi, Héros de
+{scroll}Lumière. J'ai enfin résolu le
+{scroll}mystère des tablettes de{waitkey}
+{scroll}pierre! Reviens aussi vite
+{scroll}que possible.
+
+[163]
+Oh, tu pars avec la princesse
+{line2}aujourd'hui? Essayez de
+{line3}bien vous entendre!
+
+[164]
+Où allez-vous tous les deux?
+{line2}Princesse! Vous ne devez pas
+{line3}vous mettre en danger!
+
+[165]
+Tu as trouvé la tablette
+{line2}de pierre. Dépêche-toi de
+{line3}trouver la tablette suivante.
+
+[166]
+Tu as trouvé toutes
+{line2}les tablettes de pierre.
+{line3}Nous allons pouvoir résoudre{waitkey}
+{scroll}l'énigme. Filons au sommet.
+
+[167]
+Taupi-ho, Taupi-hé,
+{line2}Taupi-hooo! Quelle chance,
+{line3}tu m'as trouvée!{waitkey}
+{scroll}Je vais te dire où trouver
+{scroll}un fabuleux trésor.
+{scroll}Ecoute-moi bien…{waitkey}
+{scroll}Va au sommet de la Montagne
+{scroll}de la mort pour trouver un
+{scroll}trésor. Dépêche-toi!
+
+[168]
+Qu'est-il arrivé à
+{line2}la princesse? Elle n'aurait
+{line3}jamais dû aller au sommet{waitkey}
+{scroll}de la montagne…
+{scroll}Mais je ne devrais pas dire
+{scroll}de telles choses.
+
+[169]
+Oh, tu n'es pas avec la
+{line2}princesse? Qu'est-il arrivé?
+{line3}Tu as une explication?
+
+[16A]
+Tu ne peux pas porter plus
+{line2}d'objets aujourd'hui.
+{line3}Tu ferais mieux d'y aller.
+
+[16B]
+Si tu ne peux pas pousser
+{line2}une tombe, fonce dessus pour
+{line3}essayer de la faire bouger.

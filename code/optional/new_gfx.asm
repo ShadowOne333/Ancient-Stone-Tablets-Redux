@@ -1119,15 +1119,24 @@ NG_SelectGlyph:
 
 assert pc() <= $3EE000                ; (move_blocks.asm: $3EF000, sanctuary_door.asm: $3EFF00)
 
-; the R description's text, "R" -> "SELECT" (same in all weeks and both editions)
+; the R description's text, "R" -> "SELECT" (same in all weeks and both editions); the menu
+; font's codes of code/text/descriptions.tbl ($F0 starts a new line, $FF ends it, $1C = ')
+pushtable
+'A' = $00 : 'B' = $01 : 'C' = $02 : 'D' = $03 : 'E' = $04 : 'F' = $05 : 'G' = $06 : 'H' = $07 : 'I' = $08
+'J' = $09 : 'K' = $0A : 'L' = $0B : 'M' = $0C : 'N' = $0D : 'O' = $0E : 'P' = $0F : 'Q' = $10 : 'R' = $11
+'S' = $12 : 'T' = $13 : 'U' = $14 : 'V' = $15 : 'W' = $16 : 'X' = $17 : 'Y' = $18 : 'Z' = $19
+' ' = $F5
+'.' = $1A
+',' = $1B
+':' = $1D
 org $23F000
 NG_SelectText:
-    db $12,$04,$0B,$04,$02,$13      ; SELECT
-    db $F5,$01,$14,$13,$13,$0E,$0D,$1D,$F5,$05,$11,$0E,$0C,$F5,$13,$07,$04,$F5,$0C,$00,$08,$0D,$F0  ; " BUTTON: FROM THE MAIN"
-    db $12,$02,$11,$04,$04,$0D,$1B,$F5,$0E,$0F,$04,$0D,$12,$F5,$13,$07,$04,$F5,$0E,$0F,$04,$11,$00,$13,$08,$0E,$0D,$F0
-    db $04,$17,$0F,$0B,$00,$0D,$00,$13,$08,$0E,$0D,$F5,$12,$02,$11,$04,$04,$0D,$1A,$F5,$05,$11,$0E,$0C,$F5,$13,$07,$04,$F0
-    db $08,$13,$04,$0C,$F5,$12,$04,$0B,$04,$02,$13,$08,$0E,$0D,$F5,$12,$02,$11,$04,$04,$0D,$1B,$F5,$0E,$0F,$04,$0D,$12,$F0
-    db $13,$0E,$03,$00,$18,$1C,$12,$F5,$06,$0E,$00,$0B,$F5,$12,$02,$11,$04,$04,$0D,$1A,$F5,$FF
+    db "SELECT BUTTON: FROM THE MAIN", $F0
+    db "SCREEN, OPENS THE OPERATION", $F0
+    db "EXPLANATION SCREEN. FROM THE", $F0
+    db "ITEM SELECTION SCREEN, OPENS", $F0
+    db "TODAY", $1C, "S GOAL SCREEN. ", $FF     ; $1C: apostrophe
+pulltable
 assert NG_SelectText>>16 == $23 && pc() <= $23F100
 
 endif

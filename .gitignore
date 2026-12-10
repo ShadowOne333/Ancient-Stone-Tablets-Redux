@@ -4,5 +4,3 @@ build/
 out/
 rom/*.smc
 rom/*.sfc
-asar
-asar.exe

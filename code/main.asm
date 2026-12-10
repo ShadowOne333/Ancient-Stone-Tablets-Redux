@@ -75,6 +75,12 @@ endif
 incsrc "pictures/hooks.asm"
 incsrc "pictures/kernel.asm"
 
+; The text: the language's text.asm (code/text/ for English, code/text/translations/<folder>/
+; for a translation), with the dialogue and the item descriptions made from its text files
+; (see code/text/README.md)
+!text_dir ?= text
+incsrc "!text_dir/text.asm"
+
 ; Optional patches last: they hold the final bytes of everything they change
 if !mq
     incsrc "mq/optional/optional.asm"

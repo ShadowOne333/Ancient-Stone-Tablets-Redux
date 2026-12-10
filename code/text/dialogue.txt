@@ -1,0 +1,2337 @@
+# BS Zelda: Ancient Stone Tablets - dialogue English
+# Each message starts with [number] (hexadecimal, as the game's message number) and ends
+# where the next one starts; the end code is added when it is converted. Line breaks in this
+# file are only for reading: the box's lines are started by {line1} {line2} {line3} (or
+# {scroll}, which scrolls the box up a line). {waitkey} waits for a button press.
+# Characters and {codes}: see the table file next to this one and code/text/README.md; {$XX} is
+# any byte, {sp} a space at the end of a line ({sp 3}: three).
+# [number w4 mq4] is that message's text in those week ROMs only (w = main edition, mq =
+# Master Quest); every other ROM uses the untagged [number]. A tag like opt_hurricane+w4 is
+# the text with that optional patch in week 4 (code/optional).
+
+[000]
+
+
+[001]
+{speed 00}
+{line3}{sp 4}
+{line2}  ▶{choose}
+
+[002]
+{speed 00}
+{line2}{sp 4}
+{line3}  ▶{choose}
+
+[003]
+{speed 00}{$63}Save and continue
+{line2}Save and end
+{line3}Continue without saving
+
+[004]
+{speed 00}0- {number 00}. 1- {number 01}
+{line2}2- {number 02}. 3- {number 03}
+
+[005]
+We can't go in together.
+
+[006]
+{speed 00}
+{line1}▶
+{line2}{sp 2}
+{line3}  {choose3}
+
+[007]
+{speed 00}
+{line1}{sp 2}
+{line2}▶
+{line3}  {choose3}
+
+[008]
+{speed 00}
+{line1}{sp 2}
+{line2}{sp 2}
+{line3}▶{choose3}
+
+[009]
+{speed 00}
+{line1}▶
+{line2}  {choose2}
+
+[00A]
+{speed 00}
+{line1}{sp 2}
+{line2}▶{choose2}
+
+[00B]
+
+
+[00C]
+
+
+[00D]
+
+
+[00E]
+
+
+[00F]
+
+
+[010]
+
+
+[011]
+Ah, so you've awakened,
+{line2}young child from another
+{line3}world. You were wrapped in a{waitkey}
+{scroll}mysterious light which
+{scroll}brought you here, although I
+{scroll}don't know what it was.{waitkey}
+{scroll}So, naturally, I do not
+{scroll}know who you are, but
+{scroll}according to Princess Zelda,{waitkey}
+{scroll}this land of Hyrule once again
+{scroll}faces a crisis, and only you
+{scroll}can stop it.{waitkey}
+{scroll}I didn't believe it at first,
+{scroll}but now I think we ought to
+{scroll}heed those words.{waitkey}
+{scroll}To learn more, you must go to
+{scroll}the Eastern Temple.{waitkey}
+{scroll}The location is marked on
+{scroll}your map. Go outside and
+{scroll}press the X button.{sound 2D}
+
+[012]
+Go to the palace east of
+{line2}here to find the first
+{line3}Stone Tablet.{waitkey}
+{scroll}You must first get that.
+
+[013]
+You will need the flippers
+{line2}to cross deep water and
+{line3}continue your quest.{waitkey}
+{scroll}They can be found at Zora's
+{scroll}Falls.
+
+[014]
+There is a path hidden behind
+{line2}the waterfall. The second
+{line3}Stone Tablet awaits there{waitkey}
+{scroll}with its clues to your fate.
+
+[015]
+Welcome back.
+{line2}You have journeyed enough
+{line3}for today.{waitkey}
+{scroll}If you believe nothing has
+{scroll}been left behind, rest for
+{scroll}a while.
+
+[016]
+Good job collecting the Stone
+{line2}Tablets. However, you've
+{line3}forgotten to get something.{waitkey}
+{scroll}You should go look for it.
+
+[017]
+Double, double toil and trouble
+{line2}fire burn and cauldron bubble…
+{line3}Making mushroom brew, I am…{waitkey}
+{scroll}What?
+{scroll}There are rocks in the way?
+{scroll}It might be a little hard to{waitkey}
+{scroll}pass without the Pegasus
+{scroll}Boots.
+
+[018]
+Double, double toil and trouble
+{line2}fire burn and cauldron bubble…
+{line3}Making mushroom brew, I am…{waitkey}
+{scroll}This new medicine is very
+{scroll}effective.
+{scroll}Try some.{waitkey}
+{scroll}Heeheehee, it will let you build
+{scroll}up sword power faster for
+{scroll}a while.{waitkey}
+{scroll}What?
+{scroll}There are rocks in the way?
+{scroll}It might be a little hard to{waitkey}
+{scroll}pass without the Pegasus
+{scroll}Boots.
+
+[019]
+Red is the life medicine.
+{line2}Green is the magic medicine.
+{line3}Blue heals both life and magic.{waitkey}
+{scroll}You can drink red potion here
+{scroll}even if you  have no rupees.
+{scroll}Here, drink some…  heehee.
+
+[01A]
+Red is the life medicine.
+{line2}Green is the magic medicine.
+{line3}Blue heals both life and magic.{waitkey}
+{scroll}Gold medicine is only made
+{scroll}once per day.{waitkey}
+{scroll}It can recover your life and
+{scroll}magic, and help you charge up
+{scroll}sword power faster.{waitkey}
+{scroll}You can drink red potion here
+{scroll}even if you  have no rupees.
+{scroll}Here, drink some…  heehee.
+
+[01B]
+If you want to buy the potion
+{line2}you should bring a bottle to
+{line3}put it in…  He he he!
+
+[01C]
+Heehee, thank you!
+{line2}This is magic medicine. It
+{line3}recovers your magical power.
+
+[01D]
+Heehee, thank you!
+{line2}This is life medicine.
+{line3}It recovers your life power.
+
+[01E]
+Heehee, thank you!
+{line2}This is life and magic potion.
+{line3}It recovers both of them.
+
+[01F]
+Heehee, thank you!
+{line2}This is a very effective
+{line3}medicine. There's only one per{waitkey}
+{scroll}day, but it recovers life and
+{scroll}magic power, and helps you
+{scroll}charge sword power faster.
+
+[020]
+Well, what do you want of me?
+{line2}  ▶I want the flippers
+{line3}    I just came to drop by{choose}
+
+[021]
+Is that so? But it's not as
+{line2}simple as that. They're yours
+{line3}if you give me 300 rupees.{waitkey}
+{scroll}What will you do?
+{scroll}  ▶Pay 300 rupees
+{scroll}    Too expensive, don't pay{choose}
+
+[022]
+Wahahah, then I'll give you
+{line2}these valuable flippers.
+{line3}Farewell!
+
+[023]
+You don't have enough.
+{line2}Come back after you've
+{line3}collected enough rupees.{waitkey}
+{scroll}Wahahah, we'll meet again.
+
+[024]
+Is that so? Then come by
+{line2}anytime you want to see
+{line3}my face again.{waitkey}
+{scroll}Wahahah, farewell!
+
+[025]
+Come back after you've
+{line2}collected enough rupees.
+{line3}Wahahah, we'll meet again!
+
+[026]
+Welcome, welcome. This is
+{line2}the riverside Rental Shop!
+{line3}Feel free to look around!{waitkey}
+{scroll}Why don't you come inside!
+{scroll}  ▶Show me the way onward.
+{scroll}    Um, fine, I'll come in.{choose}
+
+[027]
+Tch, so you're not a
+{line2}customer. You'll have to go
+{line3}a bit farther to reach{waitkey}
+{scroll}Zora's Falls.
+{scroll}Shoo, get out of here.
+
+[028]
+Thank you!
+{line2}This way, sir.
+{line3}Just go through the door{waitkey}
+{scroll}to your left and head inside.
+{scroll}Go on, go on.
+
+[029]
+Ah, come on in.
+{line2}What would my dear customer
+{line3}like to rent?
+
+[02A]
+Ah, you want a shovel?
+{line2}It's 100 rupees to use
+{line3}it for 10 minutes.{waitkey}
+{scroll}Is that OK?
+{scroll}  ▶No way
+{scroll}    Yes, lend it to me{choose}
+
+[02A mq4 opt_itemfix_official+w4]
+Ah, you want a shovel?
+{line2}It's 100 rupees to buy
+{line3}it forever.       {waitkey}
+{scroll}Is that OK?
+{scroll}  ▶No way
+{scroll}    Yes, sell it to me{choose}
+
+[02B]
+Heheh, thanks. Just keep
+{line2}digging in the ground to
+{line3}find a lot of treasure.
+
+[02C]
+Heheh, thanks. For Today,
+{line2}a special treasure has been
+{line3}marked on your map.{sound 2D}
+
+[02D]
+Ah, too bad.
+{line2}Come back again,
+{line3}dear customer.
+
+[02E]
+Ah, that's too bad. I was going
+{line2}to give you instruction on the
+{line3}treasure's whereabouts too.
+
+[02F]
+Well! You don't have enough
+{line2}rupees. That's too bad.
+{line3}I don't lend out rupees.
+
+[030]
+Ah, you want a Level 2 sword?
+{line2}It's 100 rupees to use it
+{line3}for 10 minutes.{waitkey}
+{scroll}Is that OK?
+{scroll}  ▶No way
+{scroll}    Yes, lend it to me{choose}
+
+[031]
+You found a bow.
+{line2}It can shoot arrows…
+{line3}But only until you run out!
+
+[032]
+{position 01}You found the Pegasus Boots.
+{line2}You can dash by holding down
+{line3}the A Button for a while!
+
+[033]
+You found a boomerang!
+{line2}It can stun enemies and
+{line3}grab items.
+
+[033 mq4 opt_itemfix_official+w4]
+The Mighty Boomerang!{sp}
+{line2}It can kill enemies and
+{line3}grab items.
+
+[034]
+You got some bombs.
+{line2}You can carry around a placed
+{line3}bomb with the A Button.
+
+[035]
+
+
+[036]
+You got the Big Key.
+{line2}This will open locks that could
+{line3}not be opened by a small key.
+
+[037]
+You got the Map!
+{line2}You can use it to see your
+{line3}current position and the rest{waitkey}
+{scroll}of the dungeon (Press X).
+
+[038]
+You found the compass.
+{line2}This will show you the exact
+{line3}location of the boss!
+
+[039]
+You got a strange Stone
+{line2}Tablet.
+{line3}Does this Stone Tablet have{waitkey}
+{scroll}some kind of significance?
+
+[03A]
+Ah! You found a sword.
+{line2}It is a LV3 strength blade.
+{line3}You will be able to cut down{waitkey}
+{scroll}many things with this.
+
+[03B]
+Eeek, save me!
+{line2}I was just looking for{sp}
+{line3}mushrooms, and now I can't go{waitkey}
+{scroll}back home. I'm from the
+{scroll}blacksmith's shop. Please
+{scroll}take me back to my partner.
+
+[03C]
+You found a piece of Heart!
+{line2}                       {heart1}{heart2}
+
+[03D]
+You found a piece of Heart!
+{line2}                       {heart3}{heart2}
+
+[03E]
+You found a piece of Heart!
+{line2}                       {heart4}{heart5}
+
+[03F]
+You found a piece of Heart!
+{line2}                       {heart6}{heart7}
+{line3}Your Heart level increased!
+
+[040]
+You bought the Zora's
+{line2}flippers! This will let you
+{line3}swim in deep water.
+
+[041]
+You received the Big Bag.
+{line2}It can carry an assortment of
+{line3}items. It's very practical.
+
+[042]
+You got the LV1 Sword.
+{line2}Press the B Button to use it.
+{line3}Hold down the button to{waitkey}
+{scroll}build up power.
+
+[043]
+You got the Small Shield.
+{line2}It can block arrows and
+{line3}stones.
+
+[044]
+All right!
+{line2}You found 100 rupees!
+{line3}Splendid! This is pleasant!
+
+[045]
+What?!
+{line2}300 rupees came out!
+{line3}You're rich!
+
+[046]
+Listen carefully.
+{line2}If a torch goes out, use the
+{line3}lantern to relight it.
+
+[047]
+Listen carefully.{sp}
+{line2}Use an item to open a path
+{line3}through the fragile part of{waitkey}
+{scroll}the left wall.
+
+[048]
+You caught a fairy.
+{line2}  ▶Put it in a bottle
+{line3}    Let it escape{choose}
+
+[049]
+You caught a bee.{waitkey}
+{line2}What will you do?
+{line3}  ▶Put it in a bottle
+{scroll}    Let it escape{choose}
+
+[04A]
+You should recover from your
+{line2}journey. Close your eyes for
+{line3}a while.
+
+[04B]
+This way ↑ Magic Shop
+{line2}
+{line3}This way ← Hyrule Castle
+
+[04C]
+This way ↑ and → Magic Shop
+{line2}
+{line3}Further along → Rental Shop
+
+[04D]
+This way →
+{line2}            Rental Shop just ahead
+{line3}            Currently in campaign
+
+[04E]
+Welcome to the Rental Shop
+{line2}Beware!
+{line3}This way ↑ Zora's Falls
+
+[04F]
+Hey hey, you don't have
+{line2}enough rupees. Collect some
+{line3}rupees and come back later.
+
+[050]
+You don't have any empty
+{line2}bottles.  You have no choice…
+{line3}Just set it free.
+
+[051]
+Keep this a secret from
+{line2}everyone.
+
+[052]
+Ah, you don't have enough
+{line2}magic power! You can't use
+{line3}this item for now!
+
+[053]
+Teehee, thanks. It's good,
+{line2}isn't it? It has a sharp edge,
+{line3}so be careful when using it.
+
+[054]
+Thank you for saving me.
+{line2}Those monsters had chased
+{line3}me all the way into this place.{waitkey}
+{scroll}My name is Zelda.
+{scroll}I live in Hyrule Castle to
+{scroll}the west of here.{waitkey}
+{scroll}Please take me to the castle.
+{scroll}  ▶Sure
+{scroll}    With pleasure{choose}
+
+[055]
+I woke up early this morning,
+{line2}and when I looked outside, a
+{line3}ray of light fell from the sky.{waitkey}
+{scroll}I felt that something might
+{scroll}come looking for that
+{scroll}light, finding you collapsed.
+
+[056]
+At the time, I wondered why
+{line2}you had appeared there.
+{line3}…    …    …{waitkey}
+{line3}But now I understand why you
+{scroll}were brought here.
+{scroll}You are the Hero of Light.
+
+[057]
+You remind me of someone else
+{line2}I know. Someone who
+{line3}saved me in the past.{waitkey}
+{scroll}No, not just me, but the
+{scroll}kingdom of Hyrule…
+{scroll}He was small, but a true hero.
+
+[058]
+I was able to return safely,
+{line2}thanks to your help.
+
+[059]
+Princess! Princess!
+{line2}Thank goodness you're safe.
+{line3}Where have you been?
+
+[05A]
+I'm sorry to have worried
+{line2}you, but I was being chased by
+{line3}monsters.{waitkey}
+{scroll}This is the friend who saved
+{scroll}me.
+
+[05B]
+What!?
+{line2}You're the one that
+{line3}saved the princess?{waitkey}
+{scroll}But how could such a small
+{scroll}child defeat such dangerous
+{scroll}monsters?{waitkey}
+{scroll}I'm sorry, a person's age
+{scroll}doesn't matter.{waitkey}
+{scroll}Oh dear, I still have to thank
+{scroll}you. Please accept this small
+{scroll}rupee reward.
+
+[05C]
+Lucky!
+{line2}You received 300 rupees for
+{line3}saving someone's life!
+
+[05D]
+Save me!
+{line2}Please help me!
+
+[05E]
+Thank you.
+{line2}Please come back to the
+{line3}castle again.
+
+[05F]
+Well…
+{line2}Thank you, I'm grateful.
+
+[060]
+Hey, hey. This is Hyrule
+{line2}Castle. Kids should go play
+{line3}somewhere else.
+
+[061]
+This is Hyrule Castle.
+{line2}A fog is starting to roll in.
+{line3}Looks like it's going to rain.
+
+[062]
+Ahhh-choo!
+{line2}It's tough standing out here
+{line3}in the rain. Brrr…
+
+[063]
+This is Hyrule Castle.
+{line2}It finally stopped raining.
+{line3}Didn't you get wet?
+
+[064]
+Hey you, have you seen
+{line2}Princess Zelda? She went out
+{line3}by herself this morning,{waitkey}
+{scroll}and should have returned
+{scroll}already. I'm worried…
+{scroll}but I can't leave my post.
+
+[065]
+Double, double toil and trouble
+{line2}fire burn and cauldron bubble…
+{line3}Making mushroom brew, I am…{waitkey}
+{scroll}How do you like my new
+{scroll}medicine, young one? It's
+{scroll}very effective, Heeheehee.{waitkey}
+{scroll}What?
+{scroll}There are rocks in the way?
+{scroll}It might be a little hard to{waitkey}
+{scroll}pass without the Pegasus
+{scroll}Boots.
+
+[066]
+Welcome!
+{line2}Go pick out something to buy!
+{line3}I get so few customers here.
+
+[067]
+Thank you.
+{line2}You can use the A Button to
+{line3}carry bombs that have been{waitkey}
+{scroll}set. It's the truth.
+
+[068]
+Thank you.
+{line2}You can use the Y Button to
+{line3}shoot arrows with a bow.{waitkey}
+{scroll}It really is so.
+
+[069]
+Whoa, you don't have enough
+{line2}rupees. Come back when you
+{line3}have collected more rupees.
+
+[06A]
+Welcome, welcome.
+{line2}Borrow anything you like!
+{line3}I recommend a shovel!
+
+[06B]
+Moley ho, Moley ho,
+{line2}Holy-Moley ho. You're in luck.
+{line3}You found me.{waitkey}
+{scroll}I'll tell you where to find
+{scroll}some great treasure.
+{scroll}Listen carefully.{waitkey}
+{scroll}Go to the west of the Magic
+{scroll}Shop for something good!
+{scroll}Hurry!
+
+[06C]
+Moley ho! You made it.
+{line2}I dug a hole. There's
+{line3}a lot of treasure inside.
+
+[06D]
+The mole's hole is open.
+{line2}You already met him today…
+
+[06E]
+Relieve stress at the Pot
+{line2}Smashing Store.
+{line3}Just 50 rupees for 15 seconds{waitkey}
+{scroll}to smash all the pots you
+{scroll}want.{waitkey}
+{scroll}But you shouldn't get greedy
+{scroll}and keep smashing the shining
+{scroll}pots for rupees.{waitkey}
+{scroll}Won't you give it a try?
+{scroll}  ▶Do it
+{scroll}    Don't do it{choose}
+
+[06F]
+Alright! It's a Hammer!
+{line2}You can use it with the Y{sp}
+{line3}Button. Now you can smash{waitkey}
+{scroll}the flowing pots like crazy.
+
+[070]
+Too bad.
+{line2}Come again when you want to
+{line3}feel refreshed.
+
+[071]
+Huh? This isn't enough
+{line2}rupees. Come back after you
+{line3}saved up more rupees.
+
+[072]
+Do you not want to continue?
+{line2}  ▶Keep trying
+{line3}    Go home{choose}
+
+[073]
+We shouldn't go in there.
+{line2}Let's hurry back to the
+{line3}castle.
+
+[074]
+Huh?
+{line2}The keyhole is too big. You
+{line3}should look for the Big Key.
+
+[075]
+Oh, sorry!
+{line2}You can't carry any more of
+{line3}that.
+
+[076]
+Is that so?
+{line2}But I can't just give them
+{line3}away for free.{waitkey}
+{scroll}If you give me 150 rupees,
+{scroll}they're yours.{waitkey}
+{scroll}What will you do?
+{scroll}  ▶Pay 150 rupees
+{scroll}    Too expensive, don't pay{choose}
+
+[077]
+… What will you do?
+{line2}Slither… …
+
+[078]
+… … Catch fairies
+{line2}… with a net …
+
+[079]
+… If you hit a tree …
+{line2}… it might drop something … …
+
+[07A]
+… … What are you?
+{line2}What are you? … …
+
+[07B]
+… Zoras really like water.
+
+[07C]
+… … Medaman doesn't
+{line2}like arrows… …
+
+[07D]
+… … The moles have lots
+{line2}of rupees… …
+
+[07E]
+… …Don't sprinkle powder… …
+
+[07F]
+… The Hero can't
+{line2}  leave the dream.
+
+[080]
+Lucky!
+{line2}You received 300 rupees!
+{line3}Congratulations.
+
+[081]
+Oh, you're awake!
+{line2}Are you going to continue{sp}
+{line3}your journey today?{waitkey}
+{scroll}Please be careful.
+{scroll}Ah, you almost forgot your
+{scroll}belongings.{waitkey}
+{scroll}You should take them with
+{scroll}you.
+
+[082]
+When you go outside, you can
+{line2}use the ocarina to call a bird.
+{line3}It will take you to any place{waitkey}
+{scroll}you wish.
+
+[083]
+Oh, I almost forgot.
+{line2}Once you call the bird, you
+{line3}should go to the first and{waitkey}
+{scroll}second dungeons before
+{scroll}anything else. They're marked
+{scroll}with the numbers 1 and 2.
+
+[084]
+Ah, that's right. Once you
+{line2}call the bird, you should go
+{line3}to the second point.
+
+[085]
+Well, you should begin
+{line2}searching for the third Stone
+{line3}Tablet as soon as possible.{waitkey}
+{scroll}If you want to see its
+{scroll}location on your map,
+{scroll}press the X Button when{waitkey}
+{scroll}you go outside.
+
+[086]
+The fourth Stone Tablet is to
+{line2}the north. It's marked on
+{line3}your map.{waitkey}
+{scroll}Press the X button to look
+{scroll}at it.
+
+[087]
+You've gathered the Stone
+{line2}Tablets, but there are
+{line3}still some items you haven't{waitkey}
+{scroll}found. You should go and try
+{scroll}to find them.
+
+[088]
+Oh, welcome back.
+{line2}Are you injured?
+{line3}{waitkey}
+{scroll}You've gathered all of the
+{scroll}items that should have been
+{scroll}collected today.{waitkey}
+{scroll}You should take it easy from
+{scroll}now on.
+
+[089]
+You found the Magic Hammer.
+{line2}You can drive stakes into the
+{line3}ground with it.{waitkey}
+{scroll}It can also pound on other
+{scroll}things.
+
+[08A]
+Boing! This is the Hook Shot.
+{line2}It extends and contracts{sp}
+{line3}and… Boing! It can grapple{waitkey}
+{scroll}many things!
+
+[08B]
+Kee! So you woke me from my
+{line2}long sleep?
+{line3}Thank you.{waitkey}
+{scroll}I'll have to pay you back for{sp}
+{scroll}this.
+{scroll}Are you ready?
+
+[08C]
+Heheheh, serves you right!
+{line2}Now you'll only use up half of
+{line3}the magic power that you{waitkey}
+{scroll}needed before. Well then,
+{scroll}you'd better do your best…
+{scroll}for what it's worth!{waitkey}
+{scroll}Farewell, goodbye!
+
+[08D]
+This mysterious mushroom has
+{line2}a sweet aroma. There must be
+{line3}someone who would want it.
+
+[08E]
+Sorry, young one. Since we're
+{line2}on our break, we won't be
+{line3}able to temper your sword…
+
+[08F]
+Oh, thanks.
+{line2}Will you lend a hand?
+{line3}But my partner is really the{waitkey}
+{scroll}only one I can work with.
+
+[090]
+Here!
+{line2}It's not much, but take it.
+{line3}Hi-ho!
+
+[091]
+Zzz zzz…
+{line2}  … … …
+{line3}Zzz zzz zzz…
+
+[092]
+…yawn …Son,
+{line2}already… time for dinner?…
+{line3}…yawn …
+
+[093]
+Huh? What do you want?
+{line2}By the way, did you know
+{line3}about the cave to the east{waitkey}
+{scroll}of town?
+
+[094]
+Huh? What do you want?
+{line2}By the way, the Magic Shop is
+{line3}looking for mushrooms.
+
+[095]
+Hey, do you know about
+{line2}Ganon? He was gonna conquer
+{line3}the world. He's a bad guy.{waitkey}
+{scroll}But my great buddy Link beat
+{scroll}him up. Anyway, what does
+{scroll}"conquer the world" mean?
+
+[096]
+Oh, welcome to my home.{sp}
+{line2}It must have been difficult to
+{line3}enter.{waitkey}
+{scroll}I'll tell you something good.
+{scroll}There's supposed to be
+{scroll}something living in the{waitkey}
+{scroll}blacksmith's well.
+{scroll}What do you think lives
+{scroll}there?
+
+[097]
+The sword's edge has been
+{line2}sharpened. It seems to have
+{line3}taken on a mysterious{waitkey}
+{scroll}radiance.
+
+[098]
+Oh, you found the Large
+{line2}Shield! Now you have nothing
+{line3}to fear from fireballs.{waitkey}
+{scroll}…At least, you think so.
+
+[099]
+
+
+[09A]
+
+
+[09B]
+It's Magic Powder made from{sp}
+{line2}mushrooms! Something good
+{line3}might happen if you sprinkle{waitkey}
+{scroll}it on a lot of things.
+
+[09C]
+Won't you buy this magic
+{line2}bottle that can hold
+{line3}anything?{waitkey}
+{scroll}100 rupees is a fair price,
+{scroll}isn't it?{waitkey}
+{scroll}What will you do?
+{scroll}  ▶Buy
+{scroll}    Don't buy{choose}
+
+[09D]
+Oh, thank you.
+{line2}Hold it over your head with
+{line3}pride!
+
+[09E]
+Oh my, that's too bad.
+{line2}Come back after you've{sp}
+{line3}collected more rupees.
+
+[09F]
+I've already sold you a
+{line2}bottle. Come back again.
+{line3}… … …
+
+[0A0]
+Aiyaaah, this is a weird bee.
+{line2}I'll buy it for 100 rupees.
+
+[0A1]
+This is a bottle.
+{line2}You can store an item inside
+{line3}and then use it later!
+
+[0A2]
+Heheh… Looks like you're
+{line2}heading for trouble. Do you
+{line3}want to carry more bombs?
+
+[0A3]
+Heheh… Looks like you're
+{line2}heading for trouble. Do you
+{line3}want to carry more arrows?
+
+[0A4]
+Give me 50 rupees.
+{line2}  ▶Don't give
+{line3}    Give{choose}
+
+[0A5]
+Give me 100 rupees.
+{line2}  ▶Don't give
+{line3}    Give{choose}
+
+[0A6]
+Give me 200 rupees.
+{line2}  ▶Don't give
+{line3}    Give{choose}
+
+[0A7]
+Give me 400 rupees.
+{line2}  ▶Don't give
+{line3}    Give{choose}
+
+[0A8]
+You can't get any more.
+{line2}Stop pestering me.
+
+[0A9]
+This will help you carry{sp}
+{line2}anything that you find on
+{line3}your journey.{waitkey}
+{scroll}Be careful as you go.
+{scroll}If there's something you
+{scroll}don't understand,{waitkey}
+{scroll}return here.
+{scroll}I can give you some good
+{scroll}advice.
+
+[0AA]
+First, you should go to the
+{line2}Eastern Temple.
+{line3}You will find a sword there.{waitkey}
+{scroll}Use the bee to defeat any
+{scroll}monsters that you may
+{scroll}encounter.{waitkey}
+{scroll}To use the bee, first press
+{scroll}the Start Button. This
+{scroll}will display the Item Screen.{waitkey}
+{scroll}Choose the item you want to
+{scroll}use and return to the original
+{scroll}screen.{waitkey}
+{scroll}Then press the Y Button.
+
+[0AB]
+Listen carefully.
+{line2}It's easy to break down walls
+{line3}that look crumbled.{waitkey}
+{scroll}Set a bomb at such a wall,
+{scroll}and a path will be opened.
+
+[0AC]
+You can throw the Boomerang
+{line2}to grab items you can't
+{line3}reach.
+
+[0AD]
+Huh? You're the one who
+{line2}saved Princess Zelda?
+{line3}I find that hard to believe.
+
+[0AE]
+This way →
+{line2}              Village Smithy
+
+[0AF]
+You got the Power Gloves!
+{line2}They fill your arms with
+{line3}power. You can lift and{waitkey}
+{scroll}carry stones!
+
+[0B0]
+You found the Fire Rod!
+{line2}It blasts out crimson flames.
+{line3}Watch your magic meter!
+
+[0B1]
+You found the Blue Clothes!
+{line2}Any damage you receive from
+{line3}enemies will be reduced.{waitkey}
+{scroll}How nice!
+
+[0B2]
+It's the Magic Cape!
+{line2}You can disappear with this,
+{line3}but watch your magic meter!
+
+[0B3]
+You got the Cane of Somaria!
+{line2}This strange rod will come in
+{line3}handy if you use it properly!
+
+[0B4]
+You found the Mirror Shield!
+{line2}It can reflect anything that
+{line3}the other shields couldn't,{waitkey}
+{scroll}even beams!
+
+[0B5]
+You found the Ice Rod!
+{line2}It pierces the air with a sharp
+{line3}chill. Watch your magic meter!
+
+[0B6]
+You found the Red Clothes!
+{line2}Now you'll receive even less
+{line3}damage from enemies than{waitkey}
+{scroll}with the Blue Clothes.
+
+[0B7]
+Heehee, thanks.
+{line2}I'll give you this leftover
+{line3}pouch in return. Heehee…
+
+[0B8]
+Oh, that sweet aroma…
+{line2}If you give me that mushroom,
+{line3}I can make something for you.{waitkey}
+{scroll}Heehee.
+
+[0B9]
+I came here for rupees, but
+{line2}all I found was this trash.
+{line3}Here, I don't want it.
+
+[0BA]
+You should move on to other{sp}
+{line2}places. Someone else might
+{line3}have something for you.{waitkey}
+{scroll}Try hard to find them.
+
+[0BB]
+You don't have time to
+{line2}wander around here.
+
+[0BC]
+Eh? I don't recognize your
+{line2}face. Are you a traveler
+{line3}away from home? Sorry, take{waitkey}
+{scroll}care on your journey.{sp}
+
+[0BD]
+You're the second person
+{line2}that's ever caught up with
+{line3}me. Here, take this.
+
+[0BE]
+My partner went hunting for
+{line2}mushrooms but hasn't
+{line3}returned yet.{waitkey}
+{scroll}I'm getting worried.
+
+[0BE mq3 mq4 opt_itemfix_official+w3 opt_itemfix_official+w4]
+You found the Book of
+{line2}Mudora! You can use it to read
+{line3}the ancient hylian{waitkey}
+{scroll}language.{sp 2}
+
+[0BF]
+Thanks for helping my{sp}
+{line2}partner. We ought to repay
+{line3}you somehow. Will you{waitkey}
+{scroll}let us temper your sword?
+{scroll}  ▶OK
+{scroll}    No way{choose}
+
+[0C0]
+Pwaaa… Ale tastes good
+{line2}when you drink it during
+{line3}the day. Whee… hic!
+
+[0C1]
+You can't pass through here.
+{line2}Why? Because I'm standing
+{line3}here, that's why.
+
+[0C2]
+Come, look at everything I{sp}
+{line2}have. Why don't you buy
+{line3}the Red Medicine?{waitkey}
+{scroll}Come, come. Buy it, buy it.
+
+[0C3]
+You work very hard.{sp}
+{line2}When you become older, you
+{line3}don't have the strength you{waitkey}
+{scroll}had in youth.
+{scroll}Well, you may rest here for a{sp}
+{scroll}bit if you wish…
+
+[0C4]
+Throw the bombs into the
+{line2}pots. If you can get them all,
+{line3}you'll win big.{waitkey}
+{scroll}5 Bombs for 20 rupees.
+{scroll}  ▶Do it
+{scroll}    Don't do it{choose}
+
+[0C5]
+20 rupees to continue
+{line2}  ▶Continue
+{line3}    Stop{choose}
+
+[0C6]
+Too bad, you don't have
+{line2}enough rupees. Come back
+{line3}after you collect more{waitkey}
+{scroll}rupees.
+
+[0C7]
+Thank you for playing.
+{line2}If you ever have the time,
+{line3}come back again.{waitkey}
+{scroll}I'll be waiting.
+
+[0C8]
+It's still too early.
+{line2}Come back later.
+
+[0C9]
+Thank you.
+{line2}The red medicine will recover
+{line3}your hearts.
+
+[0CA]
+Too bad. It can't be put into
+{line2}a full bottle.
+{line3}Bring back an empty bottle.
+
+[0CB]
+Hocus pocus…
+{line2}If you want to know more
+{line3}about your items,{waitkey}
+{scroll}push the R Button.
+
+[0CC]
+Hocus pocus…
+{line2}If you have the boots, try
+{line3}holding down the A Button.
+
+[0CD]
+Abracadabra alakazam…
+{line2}There's something behind the
+{line3}waterfall…
+
+[0CE]
+Abracadabra alakazam…
+{line2}The boomerang can pick up
+{line3}items that are far away…
+
+[0CF]
+Abracadabra alakazam…
+{line2}You might want to try
+{line3}blocking arrows.
+
+[0D0]
+You can't have two of the
+{line2}same shield.
+
+[0D1]
+Hey-ho Hey-ho…
+{line2}Hear the hard-working smiths
+{line3}of the village hitting metal.{waitkey}
+{scroll}Let us temper your sword.
+{scroll}  ▶Thanks
+{scroll}    No thanks{choose}
+
+[0D2]
+The Master Sword is past this
+{line2}point, but I was ordered to let
+{line3}no one through.
+
+[0D3]
+Hocus pocus…
+{line2}The Red Shoes are in the
+{line3}Eastern Temple…
+
+[0D4]
+Hocus pocus…
+{line2}If you want the Flippers,
+{line3}go meet King Zora…
+
+[0D5]
+Abracadabra alakazam…
+{line2}The Boomerang is behind the
+{line3}northeast waterfall…
+
+[0D6]
+Abracadabra alakazam………
+{line2}There's a Stone Tablet to the
+{line3}east of the village………{sp}
+
+[0D7]
+Hocus pocus…
+{line2}You can't enter the cave
+{line3}east of the village if you{waitkey}
+{scroll}can't dash.
+
+[0D8]
+Abracadabra alakazam…
+{line2}There's a Stone Tablet in the
+{line3}Lost Woods…
+
+[0D9]
+Hocus pocus…
+{line2}If you don't have the Hammer,
+{line3}you can't enter the forest…
+
+[0DA]
+Abracadabra alakazam…
+{line2}Someone in the forest is
+{line3}upset…
+
+[0DB]
+Hocus pocus…
+{line2}The Magic Shop is looking
+{line3}for mushrooms…
+
+[0DC]
+Abracadabra alakazam…
+{line2}If you run into a tree,
+{line3}something good will appear…
+
+[0DD]
+Hocus pocus…
+{line2}The moles are always whimsy…
+
+[0DE]
+You look like you might have
+{line2}an interesting destiny. Come,
+{line3}let me tell your fortune.{waitkey}
+{scroll}I'll make it cheap.
+{scroll}  ▶Receive your fortune
+{scroll}    Forget it{choose}
+
+[0DF]
+Hm, It seems somehow
+{line2}another has found me.
+{line3}Once again, welcome.
+
+[0E0]
+Welcome.
+{line2}This is the Large Shield.
+{line3}You won't have to worry{waitkey}
+{scroll}about fireballs with this.
+
+[0E1]
+{position 01}Well then,{sp}
+{line2}I'll take {number 00}{number 01} rupees.
+{line3}Now I'll heal you …Yah!
+
+[0E2]
+Hocus pocus…
+{line2}The first Stone Tablet is in
+{line3}the Eastern Temple…
+
+[0E3]
+Abracadabra alakazam…{sp}
+{line2}Something important is under
+{line3}the Northeast Waterfall!
+
+[0E4]
+This way ↑ Lost Woods
+{line2}Warning! Easy to become lost.
+{line3}Ignoring this notice will cause{waitkey}
+{scroll}you to become a lost child.{sp}
+
+[0E5]
+Chapter 2
+{line2}April 6 (Monday) 7 PM
+{line3}Don't forget, heehee.
+
+[0E6]
+Chapter 3
+{line2}April 13 (Monday) 7 PM
+{line3}Don't forget, heehee.
+
+[0E7]
+Chapter 4
+{line2}April 20 (Monday) 7 PM
+{line3}Don't forget, heehee.
+
+[0E8]
+Chapter 2
+{line2}June 8 (Monday) 7 PM
+{line3}Don't forget, heehee.
+
+[0E9]
+Chapter 3
+{line2}June 15 (Monday) 7 PM
+{line3}Don't forget, heehee.
+
+[0EA]
+Chapter 4
+{line2}June 22 (Monday) 7 PM
+{line3}Don't forget, heehee.
+
+[0EB]
+There's still a long way to go.
+{line2}Don't forget to migrate your{sp}
+{line3}sram file. Heeheehee.      {waitkey}
+{line1}Translators' note. Original{sp 6}
+{line2}text was - Don't forget to{sp 7}
+{line3}tune in to our next broadcast
+
+[0EB w4 mq4]
+There's still a long way to go.
+{line2}Don't forget to tune in to our
+{line3}next broadcast. Heeheehee.
+
+[0EC]
+Ah, you want a Level 3 sword?
+{line2}It's 100 rupees to use it for
+{line3}10 minutes.{waitkey}
+{scroll}Is that OK?
+{scroll}  ▶I won't pay
+{scroll}    Yes, I'll take it{choose}
+
+[0ED]
+Ah, you want a Level 4 sword?
+{line2}It's 100 rupees to use it for
+{line3}10 minutes.{waitkey}
+{scroll}Is that OK?
+{scroll}  ▶I won't pay
+{scroll}    Yes, I'll take it{choose}
+
+[0EE]
+Hey, old friend, I'm back.
+{line2}Sorry to have worried you.
+
+[0EF]
+Thanks a lot for your help.
+{line2}We ought to repay you
+{line3}somehow. Will you{waitkey}
+{scroll}let us temper your sword?
+{scroll}  ▶OK
+{scroll}    No way{choose}
+
+[0F0]
+Oh, it's you.
+{line2}We're taking a little break
+{line3}after tempering your sword.
+
+[0F1]
+Sorry, but it's not there.
+
+[0F2]
+Oh, you're awake? Are
+{line2}you going out again today?
+{line3}Don't overstrain yourself.{waitkey}
+{scroll}Ah, that's right.
+{scroll}I kept all of your possessions
+{scroll}here.{waitkey}
+{scroll}Don't forget to take them
+{scroll}with you.
+
+[0F3]
+When you go outside, you can
+{line2}use the ocarina to call a bird.
+{line3}It will take you to any place{waitkey}
+{scroll}you wish.
+
+[0F4]
+Oh, I almost forgot. Once you{sp}
+{line2}call the bird, you should go to
+{line3}dungeons 1 through 4.
+
+[0F5]
+First, you should search for
+{line2}the fifth Stone Tablet. I'll
+{line3}look for the Book of Mudora.{waitkey}
+{scroll}I'm not certain of its
+{scroll}location, but if you go
+{scroll}outside and press the X{waitkey}
+{scroll}Button, it should
+{scroll}appear on your map.
+
+[0F6]
+What's wrong?
+{line2}Will you go search for the
+{line3}sixth Stone Tablet?{waitkey}
+{scroll}I will look for the Book of
+{scroll}Mudora.{waitkey}
+{scroll}I'm not certain of its
+{scroll}location, but if you go
+{scroll}outside and press the X{waitkey}
+{scroll}Button, it should
+{scroll}appear on your map.
+
+[0F7]
+You've gathered the Stone
+{line2}Tablets, but there are
+{line3}still some items you haven't{waitkey}
+{scroll}found. You should go and try
+{scroll}to find them.
+
+[0F8]
+Oh, welcome back.
+{line2}Are you injured?
+{line3}{waitkey}
+{scroll}You've gathered all of the
+{scroll}items that should have been
+{scroll}collected today.{waitkey}
+{scroll}You should take it easy from
+{scroll}now on.
+
+[0F9]
+Darn it!
+{line2}Take it and go, thief.
+
+[0FA]
+Welcome, Hero of Light.
+{line2}The Stone Tablets that you
+{line3}have found are engraved in an{waitkey}
+{scroll}ancient language. If you have
+{scroll}the Book of Mudora, you will
+{scroll}be able to read them.
+
+[0FB]
+The castle seems to be in an
+{line2}uproar. I wonder if
+{line3}something happened…
+
+[0FC]
+I heard that you can soar
+{line2}through the sky by riding
+{line3}a bird.
+
+[0FD]
+I heard that you can swing a
+{line2}sword with the B Button.
+
+[0FE]
+I heard that you can hold down
+{line2}the B Button to charge up
+{line3}sword power.
+
+[0FF]
+I heard that you can dash if
+{line2}you have the Pegasus Boots.
+
+[100]
+I heard that you can use the
+{line2}Boomerang to grab keys that
+{line3}are far away.
+
+[101]
+I heard that you can use the
+{line2}Hook Shot to grapple a lot of
+{line3}things. How interesting…
+
+[102]
+I heard that you can use the
+{line2}Hammer to drive stakes into
+{line3}the ground.
+
+[103]
+Oh, it's you.
+{line2}Welcome, welcome. You may
+{line3}rest for a while if you wish.
+
+[104]
+Oh, so this is the Hero of
+{line2}Light? You're the one who
+{line3}saved the princess.{waitkey}
+{scroll}You have my deepest thanks.
+{scroll}You should take it easy now.
+{scroll}Hohoho…
+
+[105]
+Huff…  You saved me.
+{line2}I was near the castle, and I
+{line3}just slipped, falling into{waitkey}
+{scroll}the river.
+{scroll}You must have been brought
+{scroll}to me by the Gods…{waitkey}
+{scroll}Well, let's go to the castle.
+{scroll}That sounds like a very good
+{scroll}idea…
+
+[106]
+That is not the castle, my
+{line2}lost sheep.
+
+[107]
+Oh, Father.
+{line2}What did you do to get
+{line3}this wet?
+
+[108]
+Ah, I would have drowned
+{line2}had this person not come to
+{line3}save me.
+
+[109]
+Excellent work, Hero of Light.
+{line2}Please continue to do your
+{line3}best.
+
+[109 mq3 opt_quarter_magic+w3]
+Excellent work, Hero of Light.
+{line2}As reward I increase your
+{line3}magic.
+
+[10A]
+Thank you, young one.
+{line2}May the light lead you
+{line3}to your destination.
+
+[10B]
+Abracadabra alakazam…
+{line2}Rocks will crumble if you
+{line3}run into them.
+
+[10C]
+Hocus pocus…
+{line2}You don't have enough items…
+{line3}Call the bird and go to point 1…
+
+[10D]
+Abracadabra alakazam…
+{line2}You don't have enough items…
+{line3}Call the bird and go to{waitkey}
+{scroll}point 2…
+
+[10E]
+Hocus pocus…
+{line2}Things are starting to get
+{line3}more difficult. Call{waitkey}
+{scroll}the bird and go to point 3…
+
+[10F]
+Abracadabra alakazam…
+{line2}If you want to continue any
+{line3}further, call the bird and{waitkey}
+{scroll}go to point 4…{sp}
+
+[110]
+Hocus pocus…
+{line2}The fifth Stone Tablet is in
+{line3}the southern swamp…
+
+[111]
+Abracadabra alakazam…
+{line2}Look for the sixth Stone
+{line3}Tablet in the desert temple…
+
+[112]
+Hocus Pocus…
+{line2}If you want flippers, go to
+{line3}Zora's Falls…
+
+[113]
+…It seems that playing the{sp}
+{line2}flute puts them in a trance.
+{line3}Let's play softly for them.
+
+[114]
+I'm sorry.
+{line2}All of our items are currently
+{line3}lent out.
+
+[115]
+Abracadabra alakazam…
+{line2}Rocks will crumble if you run
+{line3}into them.
+
+[116]
+Hocus Pocus…
+{line2}Use the Boomerang to grab
+{line3}keys that are far away…
+
+[117]
+Abracadabra alakazam…
+{line2}You can use the Hammer to{sp}
+{line3}drive stakes into the ground.
+
+[118]
+Hocus Pocus…
+{line2}Use the Hook Shot to grapple
+{line3}lots of things…
+
+[119]
+Abracadabra alakazam…
+{line2}If you have the Power Gloves,
+{line3}you can lift rocks all the{waitkey}
+{scroll}time…
+
+[11A]
+Hocus pocus…
+{line2}Use the Fire Rod to light
+{line3}candles that are too far{waitkey}
+{scroll}away…
+
+[11B]
+Hocus pocus…
+{line2}A sleeping sword waits for you
+{line3}within the forest…
+
+[11C]
+Hm, I can't see anything from
+{line2}your future now.
+
+[11D]
+Moley ho, Moley ho,
+{line2}Holy-Moley ho. You're in luck.
+{line3}You found me.{waitkey}
+{scroll}I'll tell you where to find
+{scroll}some great treasure.
+{scroll}Listen carefully.{waitkey}
+{scroll}Go near the blacksmith's shop
+{scroll}to find something good!
+{scroll}Hurry!
+
+[11E]
+Moley ho, Moley ho,
+{line2}Holy-Moley ho. You're in luck.
+{line3}You found me.{waitkey}
+{scroll}I'll tell you where to find
+{scroll}some great treasure.
+{scroll}Listen carefully.{waitkey}
+{scroll}Go to the north of the Water
+{scroll}Shrine to find something
+{scroll}good! Hurry!
+
+[11F]
+I'm surprised you came all the
+{line2}way here.
+{line3}Take this in good health.
+
+[120]
+This way ←
+{line2}            Desert of Mysteries
+
+[121]
+It's a pair of worn-out
+{line2}gloves. You can lift rocks
+{line3}with them, but you won't be{waitkey}
+{scroll}able to use them repeatedly.
+
+[122]
+Hey, hey, are you confused?
+{line2}You don't have enough
+{line3}rupees. Come back after you{waitkey}
+{scroll}straighten your affairs.
+
+[123]
+Hi, welcome to the Shooting
+{line2}Range.{sp}
+{line3}20 rupees for 5 arrows…{waitkey}
+{scroll}Hit all of the targets for
+{scroll}a big prize!
+{scroll}Would you like to {waitkey}
+{scroll}play for a while?
+{scroll}  ▶Play
+{scroll}    Go home{choose}
+
+[124]
+All right then, aim well!
+{line2}Here you go!
+
+[125]
+Well then, you'd better head
+{line2}straight back home!
+{line3}Farewell, goodbye!
+
+[126]
+Would you like to try again?
+{line2}  ▶Continue
+{line3}    Stop{choose}
+
+[127]
+We need your help once more,
+{line2}young one.
+{line3}Don't forget to take your{waitkey}
+{scroll}possessions with you.
+
+[128]
+Wait, Hero of Light!
+{line2}Please take me with you.
+
+[129]
+You can't go to Death
+{line2}Mountain without someone
+{line3}that can solve the mystery{waitkey}
+{scroll}of the Stone Tablets.
+{scroll}I know how to read the Book
+{scroll}of Mudora, and I've felt that{waitkey}
+{scroll}it was my destiny to
+{scroll}accompany you and use it
+{scroll}to decipher them.{waitkey}
+{scroll}Come, Hero of Light.
+{scroll}Let us go to Death Mountain
+{scroll}together.
+
+[12A]
+Oh but that cannot…
+{line2}I suppose it can't be helped.
+{line3}…     …    …{waitkey}
+{scroll}Please take care of the
+{scroll}princess, young one.
+
+[12B]
+You've collected six of the
+{line2}Stone Tablets, young one.
+{line3}You must now search for the{waitkey}
+{scroll}seventh Stone Tablet. It's
+{scroll}under the tombstone that
+{scroll}won't move, even if you push{waitkey}
+{scroll}it. You should try ramming
+{scroll}into it. Its location will
+{scroll}appear on your map.
+
+[12C]
+You should first call the bird
+{line2}and go to points 1 through 6.
+{line3}After that, search for the{waitkey}
+{scroll}seventh Stone Tablet.
+
+[12D]
+At last, the time has come to
+{line2}seek out the eighth Stone
+{line3}Tablet.{waitkey}
+{scroll}Hurry to Death Mountain.
+
+[12E]
+Oh! You've finally collected
+{line2}all eight Stone Tablets?
+{line3}It's almost over now.{waitkey}
+{scroll}Hurry to the summit of Death
+{scroll}Mountain.
+
+[12F]
+You have fought well for the{sp}
+{line2}sake of Hyrule, young one…
+{line3}I mean, Hero of Light.{waitkey}
+{scroll}Because of you, Hyrule has
+{scroll}been saved once more.
+{scroll}Thank you.{waitkey}
+{scroll}You only have a limited
+{scroll}amount of time left in this
+{scroll}world, but don't leave with{waitkey}
+{scroll}any regrets.
+
+[130]
+Heheheh…
+{line2}So you still came all the way
+{line3}here?{waitkey}
+{scroll}My eyes have not been
+{scroll}fooled. I shall take your
+{scroll}power for myself! Now!
+
+[131]
+As I expected!
+{line2}With that power, the world
+{line3}will be mine.{waitkey}
+{scroll}You shall fall before my
+{scroll}secret art!
+
+[132]
+You got the Powerful Gloves.
+{line2}You can lift the heavy black
+{line3}stones that you couldn't{waitkey}
+{scroll}lift before!
+
+[132 w4 mq4]
+You got the Titan's Mitt.{sp 3}
+{line2}You can lift the heavy black
+{line3}stones that you couldn't{waitkey}
+{scroll}lift before!
+
+[133]
+eautiful
+{scroll}it is until now.{waitkey}
+{scroll}
+{scroll}
+{scroll}…Thank you, Hero of Light.{waitkey}
+{scroll}This land has been saved
+{scroll}thanks to your help.
+{scroll}No words could express my{waitkey}
+{scroll}gratitude.
+{scroll}…Thank you, truly.{waitkey}
+{scroll}We will never forget what you
+{scroll}have done…
+{scroll}…     …     …
+
+[133 w4 mq4]
+This high place is where it
+{line2}all began…
+{line3}… … please look.{waitkey}
+{scroll}The land of Hyrule…
+{scroll}I never realized how beautiful
+{scroll}it is until now.{waitkey}
+{scroll}
+{scroll}
+{scroll}…Thank you, Hero of Light.{waitkey}
+{scroll}This land has been saved
+{scroll}thanks to your help.
+{scroll}No words could express my{waitkey}
+{scroll}gratitude.
+{scroll}…Thank you, truly.{waitkey}
+{scroll}We will never forget what you
+{scroll}have done…
+{scroll}…     …     …
+
+[134]
+It's written in an ancient
+{line2}language. Let's see…
+{line3}I think it says…{waitkey}
+{scroll}"Take this sword in your
+{scroll}hand, courageous one.{waitkey}
+{scroll}If thou dost possess power,
+{scroll}the sword shall choose thee."{waitkey}
+{scroll}…that's what it reads…
+
+[135]
+Please be careful, Princess.
+
+[136]
+Hey, what happened to the
+{line2}princess?
+
+[137]
+The Master Sword has chosen
+{line2}you! All of its power is
+{line3}flowing through you.
+
+[137 mq4 opt_hurricane+w4]
+The Master Sword has chosen
+{line2}you! Hold B while spinning for
+{line3}the hurricane.
+
+[138]
+I will pray to the Gods for
+{line2}your safety.
+{line3}Ah, Gods…
+
+[139]
+Ah, Gods.
+{line2}These people have returned
+{line3}here safely.{waitkey}
+{scroll}We offer our thanks.
+
+[13A]
+{hylian1}{hylian2}{hylian2} {hylian1}{hylian2}{hylian2} {hylian3}{hylian2}{hylian2}
+{line2}  {hylian3} {hylian1}{hylian2}{hylian2}{hylian1} {hylian3}
+{line3}{hylian1}{hylian2}{hylian2} {hylian3}{hylian1}{hylian1}{hylian3} {hylian2}{hylian2}{hylian3}
+
+[13B]
+{line2}   Voice Actors
+
+[13C]
+      Zelda
+{line2}   Kouda Mariko
+
+[13C w4 mq4]
+      Zelda
+{line2}   Mariko Kouda
+
+[13D]
+     Aginah
+{line2}    Yada Kouji
+
+[13D w4 mq4]
+     Aginah
+{line2}    Kouji Yada
+
+[13E]
+     Fortune Teller
+{line2}     Takato Yasuhiro
+
+[13E w4 mq4]
+     Fortune Teller
+{line2}     Yasuhiro Takato
+
+[13F]
+     Soldier
+{line2}    Endou Moriya
+
+[13F w4 mq4]
+     Soldier
+{line2}    Moriya Endou
+
+[140]
+    Narration
+{line2}    Isobe Kou
+
+[140 w4 mq4]
+   Narration
+{line2} Hiroshi Isobe
+
+[141]
+Slot Chance!
+{line2}Stop the spinning rupees with
+{line3}the boomerang..{waitkey}
+{scroll}Get three to win big.
+{scroll}One spin for 20 rupees.{waitkey}
+{scroll}Won't you give it a try?
+{scroll}  ▶Do it
+{scroll}    Don't do it{choose}
+
+[142]
+What? You don't have enough
+{line2}rupees. Come back after you
+{line3}get some more.
+
+[143]
+Is that so?
+{line2}Well, come back again soon.
+
+[144]
+Do you think this tree can be
+{line2}cut down?
+{line3}It sure doesn't seem like it.
+
+[144 mq4 opt_itemfix_official+w4]
+Strange. Whenever I leave the
+{line2}house it starts raining.{sp 14}
+
+[145]
+Do you think this tree can be
+{line2}cut down?
+{line3}It sure doesn't seem like it.{waitkey}
+{scroll}By the way, you seem pretty
+{scroll}strong.{waitkey}
+{scroll}You might be able to pull out
+{scroll}that sword inside the woods.
+
+[145 mq4 opt_itemfix_official+w4]
+Strange. Whenever I leave the
+{line2}house it starts raining.{sp 15}
+{line3}By the way, you seem pretty{waitkey}
+{scroll}strong.{sp}
+{scroll}You might be able to pull out{sp}
+{scroll}that sword inside the woods.
+
+[146]
+The House of Lumberjacks
+{line2}A. Bumpkin and B. Bumpkin
+{line3}Outside during good weather
+
+[146 mq4 opt_itemfix_official+w4]
+The House of Lumberjacks
+{line2}A. Bumpkin and B. Bumpkin
+{line3}Treecutting in good weather
+
+[147]
+This way → Death Mountain
+{line2}
+{line3}This way ↓ Hyrule Castle
+
+[148]
+This way → Church
+{line2}
+{line3}This way ← Fortune Teller
+
+[149]
+This way ↓ Kakariko Village
+
+[14A]
+Oh, how could this happen?
+{line2}Too bad, you've run out of
+{line3}time.{waitkey}
+{scroll}But, I guess you gave it your
+{scroll}best.
+
+[14B]
+If the results screen hasn't
+{line2}appeared, please wait a while
+{line3}before pushing reset.{sp 4}
+
+[14C]
+Hero of Light.
+{line2}All the hidden riddles of the
+{line3}tablets are solved thanks to{waitkey}
+{scroll}your courage.
+{scroll}Now, borrow the tablets'
+{scroll}power and prevent the King of{waitkey}
+{scroll}Evil's greatest powers from
+{scroll}being resurrected.
+
+[14D]
+Heaven and Earth of Hyrule,
+{line2}please lend me your great
+{line3}power.{waitkey}
+{scroll}Winds and Waters of Hyrule,
+{scroll}bestow upon me the arrow of
+{scroll}shining light.
+
+[14E]
+Hero of Light, this Silver Bow
+{line2}and Arrow can seal the{sp}
+{line3}Embodiment of Evil.{waitkey}
+{scroll}Believe in your own strength
+{scroll}to the end.
+
+[14F]
+I sense a terrible power, Hero
+{line2}of Light. Something has been
+{line3}sealed here.{waitkey}
+{scroll}We must use the eight Stone
+{scroll}Tablets and the Book of
+{scroll}Mudora to undo this seal.{waitkey}
+{scroll}Please wait for a while.
+{scroll}Once I've successfully solved
+{scroll}the mystery of the seal,{waitkey}
+{scroll}I will call out to you through
+{scroll}your heart, no matter where
+{scroll}you may be.{waitkey}
+{scroll}For now, you should equip and
+{scroll}prepare yourself for what is
+{scroll}to come. I will be all right.
+
+[150]
+These letters are hard to
+{line2}read… I'm sorry, but I haven't
+{line3}solved the mystery yet.{waitkey}
+{scroll}Please wait a little longer.
+
+[151]
+I sense a terrible power, Hero
+{line2}of Light. Something has been
+{line3}sealed here.{waitkey}
+{scroll}Hero of Light.
+{scroll}All the hidden riddles of the
+{scroll}tablets are solved thanks to{waitkey}
+{scroll}your courage.
+{scroll}Now, borrow the tablet's
+{scroll}power and prevent the King of{waitkey}
+{scroll}Evil's greatest powers form
+{scroll}being resurrected.
+
+[151 w4 mq4]
+I sense a terrible power, Hero
+{line2}of Light. Something has been
+{line3}sealed here.{waitkey}
+{scroll}Hero of Light.
+{scroll}All the hidden riddles of the
+{scroll}tablets are solved thanks to{waitkey}
+{scroll}your courage.
+{scroll}Now, borrow the tablet's
+{scroll}power and prevent the King of{waitkey}
+{scroll}Evil's greatest powers from
+{scroll}being resurrected.
+
+[152]
+Oh, Hero of Light. I heard
+{line2}that Ganon has appeared.
+{line3}We're depending on you now!
+
+[152 w4 mq4]
+Ohh, Mr Hero of Light.{sp 4}
+{line2}We've heard that Ganon{sp 2}
+{line3}appeared, leave it to us!{sp 2}
+
+[153]
+Are you all right, Hero of
+{line2}Light?{sp}
+{line3}We're depending on you.{waitkey}
+{scroll}Could this truly be Ganon?
+
+[153 w4 mq4]
+Hero of Light, are you ok? Weare now ready to deal with himso where's that foul Ganon?
+
+[154]
+I don't know what's going on,
+{line2}but I hope Ganon's power
+{line3}hasn't been fully revived.
+
+[154 w4 mq4]
+It's not easy to tell, but{sp 3}
+{line2}Ganon hasn't managed to{sp}
+{line3}fully revive.{sp 13}
+
+[155]
+Please listen carefully,
+{line2}Hero of Light.
+{line3}It's said that Ganon has{waitkey}
+{scroll}mastered the secret art of
+{scroll}invisibility.{waitkey}
+{scroll}However, it is also said that
+{scroll}if there is any light,
+{scroll}he can faintly be seen.{waitkey}
+{scroll}If Ganon becomes invisible,
+{scroll}stay calm, search for the
+{scroll}lamps and light them so you{waitkey}
+{scroll}will be able to see him.
+{scroll}That will be your chance.{waitkey}
+{scroll}Please believe in your power
+{scroll}and the power of the silver
+{scroll}arrow.
+
+[156]
+Hero of Light!
+{line2}The Master Sword, the Sword
+{line3}of Evil's Bane, can destroy{waitkey}
+{scroll}the King of Evil's seal.
+{scroll}…     …     …{waitkey}
+{scroll}You should be able to pull out
+{scroll}the sword with your current
+{scroll}power.{waitkey}
+{scroll}Please hurry to the Lost
+{scroll}Woods.
+
+[157]
+Wait! You can't go in yet.
+{line2}You haven't collected seven
+{line3}Stone Tablets.{waitkey}
+{scroll}We should come back here
+{scroll}after that.
+
+[157 mq4 opt_itemfix_official+w4]
+Wait! You can't go in yet.
+{line2}You haven't collected seven
+{line3}Stone Tablets.{waitkey}
+{scroll}You also need the Book of
+{scroll}Mudora.{sp 3}
+
+[158]
+Hocus pocus…
+{line2}You're missing an item… Call
+{line3}the bird and go to point 5…
+
+[159]
+Abracadabra alakazam…
+{line2}To continue any further, call
+{line3}the bird and go to point 6…
+
+[15A]
+Hocus pocus…
+{line2}Look for the seventh Stone
+{line3}Tablet under a tombstone…
+
+[15B]
+Abracadabra alakazam…
+{line2}The eighth Stone Tablet is at
+{line3}the top of the mountain…
+
+[15C]
+Hocus pocus…
+{line2}If you put on the Cape,
+{line3}you can become invisible…
+
+[15D]
+Abracadabra alakazam…
+{line2}If you wave the Cane of
+{line3}Somaria, a platform will{waitkey}
+{scroll}appear…
+
+[15E]
+Hocus pocus…
+{line2}Mushrooms grow in the
+{line3}forest…
+
+[15F]
+Abracadabra alakazam…
+{line2}Use the Magic Powder to wake
+{line3}up the sleeper in the{waitkey}
+{scroll}smithy's well…
+
+[160]
+Thank you for playing.
+{line2}If the results screen hasn't
+{line3}appeared, please wait a while.
+
+[161]
+What's wrong?
+{line2}You don't have a sword?
+{line3}Call the bird with the ocarina{waitkey}
+{scroll}and go to the point marked
+{scroll}with a 1.
+
+[162]
+…Can you hear me?
+{line2}
+{line3}…It's me, Zelda…{waitkey}
+{scroll}Can you hear me, Hero of
+{scroll}Light? I've finally solved the
+{scroll}mystery of the Stone{waitkey}
+{scroll}Tablets! Come back as soon as
+{scroll}possible.
+
+[163]
+Oh, are you going with the
+{line2}princess today? Try to get
+{line3}along with each other.
+
+[164]
+Where are the two of you
+{line2}going, Princess? Please
+{line3}do not endanger yourself.
+
+[165]
+You got the Stone Tablet.
+{line2}Hurry and find the next Stone
+{line3}Tablet.
+
+[166]
+You've collected all of the
+{line2}Stone Tablets. Soon we'll be
+{line3}able to solve their mystery.{waitkey}
+{scroll}Let's hurry to the summit.
+
+[167]
+Moley ho, Moley ho,
+{line2}Holy-Moley ho. You're in luck.
+{line3}You found me.{waitkey}
+{scroll}I'll tell you where to find
+{scroll}some great treasure.
+{scroll}Listen carefully.{waitkey}
+{scroll}Go to the summit of Death
+{scroll}Mountain to find something
+{scroll}good! Hurry!
+
+[168]
+Oh, what happened to the
+{line2}princess? Surely she couldn't
+{line3}have gone to the{waitkey}
+{scroll}mountaintop…
+{scroll}But I shouldn't say such
+{scroll}things. Hoho…
+
+[169]
+Oh, you're alone? What
+{line2}happened to the princess?
+{line3}Did you have an argument?
+
+[16A]
+I can't let you carry any more
+{line2}items for today.
+{line3}Better keep moving.
+
+[16B]
+If you can't push a
+{line2}tombstone, dashing into it
+{line3}might make it move.

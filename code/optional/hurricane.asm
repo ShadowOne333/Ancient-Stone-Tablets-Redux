@@ -7,6 +7,8 @@
 ;
 ; Converted from the IPS files to asar source: each change is listed as code where it is
 ; code (with the instruction it replaces) and as data otherwise. Large data is in the folder named after the patch, next to this file.
+;
+; Its messages are in code/text/dialogue.txt, as the texts tagged opt_hurricane.
 
 if !opt_hurricane
 
@@ -168,13 +170,5 @@ if !week == 4
     Hurricane_W4_24F0E9:
         lda.l $7EF370
         jmp Hurricane_W4_24F099
-
-    org $3CEA06
-        ; was 00 25 25 FF 28 1F FF 22 2D 2C FF 29 28 30 1E 2B FF 22 2C F9 1F 25 28 30 22 27 20 FF 2D 21 2B 28 2E 20 21 FF 32 28 2E
-        db $07,$28,$25,$1D,$FF,$01,$FF,$30,$21,$22,$25,$1E,$FF,$2C,$29,$22
-        db $27,$27,$22,$27,$20,$FF,$1F,$28,$2B,$F9,$2D,$21,$1E,$FF,$21,$2E
-        db $2B,$2B,$22,$1C,$1A,$27,$1E
-
 endif
-
 endif
