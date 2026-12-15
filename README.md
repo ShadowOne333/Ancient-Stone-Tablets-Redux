@@ -33,8 +33,7 @@ The project is built with [Asar](https://github.com/RPGHacker/asar) 1.91 or 2.00
 
 You need asar 1.91 or 2.00 (`asar` on the PATH, an `asar`/`asar.exe` next to the Makefile or in `bin/`, or `make ASAR=path/to/asar.exe`), GNU make, and the usual shell tools: `dd`, `cat`, `cp`, `wc`, `find`. On Windows, MSYS2 or Git for Windows' shell provides them. The small helper tools come prebuilt for Windows in `tools/win32`. On other systems they are compiled automatically with `cc`.
 
-1. Put the four week ROMs in `rom/` as `bszelda_ast1.smc` … `bszelda_ast4.smc`. Headered
-   (`.smc`) and headerless files both work. To use other names, pass the paths, e.g. `make ROM_W1=rom/week1.sfc ROM_W2=…`. Paths cannot contain spaces.
+1. Put the four week ROMs in `rom/` as `bszelda_ast1.smc` … `bszelda_ast4.smc`. Headered (`.smc`) and headerless files both work. To use other names, pass the paths, e.g. `make ROM_W1=rom/week1.sfc ROM_W2=…`. Paths cannot contain spaces.
 
 | Filename | MD5 Checksum |
 |---|---|
@@ -59,8 +58,7 @@ You need asar 1.91 or 2.00 (`asar` on the PATH, an `asar`/`asar.exe` next to the
    `make mq TR=french`, `make optional TR=spanish` (see [Text and translations](#text-and-translations)).
 6. `make clean` removes `build/`.
 
-The files that contain math start with `asar 1.91`. Asar 2.00 accepts that line; asar 1.91
-needs it, because without it 1.91 reads `1+2*3` left to right (as 9).
+The files that contain math start with `asar 1.91`. Asar 2.00 accepts that line; asar 1.91 needs it, because without it 1.91 reads `1+2*3` left to right (as 9).
 
 -------------------
 
@@ -124,15 +122,9 @@ Each week is assembled separately onto its own 2 MiB image with the `lorom` mapp
 ## Text and translations
 
 The text (all messages and the item descriptions) is built from readable text files:
-`code/text/` for English, `code/text/translations/<language>/` for a translation. Edit them and
-build to change the text; messages can get longer or shorter. The format is in
-`code/text/README.md`. The messages of the optional patches with text (Item fix, Hurricane
-spin, 1/4 magic meter) are there too, tagged with the patch (e.g. `[0BE ... opt_itemfix_official+w3]`),
-and are used when that patch is on.
+`code/text/` for English, `code/text/translations/<language>/` for a translation. Edit them and build to change the text; messages can get longer or shorter. The format is in `code/text/README.md`. The messages of the optional patches with text (Item fix, Hurricane spin, 1/4 magic meter) are there too, tagged with the patch (e.g. `[0BE ... opt_itemfix_official+w3]`), and are used when that patch is on.
 
-`code/text/translations/` holds fan translations of the week ROMs. `TR=` builds the single ROM
-in that language: the translation's asar source is assembled onto the week ROMs first, then
-they are merged as usual with its text, so the same four (or MQ) week ROMs are used.
+`code/text/translations/` holds fan translations of the week ROMs. `TR=` builds the single ROM in that language: the translation's asar source is assembled onto the week ROMs first, then they are merged as usual with its text, so the same four (or MQ) week ROMs are used.
 
 | `TR=` | Language | Outputs |
 |---|---|---|
@@ -141,13 +133,7 @@ they are merged as usual with its text, so the same four (or MQ) week ROMs are u
 | `spanish` | Spanish (Dervour Traducciones) | `make TR=spanish` |
 | `french` | French (Blyn and team), main and Master Quest | `make TR=french`, `make mq TR=french` |
 
-The outputs are named after the language, e.g. `out/BS Zelda AST - Single ROM (SA-1) (French).sfc`
-and `out/Optional patches (French)/`. The patches that would overwrite a translation's text or
-code (New GFX, the English dub, the patches with English messages, and for French a few more)
-are left out of its folder, and are off in its ROMs even when `code/main.asm` turns them on;
-`code/text/translations/README.md` lists them, and why the German translation and Conn's
-Japanese title screen are kept but not built. `python3 tools/gen/verify_translations.py`
-checks that each translation's source gives exactly the week ROMs its authors' IPS files give.
+The outputs are named after the language, e.g. `out/BS Zelda AST - Single ROM (SA-1) (French).sfc` and `out/Optional patches (French)/`. The patches that would overwrite a translation's text or code (New GFX, the English dub, the patches with English messages, and for French a few more) are left out of its folder, and are off in its ROMs even when `code/main.asm` turns them on; `code/text/translations/README.md` lists them, and why the German translation and Conn's Japanese title screen are kept but not built. `python3 tools/gen/verify_translations.py` checks that each translation's source gives exactly the week ROMs its authors' IPS files give.
 
 -------------------
 
@@ -285,16 +271,9 @@ and so are the ending slides (the voice acting tells that part). It needs the MS
 - Con's patch put the video player over the first intro picture; it is in bank $3F here. His week 2 change to the boss music request is left out (the music is already kept silent by his music hook), so Stronger bosses still works with it.
 - Checked in snes9x with test files: videos and tracks of all four weeks, week switching, the week 4 ending. Not tested with the real files or on hardware.
 
-The third-party patches were converted from their IPS files: code is listed as instructions,
-with the code it replaces in comments, and data as `db` lines or files in a folder named
-after the patch, next to its `.asm`. Credits are as
-listed on the BS Zelda homepage (bszelda.zeldalegends.net, Ancient Stone Tablets files page);
-the Terra mascot patches are not listed there.
+The third-party patches were converted from their IPS files: code is listed as instructions, with the code it replaces in comments, and data as `db` lines or files in a folder named after the patch, next to its `.asm`. Credits are as listed on the BS Zelda homepage (bszelda.zeldalegends.net, Ancient Stone Tablets files page); the Terra mascot patches are not listed there.
 
-To build the ROM with patches already applied, pass the defines to every asar pass, e.g.
-`make clean` then
-`make ASARFLAGS="--no-title-check -Dopt_grab_items=1 -Dopt_lamp_burns=1"`. This gives exactly
-the ROM you get by applying those IPS files to the main ROM, apart from the header checksum.
+To build the ROM with patches already applied, pass the defines to every asar pass, e.g. `make clean` then `make ASARFLAGS="--no-title-check -Dopt_grab_items=1 -Dopt_lamp_burns=1"`. This gives exactly the ROM you get by applying those IPS files to the main ROM, apart from the header checksum.
 
 -------------------
 
